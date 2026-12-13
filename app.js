@@ -141,7 +141,7 @@ async function renderOffline() {
   const ready = await checkCache();
   if (requestId !== checkingOffline) return;
   status.textContent = ready
-    ? "Đã tải xong lộ trình và bài học Hangul. Bạn có thể mở ngoại tuyến."
+    ? "Đã tải xong lộ trình và bài học. Bạn có thể mở ngoại tuyến."
     : "Chưa xác nhận tải xong. Hãy mở từ màn hình chính khi còn mạng và kiểm tra lại.";
   updateButton.textContent = hasUpdate() ? "Cài bản cập nhật" : "Kiểm tra cập nhật";
 }
@@ -316,8 +316,9 @@ async function initializeStorage() {
     }
     try {
       refreshSejong = await mountHangul(get("sejong"), () => settings, updateSettings, {
-        file: "./sejong-1a-ch1.json", title: "Sơ cấp 1 · Sejong Korean 1A",
-        chapters: ["Chương 1 · Giới thiệu, số điện thoại và vị trí"], prefix: "s1a-"
+        files: ["./sejong-1a-ch1.json", "./sejong-1a-ch2.json"], title: "Sơ cấp 1 · Sejong Korean 1A",
+        chapters: ["Chương 1 · Giới thiệu, số điện thoại và vị trí", "Chương 2 · Hoạt động và mua sắm"],
+        prefix: "s1a-"
       });
     } catch {
       get("sejong").textContent = "Chưa mở được bài Sơ cấp 1. Hãy kết nối mạng và mở lại ứng dụng.";

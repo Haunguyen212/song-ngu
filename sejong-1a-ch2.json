@@ -1,0 +1,569 @@
+[
+  {
+    "title": "Nói về hoạt động hằng ngày",
+    "page": 59,
+    "body": "Dùng các động từ cơ bản để nói mình làm gì. Thử nói hai câu về việc bạn làm mỗi ngày.",
+    "grammar": [
+      [
+        "-아요 / -어요",
+        "Bỏ 다 để lấy thân động từ. Thân có nguyên âm cuối ㅏ hoặc ㅗ thường dùng -아요, các nguyên âm còn lại thường dùng -어요. 보다 → 봐요, 먹다 → 먹어요, 마시다 → 마셔요. Với 하다, dạng thông dụng là 해요. 듣다 là động từ bất quy tắc trong ví dụ này, chia thành 들어요."
+      ],
+      [
+        "N을 / N를",
+        "Đánh dấu đối tượng của động từ. Sau danh từ có phụ âm cuối dùng 을 như 책을. Sau nguyên âm dùng 를 như 영화를. Viết liền tiểu từ với danh từ."
+      ]
+    ],
+    "id": "s1a-4",
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "한국어",
+        "hangugeo",
+        "tiếng Hàn"
+      ],
+      [
+        "공부하다",
+        "gongbuhada",
+        "học"
+      ],
+      [
+        "먹다",
+        "meokda",
+        "ăn"
+      ],
+      [
+        "마시다",
+        "masida",
+        "uống"
+      ],
+      [
+        "읽다",
+        "ikda",
+        "đọc"
+      ],
+      [
+        "보다",
+        "boda",
+        "xem, nhìn"
+      ],
+      [
+        "듣다",
+        "deutda",
+        "nghe"
+      ],
+      [
+        "책",
+        "chaek",
+        "sách"
+      ],
+      [
+        "물",
+        "mul",
+        "nước"
+      ],
+      [
+        "영화",
+        "yeonghwa",
+        "phim"
+      ],
+      [
+        "음악",
+        "eumak",
+        "âm nhạc"
+      ]
+    ],
+    "examples": [
+      [
+        "저는 한국어를 공부해요.",
+        "jeoneun hangugeoreul gongbuhaeyo.",
+        "Tôi học tiếng Hàn."
+      ],
+      [
+        "책을 읽어요.",
+        "chaegeul ilgeoyo.",
+        "Tôi đọc sách."
+      ],
+      [
+        "음악을 들어요.",
+        "eumageul deureoyo.",
+        "Tôi nghe nhạc."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "책___ 읽어요.",
+        "answer": "을",
+        "options": [
+          "를",
+          "에",
+          "하고"
+        ],
+        "explanation": "책 có 받침 ㄱ nên dùng 을."
+      },
+      {
+        "type": "fill",
+        "prompt": "영화___ 봐요.",
+        "answer": "를",
+        "options": [
+          "을",
+          "에",
+          "하고"
+        ],
+        "explanation": "영화 kết thúc bằng nguyên âm nên dùng 를."
+      },
+      {
+        "type": "choice",
+        "prompt": "Dạng lịch sự thông dụng của 공부하다 là gì?",
+        "answer": "공부해요",
+        "options": [
+          "공부하아요",
+          "공부하어요",
+          "공부다요"
+        ],
+        "explanation": "하다 chuyển thành 해요 trong dạng này."
+      },
+      {
+        "type": "choice",
+        "prompt": "Câu nào dùng đúng dạng của 듣다?",
+        "answer": "음악을 들어요.",
+        "options": [
+          "음악을 듣어요.",
+          "음악을 들아요.",
+          "음악을 듣아요."
+        ],
+        "explanation": "듣다 đổi ㄷ thành ㄹ trước -어요."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe và chọn hoạt động.",
+        "answer": "uống nước",
+        "options": [
+          "đọc sách",
+          "xem phim",
+          "nghe nhạc"
+        ],
+        "explanation": "물을 마셔요 nghĩa là uống nước.",
+        "script": "물을 마셔요."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi học tiếng Hàn »",
+        "answer": "저는 한국어를 공부해요.",
+        "options": [
+          "공부해요.",
+          "저는",
+          "한국어를"
+        ],
+        "explanation": "저는 đặt chủ đề, 한국어를 là đối tượng của 공부해요."
+      },
+      {
+        "type": "choice",
+        "prompt": "영화 nghĩa là gì?",
+        "answer": "phim",
+        "options": [
+          "âm nhạc",
+          "sách",
+          "nước"
+        ],
+        "explanation": "영화 nghĩa là phim."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn dạng lịch sự của 보다.",
+        "answer": "봐요",
+        "options": [
+          "보어요",
+          "보아요요",
+          "봐아요"
+        ],
+        "explanation": "보- và -아요 rút gọn thành 봐요."
+      }
+    ]
+  },
+  {
+    "title": "Đi mua bánh mì và sữa",
+    "page": 67,
+    "body": "Nói nơi mình đi đến và nối tên hai món muốn mua. Thử đọc danh sách mua hàng nhỏ bằng tiếng Hàn.",
+    "grammar": [
+      [
+        "N에 가요",
+        "Gắn 에 sau tên nơi đến, rồi dùng 가요. 시장에 가요 nghĩa là đi đến chợ. Khi nói nơi mình thực hiện hành động mua, thường dùng 에서 như 시장에서 사요."
+      ],
+      [
+        "N하고 N",
+        "Gắn 하고 sau danh từ thứ nhất để nối hai danh từ trong lời nói. 빵하고 우유 nghĩa là bánh mì và sữa. Nếu cụm này là đối tượng của 사요, đặt 을 hoặc 를 sau danh từ cuối, như 빵하고 우유를 사요."
+      ]
+    ],
+    "id": "s1a-5",
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "가다",
+        "gada",
+        "đi"
+      ],
+      [
+        "사다",
+        "sada",
+        "mua"
+      ],
+      [
+        "시장",
+        "sijang",
+        "chợ"
+      ],
+      [
+        "가게",
+        "gage",
+        "cửa hàng"
+      ],
+      [
+        "빵",
+        "ppang",
+        "bánh mì"
+      ],
+      [
+        "우유",
+        "uyu",
+        "sữa"
+      ],
+      [
+        "사과",
+        "sagwa",
+        "táo"
+      ],
+      [
+        "바나나",
+        "banana",
+        "chuối"
+      ],
+      [
+        "과일",
+        "gwail",
+        "trái cây"
+      ],
+      [
+        "물",
+        "mul",
+        "nước"
+      ],
+      [
+        "커피",
+        "keopi",
+        "cà phê"
+      ]
+    ],
+    "examples": [
+      [
+        "오늘 시장에 가요.",
+        "oneul sijange gayo.",
+        "Hôm nay tôi đi chợ."
+      ],
+      [
+        "가게에서 우유를 사요.",
+        "gageeseo uyureul sayo.",
+        "Tôi mua sữa ở cửa hàng."
+      ],
+      [
+        "빵하고 사과를 사요.",
+        "ppanghago sagwareul sayo.",
+        "Tôi mua bánh mì và táo."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "어디___ 가요?",
+        "answer": "에",
+        "options": [
+          "에서",
+          "를",
+          "하고"
+        ],
+        "explanation": "가요 cần nơi đến, nên dùng 에."
+      },
+      {
+        "type": "fill",
+        "prompt": "시장___ 가요.",
+        "answer": "에",
+        "options": [
+          "을",
+          "는",
+          "에서"
+        ],
+        "explanation": "시장에 là đến chợ. 시장에서 thường chỉ nơi hành động diễn ra."
+      },
+      {
+        "type": "fill",
+        "prompt": "빵___ 우유를 사요.",
+        "answer": "하고",
+        "options": [
+          "에",
+          "를",
+          "에서"
+        ],
+        "explanation": "하고 nối hai danh từ 빵 và 우유."
+      },
+      {
+        "type": "choice",
+        "prompt": "가게 nghĩa là gì?",
+        "answer": "cửa hàng",
+        "options": [
+          "trái cây",
+          "sữa",
+          "cà phê"
+        ],
+        "explanation": "가게 là cửa hàng."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe và chọn hai món được mua.",
+        "answer": "bánh mì và táo",
+        "options": [
+          "sữa và táo",
+          "bánh mì và sữa",
+          "chuối và sữa"
+        ],
+        "explanation": "빵 là bánh mì và 사과 là táo.",
+        "script": "빵하고 사과를 사요."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Hôm nay tôi đi chợ »",
+        "answer": "오늘 시장에 가요.",
+        "options": [
+          "가요.",
+          "시장에",
+          "오늘"
+        ],
+        "explanation": "오늘 chỉ thời gian. 시장에 가요 nói đi đến chợ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Cụm nào có nghĩa là sữa và chuối theo thứ tự này?",
+        "answer": "우유하고 바나나",
+        "options": [
+          "바나나하고 우유",
+          "우유하고 빵",
+          "사과하고 바나나"
+        ],
+        "explanation": "우유 là sữa, 바나나 là chuối."
+      },
+      {
+        "type": "choice",
+        "prompt": "Câu nào nói « Tôi mua sữa »?",
+        "answer": "우유를 사요.",
+        "options": [
+          "우유를 마셔요.",
+          "빵을 사요.",
+          "가게에 가요."
+        ],
+        "explanation": "사요 là mua. 우유를 là đối tượng được mua."
+      }
+    ]
+  },
+  {
+    "title": "Đếm đồ vật và nói lời nhờ",
+    "page": 75,
+    "body": "Dùng số thuần Hàn với đơn vị đếm, rồi dùng 주세요 khi gọi món hoặc nhờ đưa đồ.",
+    "grammar": [
+      [
+        "Số thuần Hàn + đơn vị đếm",
+        "Trước đơn vị đếm, 하나, 둘, 셋, 넷 đổi thành 한, 두, 세, 네. Ví dụ 사과 한 개 và 물 두 병. 다섯 giữ nguyên trong 다섯 개. Với cà phê gọi theo ly, dùng 잔 như 커피 세 잔."
+      ],
+      [
+        "Động từ + -(으)세요",
+        "Dùng để yêu cầu hoặc hướng dẫn lịch sự. Với thân kết thúc bằng nguyên âm dùng -세요 như 가세요. Với đa số phụ âm cuối dùng -으세요 như 읽으세요. Với thân kết thúc bằng ㄹ, bỏ ㄹ rồi thêm -세요 như 만들다 → 만드세요. 주세요 là dạng dùng khi xin ai đưa hoặc cho mình thứ gì."
+      ]
+    ],
+    "id": "s1a-6",
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "하나",
+        "hana",
+        "một"
+      ],
+      [
+        "둘",
+        "dul",
+        "hai"
+      ],
+      [
+        "셋",
+        "set",
+        "ba"
+      ],
+      [
+        "넷",
+        "net",
+        "bốn"
+      ],
+      [
+        "다섯",
+        "daseot",
+        "năm"
+      ],
+      [
+        "여섯",
+        "yeoseot",
+        "sáu"
+      ],
+      [
+        "일곱",
+        "ilgop",
+        "bảy"
+      ],
+      [
+        "여덟",
+        "yeodeol",
+        "tám"
+      ],
+      [
+        "아홉",
+        "ahop",
+        "chín"
+      ],
+      [
+        "열",
+        "yeol",
+        "mười"
+      ],
+      [
+        "개",
+        "gae",
+        "cái, quả"
+      ],
+      [
+        "병",
+        "byeong",
+        "chai"
+      ],
+      [
+        "잔",
+        "jan",
+        "ly, cốc"
+      ],
+      [
+        "주세요",
+        "juseyo",
+        "xin cho, xin đưa"
+      ]
+    ],
+    "examples": [
+      [
+        "사과 네 개 주세요.",
+        "sagwa ne gae juseyo.",
+        "Cho tôi bốn quả táo."
+      ],
+      [
+        "물 두 병 주세요.",
+        "mul du byeong juseyo.",
+        "Cho tôi hai chai nước."
+      ],
+      [
+        "이 책을 읽으세요.",
+        "i chaegeul ilgeuseyo.",
+        "Hãy đọc cuốn sách này."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "Điền « hai » vào câu « 물 ___ 병 주세요 ».",
+        "answer": "두",
+        "options": [
+          "둘",
+          "이",
+          "한"
+        ],
+        "explanation": "둘 đổi thành 두 trước đơn vị đếm 병."
+      },
+      {
+        "type": "fill",
+        "prompt": "Điền « bốn » vào cụm « 사과 ___ 개 ».",
+        "answer": "네",
+        "options": [
+          "넷",
+          "사",
+          "세"
+        ],
+        "explanation": "넷 đổi thành 네 trước 개."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn cụm gọi ba ly cà phê.",
+        "answer": "커피 세 잔",
+        "options": [
+          "커피 셋 잔",
+          "커피 세 병",
+          "커피 네 잔"
+        ],
+        "explanation": "셋 đổi thành 세 trước 잔. 잔 đếm ly."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn dạng yêu cầu lịch sự của 읽다.",
+        "answer": "읽으세요",
+        "options": [
+          "읽세요",
+          "읽어요세요",
+          "읽으세"
+        ],
+        "explanation": "Thân 읽- có phụ âm cuối nên dùng -으세요."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe và chọn số quả táo.",
+        "answer": "4",
+        "options": [
+          "2",
+          "3",
+          "5"
+        ],
+        "explanation": "네 개 nghĩa là bốn quả trong câu này.",
+        "script": "사과 네 개 주세요."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Cho tôi hai chai nước »",
+        "answer": "물 두 병 주세요.",
+        "options": [
+          "주세요.",
+          "물",
+          "두 병"
+        ],
+        "explanation": "물 là đồ cần xin. 두 병 là hai chai. 주세요 đặt cuối câu."
+      },
+      {
+        "type": "choice",
+        "prompt": "Đơn vị nào đếm chai?",
+        "answer": "병",
+        "options": [
+          "잔",
+          "개",
+          "열"
+        ],
+        "explanation": "병 nghĩa là chai khi dùng làm đơn vị đếm."
+      },
+      {
+        "type": "choice",
+        "prompt": "Câu nào có nghĩa « Hãy đi » ở mức lịch sự?",
+        "answer": "가세요.",
+        "options": [
+          "읽으세요.",
+          "가요세요.",
+          "주세요."
+        ],
+        "explanation": "Thân 가- kết thúc bằng nguyên âm, thêm -세요."
+      }
+    ]
+  }
+]

@@ -4,7 +4,7 @@ import { markStudied } from "./plan.js";
 const DAY = 86400000;
 
 export async function mountReview(root, read, write) {
-  const sets = await Promise.all(["./hangul.json", "./sejong-1a-ch1.json"].map(async path => {
+  const sets = await Promise.all(["./hangul.json", "./sejong-1a-ch1.json", "./sejong-1a-ch2.json"].map(async path => {
     const response = await fetch(path);
     if (!response.ok) throw new Error("Chưa tải được bộ thẻ bài học.");
     return response.json();
@@ -85,7 +85,7 @@ export async function mountReview(root, read, write) {
     get("review-total").textContent = `${due.length} thẻ đến hạn · ${available.length} thẻ trong bộ`;
     get("review-card").hidden = !card;
     get("review-empty").hidden = Boolean(card);
-    get("review-empty").textContent = available.length ? "Bạn đã ôn hết thẻ đến hạn hôm nay." : "Làm bài kiểm tra Hangul hoặc thêm một ghi chú để có thẻ ôn.";
+    get("review-empty").textContent = available.length ? "Bạn đã ôn hết thẻ đến hạn hôm nay." : "Làm bài kiểm tra hoặc thêm một ghi chú để có thẻ ôn.";
     if (card) {
       get("review-front").textContent = card.front;
       get("review-back").textContent = card.back;

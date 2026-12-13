@@ -30,9 +30,12 @@ function shuffled(values) {
 }
 
 export async function mountHangul(root, read, write, course = {}) {
-  const response = await fetch(course.file ?? "./hangul.json");
-  if (!response.ok) throw new Error("Thiếu dữ liệu bài học");
-  const lessons = await response.json();
+  const sets = await Promise.all((course.files ?? ["./hangul.json"]).map(async path => {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error("Thiếu dữ liệu bài học");
+    return response.json();
+  }));
+  const lessons = sets.flat();
   const chapters = course.chapters ?? ["Đọc chữ cơ bản", "Ghép chữ và âm cuối", "Đọc thành tiếng"];
   let selected;
 
