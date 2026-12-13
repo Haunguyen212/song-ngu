@@ -38,15 +38,20 @@ export function saveSettings(db, settings) {
 export function makeBackup(settings) {
   return {
     format: "song-ngu-backup",
-    schemaVersion: 1,
+    schemaVersion: 2,
     exportedAt: new Date().toISOString(),
-    data: { settings: { theme: settings.theme } }
+    data: { settings: {
+      theme: settings.theme,
+      passMark: settings.passMark ?? 70,
+      unlocked: settings.unlocked ?? [],
+      attempts: settings.attempts ?? {}
+    } }
   };
 }
 
 export function parseBackup(text) {
   const backup = JSON.parse(text);
-  if (backup?.format !== "song-ngu-backup" || backup.schemaVersion !== 1) {
+  if (backup?.format !== "song-ngu-backup" || ![1, 2].includes(backup.schemaVersion)) {
     throw new Error("Định dạng hoặc phiên bản bản sao lưu chưa được hỗ trợ.");
   }
 
@@ -56,5 +61,25 @@ export function parseBackup(text) {
     throw new Error("Bản sao lưu thiếu cài đặt hoặc ngày tạo hợp lệ.");
   }
 
-  return { theme, exportedAt: new Date(backup.exportedAt).toISOString() };
+  const exportedAt = new Date(backup.exportedAt).toISOString();
+  if (backup.schemaVersion === 1) return { theme, exportedAt };
+  const { passMark, unlocked, attempts } = backup.data.settings;
+  const lessonId = /^h(?:[1-9]|1[0-2])$/;
+  const resultId = /^(?:h(?:[1-9]|1[0-2])|chapter-[1-3]|final)$/;
+  const valid = [50, 60, 70, 80, 90, 100].includes(passMark)
+    && Array.isArray(unlocked) && unlocked.every(id => typeof id === "string" && lessonId.test(id))
+    && attempts && typeof attempts === "object" && !Array.isArray(attempts)
+    && Object.entries(attempts).every(([id, history]) =>
+      resultId.test(id) && Array.isArray(history) && history.length <= 20 && history.every(item =>
+        item && Number.isInteger(item.score) && item.score >= 0 && item.score <= 100
+        && typeof item.at === "string" && Number.isFinite(Date.parse(item.at))
+        && Array.isArray(item.wrong) && item.wrong.length <= 12 && item.wrong.every(entry =>
+          entry && ["prompt", "chosen", "answer", "explanation"].every(key =>
+            typeof entry[key] === "string" && entry[key].length <= 300
+          )
+        )
+      )
+    );
+  if (!valid) throw new Error("Bản sao có dữ liệu học không hợp lệ.");
+  return { theme, exportedAt, passMark, unlocked, attempts };
 }

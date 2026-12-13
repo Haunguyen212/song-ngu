@@ -63,6 +63,11 @@ select { border: 1px solid var(--line); background: var(--paper); color: var(--i
 .level-number { flex: none; min-width: 2.8rem; height: 2.8rem; display: grid; place-items: center; border-radius: 10px; background: var(--wash); font-weight: 750; }
 .level p { margin-top: .2rem; }
 .notice { padding: .8rem; margin-top: 1rem; background: var(--wash); border-radius: 10px; }
+.hangul-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.hangul-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .4rem 1rem; }
+.hangul-card button { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+.hangul-letter { font-size: 1.75rem; }
+.hangul-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
 .tabs { position: sticky; bottom: 0; background: var(--card); border-top: 1px solid var(--line); padding: 5px 0 calc(5px + env(safe-area-inset-bottom)); }
 .tab-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
 .tabs a { display: grid; place-items: center; text-decoration: none; color: var(--muted); min-height: 50px; border-radius: 10px; font-size: .8rem; font-weight: 650; text-align: center; }

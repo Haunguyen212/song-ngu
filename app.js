@@ -1,6 +1,7 @@
 import { openDatabase, readSettings, saveSettings, makeBackup, parseBackup } from "./storage.js";
 import { hasOfflineSupport, startOffline, checkCache, hasUpdate, activateUpdate, checkForUpdate } from "./offline.js";
 import { playKorean } from "./speech.js";
+import { mountHangul } from "./hangul.js";
 
 const get = id => document.getElementById(id);
 const pages = [...document.querySelectorAll("[data-page]")];
@@ -8,6 +9,8 @@ const tabs = [...document.querySelectorAll("nav a")];
 const dateFormat = new Intl.DateTimeFormat("vi-VN", { dateStyle: "medium", timeStyle: "short" });
 let db;
 let settings;
+let refreshHangul;
+let pendingSave = Promise.resolve();
 let pendingImport;
 let fileRead = 0;
 let checkingOffline = 0;
@@ -39,7 +42,7 @@ async function loadRoadmap() {
     const response = await fetch("./roadmap.json");
     if (!response.ok) throw new Error("Không tải được lộ trình.");
     const { levels } = await response.json();
-    list.replaceChildren(...levels.map(level => {
+    list.replaceChildren(...levels.filter(level => level.id !== "hangul").map(level => {
       const article = document.createElement("article");
       article.className = "card level";
       const number = document.createElement("span");
@@ -64,6 +67,7 @@ async function loadRoadmap() {
 function renderSettings() {
   document.documentElement.dataset.theme = settings.theme;
   get("theme").value = settings.theme;
+  get("pass-mark").value = settings.passMark ?? 70;
   const summary = get("backup-summary");
   if (!settings.lastBackupAt) {
     summary.textContent = "Chưa có thông tin sao lưu trên thiết bị này.";
@@ -74,10 +78,16 @@ function renderSettings() {
   summary.textContent = `File sao lưu gần nhất được tạo lúc ${date}.${isOld ? " Đã đến lúc sao lưu lại." : ""}`;
 }
 
-async function updateSettings(next) {
-  await saveSettings(db, next);
-  settings = next;
-  renderSettings();
+function updateSettings(changes) {
+  const save = pendingSave.then(async () => {
+    const next = { ...settings, ...changes };
+    await saveSettings(db, next);
+    settings = next;
+    renderSettings();
+    refreshHangul?.();
+  });
+  pendingSave = save.catch(() => {});
+  return save;
 }
 
 async function describeStorage() {
@@ -109,7 +119,7 @@ async function renderOffline() {
   const ready = await checkCache();
   if (requestId !== checkingOffline) return;
   status.textContent = ready
-    ? "Đã tải xong khung app và lộ trình. Bạn có thể mở ngoại tuyến."
+    ? "Đã tải xong lộ trình và bài học Hangul. Bạn có thể mở ngoại tuyến."
     : "Chưa xác nhận tải xong. Hãy mở từ màn hình chính khi còn mạng và kiểm tra lại.";
   updateButton.textContent = hasUpdate() ? "Cài bản cập nhật" : "Kiểm tra cập nhật";
 }
@@ -161,12 +171,21 @@ get("update").onclick = async () => {
 get("theme").onchange = async event => {
   event.target.disabled = true;
   try {
-    await updateSettings({ ...settings, theme: event.target.value });
+    await updateSettings({ theme: event.target.value });
   } catch {
     renderSettings();
     notify("Không lưu được chế độ hiển thị.");
   } finally {
     event.target.disabled = false;
+  }
+};
+
+get("pass-mark").onchange = async event => {
+  try {
+    await updateSettings({ passMark: Number(event.target.value) });
+  } catch {
+    renderSettings();
+    notify("Không lưu được điểm đạt.");
   }
 };
 
@@ -193,7 +212,7 @@ get("export").onclick = async () => {
   link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 60_000);
   try {
-    await updateSettings({ ...settings, lastBackupAt: backup.exportedAt });
+    await updateSettings({ lastBackupAt: backup.exportedAt });
     notify("Đã tạo file JSON. Kiểm tra mục Tải về hoặc lưu vào Tệp để giữ bản sao.");
   } catch {
     notify("Đã tạo file JSON. Song Ngữ chưa lưu được ngày tạo trên thiết bị.");
@@ -238,10 +257,11 @@ get("apply-import").onclick = async event => {
   const backup = pendingImport;
   event.target.disabled = true;
   try {
-    await updateSettings({ theme: backup.theme, lastBackupAt: backup.exportedAt });
+    const { exportedAt, ...restored } = backup;
+    await updateSettings({ ...restored, lastBackupAt: exportedAt });
     clearImport();
     get("import").focus();
-    notify("Đã khôi phục cài đặt từ bản sao.");
+    notify("Đã khôi phục dữ liệu từ bản sao.");
   } catch {
     notify("Chưa khôi phục được. Dữ liệu cũ vẫn được giữ.");
   } finally {
@@ -254,7 +274,12 @@ async function initializeStorage() {
     db = await openDatabase();
     settings = await readSettings(db);
     renderSettings();
-    for (const id of ["theme", "export", "import"]) get(id).disabled = false;
+    for (const id of ["theme", "pass-mark", "export", "import"]) get(id).disabled = false;
+    try {
+      refreshHangul = await mountHangul(get("hangul"), () => settings, updateSettings);
+    } catch {
+      get("hangul").textContent = "Chưa mở được bài Hangul. Hãy kết nối mạng và mở lại ứng dụng.";
+    }
   } catch {
     get("backup-summary").textContent = "Chưa mở được bộ nhớ trên thiết bị. Hãy đóng rồi mở lại Song Ngữ.";
   }

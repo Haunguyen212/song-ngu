@@ -51,7 +51,8 @@
     </section>
     <section id="roadmap" data-page hidden>
       <h1 tabindex="-1">Lộ trình</h1>
-      <p class="intro">Các chặng học dự kiến. Cấp 0 sẽ có bài học và bài kiểm tra ở lượt 2.</p>
+      <p class="intro">Bắt đầu với bảng chữ cái và cách đọc tiếng Hàn.</p>
+      <div id="hangul" class="stack" aria-label="Bài học Hangul"></div>
       <div class="stack" id="levels"></div>
       <article class="card sources">
         <h2>Tài liệu chính thống</h2>
@@ -66,6 +67,15 @@
     <section id="settings" data-page hidden>
       <h1 tabindex="-1">Cài đặt</h1>
       <div class="stack">
+        <article class="card">
+          <h2>Mở khóa bài học</h2>
+          <label for="pass-mark">Điểm đạt (%)</label>
+          <select id="pass-mark" disabled>
+            <option value="50">50%</option><option value="60">60%</option>
+            <option value="70">70%</option><option value="80">80%</option>
+            <option value="90">90%</option><option value="100">100%</option>
+          </select>
+        </article>
         <article class="card">
           <h2>Giao diện</h2>
           <label for="theme">Chế độ hiển thị</label>
@@ -98,7 +108,7 @@
         </article>
         <article class="card">
           <h2>Kiểm tra phiên bản</h2>
-          <p class="muted" id="version">Khung ứng dụng · 1.0.0</p>
+          <p class="muted" id="version">Cấp 0 Hangul · 1.1.0</p>
           <button id="update" class="secondary" type="button">Kiểm tra cập nhật</button>
         </article>
         <article class="card">

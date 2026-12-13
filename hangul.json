@@ -1,0 +1,507 @@
+[
+  {
+    "id": "h1",
+    "title": "Nguyên âm dọc",
+    "body": "Nguyên âm dọc thường đặt bên phải phụ âm đầu. ㅇ đầu âm tiết giữ chỗ và không phát âm. Phiên âm Latin là ký hiệu gần đúng.",
+    "chapter": 1,
+    "reference": "letters",
+    "confidence": "high",
+    "cards": [
+      [
+        "ㅏ",
+        "아",
+        "a"
+      ],
+      [
+        "ㅑ",
+        "야",
+        "ya"
+      ],
+      [
+        "ㅓ",
+        "어",
+        "eo"
+      ],
+      [
+        "ㅕ",
+        "여",
+        "yeo"
+      ],
+      [
+        "ㅣ",
+        "이",
+        "i"
+      ]
+    ]
+  },
+  {
+    "id": "h2",
+    "title": "Nguyên âm ngang",
+    "body": "Các nguyên âm này nằm dưới phụ âm đầu. Với ㅡ, giữ môi không tròn. So sánh 오 và 우 bằng cả hình chữ và cách đặt môi.",
+    "chapter": 1,
+    "reference": "letters",
+    "confidence": "high",
+    "cards": [
+      [
+        "ㅗ",
+        "오",
+        "o"
+      ],
+      [
+        "ㅛ",
+        "요",
+        "yo"
+      ],
+      [
+        "ㅜ",
+        "우",
+        "u"
+      ],
+      [
+        "ㅠ",
+        "유",
+        "yu"
+      ],
+      [
+        "ㅡ",
+        "으",
+        "eu"
+      ]
+    ]
+  },
+  {
+    "id": "h3",
+    "title": "Phụ âm cơ bản 1",
+    "body": "Học phụ âm qua âm tiết có ㅏ. ㄹ đầu âm tiết thường đọc bằng một cú chạm lưỡi nhẹ. ㄱ và ㄷ thay đổi theo vị trí, nên tập bắt chước cả âm tiết.",
+    "chapter": 1,
+    "reference": "letters",
+    "confidence": "high",
+    "cards": [
+      [
+        "ㄱ",
+        "가",
+        "g"
+      ],
+      [
+        "ㄴ",
+        "나",
+        "n"
+      ],
+      [
+        "ㄷ",
+        "다",
+        "d"
+      ],
+      [
+        "ㄹ",
+        "라",
+        "r"
+      ],
+      [
+        "ㅁ",
+        "마",
+        "m"
+      ],
+      [
+        "ㅂ",
+        "바",
+        "b"
+      ],
+      [
+        "ㅅ",
+        "사",
+        "s"
+      ]
+    ]
+  },
+  {
+    "id": "h4",
+    "title": "Phụ âm cơ bản 2",
+    "body": "Đặt tay trước miệng để cảm nhận hơi bật rõ ở ㅊ, ㅋ, ㅌ, ㅍ. So sánh ㅇ ở đầu âm tiết với ㅇ ở cuối như trong 강.",
+    "chapter": 1,
+    "reference": "letters",
+    "confidence": "high",
+    "cards": [
+      [
+        "ㅇ",
+        "아",
+        "đầu âm tiết không phát âm"
+      ],
+      [
+        "ㅈ",
+        "자",
+        "j"
+      ],
+      [
+        "ㅊ",
+        "차",
+        "ch"
+      ],
+      [
+        "ㅋ",
+        "카",
+        "k"
+      ],
+      [
+        "ㅌ",
+        "타",
+        "t"
+      ],
+      [
+        "ㅍ",
+        "파",
+        "p"
+      ],
+      [
+        "ㅎ",
+        "하",
+        "h"
+      ]
+    ]
+  },
+  {
+    "id": "h5",
+    "title": "Ghép khối âm tiết",
+    "body": "Bắt đầu bằng phụ âm đầu, thêm nguyên âm rồi thêm phụ âm cuối nếu có. Đọc khối từ đầu đến cuối. Phụ âm cuối nằm dưới cả phần đầu và nguyên âm.",
+    "chapter": 2,
+    "reference": "letters",
+    "confidence": "high",
+    "cards": [
+      [
+        "ㄱ + ㅏ",
+        "가",
+        "ga"
+      ],
+      [
+        "ㄴ + ㅜ",
+        "누",
+        "nu"
+      ],
+      [
+        "ㅁ + ㅣ",
+        "미",
+        "mi"
+      ],
+      [
+        "ㅎ + ㅏ + ㄴ",
+        "한",
+        "han"
+      ],
+      [
+        "ㄱ + ㅡ + ㄹ",
+        "글",
+        "geul"
+      ],
+      [
+        "ㅇ + ㅗ + ㅁ",
+        "옴",
+        "om"
+      ]
+    ]
+  },
+  {
+    "id": "h6",
+    "title": "Nguyên âm ghép",
+    "body": "Ghi nhớ cả hình chữ. ㅐ và ㅔ thường nghe rất giống nhau trong tiếng Hàn hiện đại. Hãy dựa vào chính tả của từ khi viết.",
+    "chapter": 2,
+    "reference": "letters",
+    "confidence": "high",
+    "cards": [
+      [
+        "ㅐ",
+        "애",
+        "ae"
+      ],
+      [
+        "ㅒ",
+        "얘",
+        "yae"
+      ],
+      [
+        "ㅔ",
+        "에",
+        "e"
+      ],
+      [
+        "ㅖ",
+        "예",
+        "ye"
+      ],
+      [
+        "ㅘ",
+        "와",
+        "wa"
+      ],
+      [
+        "ㅙ",
+        "왜",
+        "wae"
+      ],
+      [
+        "ㅚ",
+        "외",
+        "oe"
+      ],
+      [
+        "ㅝ",
+        "워",
+        "wo"
+      ],
+      [
+        "ㅞ",
+        "웨",
+        "we"
+      ],
+      [
+        "ㅟ",
+        "위",
+        "wi"
+      ],
+      [
+        "ㅢ",
+        "의",
+        "ui"
+      ]
+    ]
+  },
+  {
+    "id": "h7",
+    "title": "Phụ âm căng",
+    "body": "Phân biệt phụ âm thường, phụ âm bật hơi và phụ âm căng. Thử nghe 가, 카, 까. Âm căng có ít hơi bật ra hơn âm bật hơi.",
+    "chapter": 2,
+    "reference": "letters",
+    "confidence": "high",
+    "cards": [
+      [
+        "ㄲ",
+        "까",
+        "kk"
+      ],
+      [
+        "ㄸ",
+        "따",
+        "tt"
+      ],
+      [
+        "ㅃ",
+        "빠",
+        "pp"
+      ],
+      [
+        "ㅆ",
+        "싸",
+        "ss"
+      ],
+      [
+        "ㅉ",
+        "짜",
+        "jj"
+      ]
+    ]
+  },
+  {
+    "id": "h8",
+    "title": "Bảy âm cuối",
+    "body": "Khi đọc riêng một âm tiết có 받침, âm cuối quy về một trong bảy nhóm. Với âm cuối ㄱ, ㄷ, ㅂ, giữ chỗ khép và tránh thêm nguyên âm sau đó.",
+    "chapter": 2,
+    "reference": "pronunciation",
+    "confidence": "high",
+    "cards": [
+      [
+        "밖",
+        "박",
+        "ㄱ"
+      ],
+      [
+        "눈",
+        "눈",
+        "ㄴ"
+      ],
+      [
+        "꽃",
+        "꼳",
+        "ㄷ"
+      ],
+      [
+        "달",
+        "달",
+        "ㄹ"
+      ],
+      [
+        "밤",
+        "밤",
+        "ㅁ"
+      ],
+      [
+        "앞",
+        "압",
+        "ㅂ"
+      ],
+      [
+        "강",
+        "강",
+        "ㅇ"
+      ]
+    ]
+  },
+  {
+    "id": "h9",
+    "title": "Phụ âm cuối kép",
+    "body": "Ở cuối từ hoặc trước phụ âm, nhiều cụm chỉ giữ lại một âm. Quy tắc phụ thuộc cụm và ngữ cảnh. Học các ví dụ dưới đây theo từng từ.",
+    "chapter": 3,
+    "reference": "pronunciation",
+    "confidence": "high",
+    "cards": [
+      [
+        "넋",
+        "넉",
+        "chỉ giữ ㄱ"
+      ],
+      [
+        "앉다",
+        "안따",
+        "ㄵ → ㄴ và ㄷ đọc căng"
+      ],
+      [
+        "읽다",
+        "익따",
+        "ㄺ → ㄱ và ㄷ đọc căng"
+      ],
+      [
+        "삶",
+        "삼",
+        "ㄻ → ㅁ"
+      ],
+      [
+        "값",
+        "갑",
+        "ㅄ → ㅂ"
+      ]
+    ]
+  },
+  {
+    "id": "h10",
+    "title": "Nối âm",
+    "body": "Trong các mẫu dưới đây, khi phụ âm cuối gặp tiểu từ hoặc đuôi bắt đầu bằng nguyên âm, phụ âm chuyển sang đầu âm tiết sau. ㅇ trong 강 vẫn đọc là âm ng cuối.",
+    "chapter": 3,
+    "reference": "pronunciation",
+    "confidence": "high",
+    "cards": [
+      [
+        "밥을",
+        "바블",
+        "ㅂ chuyển sang đầu âm tiết sau"
+      ],
+      [
+        "옷이",
+        "오시",
+        "ㅅ chuyển sang đầu âm tiết sau"
+      ],
+      [
+        "꽃을",
+        "꼬츨",
+        "ㅊ chuyển sang đầu âm tiết sau"
+      ],
+      [
+        "문을",
+        "무늘",
+        "ㄴ chuyển sang đầu âm tiết sau"
+      ],
+      [
+        "값이",
+        "갑씨",
+        "ㅂ giữ ở cuối và ㅅ đọc căng ở đầu âm tiết sau"
+      ]
+    ]
+  },
+  {
+    "id": "h11",
+    "title": "Biến âm cơ bản",
+    "body": "Đọc cả từ. Một số mẫu thường gặp là đồng hóa âm mũi, biến thành ㄹ, căng hóa, bật hơi do ㅎ và vòm hóa trước 이.",
+    "chapter": 3,
+    "reference": "pronunciation",
+    "confidence": "high",
+    "cards": [
+      [
+        "국물",
+        "궁물",
+        "ㄱ → ㅇ trước ㅁ"
+      ],
+      [
+        "받는",
+        "반는",
+        "ㄷ → ㄴ trước ㄴ"
+      ],
+      [
+        "신라",
+        "실라",
+        "ㄴ và ㄹ → ㄹㄹ trong từ này"
+      ],
+      [
+        "학교",
+        "학꾜",
+        "ㄱ sau âm cuối ㄱ đọc căng"
+      ],
+      [
+        "좋다",
+        "조타",
+        "ㅎ kết hợp ㄷ thành ㅌ"
+      ],
+      [
+        "같이",
+        "가치",
+        "ㅌ và 이 thành 치"
+      ]
+    ]
+  },
+  {
+    "id": "h12",
+    "title": "Đọc từ ngắn",
+    "body": "Tách từ thành từng khối rồi đọc cả từ. Các từ ở đây dùng để luyện đọc Hangul, với nghĩa tiếng Việt để tự kiểm tra.",
+    "chapter": 3,
+    "reference": "letters",
+    "confidence": "high",
+    "cards": [
+      [
+        "나무",
+        "나무",
+        "cây"
+      ],
+      [
+        "바다",
+        "바다",
+        "biển"
+      ],
+      [
+        "우유",
+        "우유",
+        "sữa"
+      ],
+      [
+        "사과",
+        "사과",
+        "quả táo"
+      ],
+      [
+        "모자",
+        "모자",
+        "mũ"
+      ],
+      [
+        "하늘",
+        "하늘",
+        "bầu trời"
+      ],
+      [
+        "학교",
+        "학꾜",
+        "trường học"
+      ],
+      [
+        "한국",
+        "한국",
+        "Hàn Quốc"
+      ]
+    ]
+  }
+]
