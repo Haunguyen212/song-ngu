@@ -181,7 +181,21 @@
         ],
         "explanation": "보- và -아요 rút gọn thành 봐요."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Trò chuyện sau giờ học",
+      "lines": [
+        [
+          "저녁에 뭐 해요?",
+          "Buổi tối bạn làm gì?"
+        ],
+        [
+          "책을 읽어요.",
+          "Tôi đọc sách."
+        ]
+      ],
+      "task": "Đổi sách thành một hoạt động khác rồi chọn 을 hoặc 를."
+    }
   },
   {
     "title": "Đi mua bánh mì và sữa",
@@ -365,7 +379,21 @@
         ],
         "explanation": "사요 là mua. 우유를 là đối tượng được mua."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Đi mua đồ",
+      "lines": [
+        [
+          "뭐 사요?",
+          "Bạn mua gì?"
+        ],
+        [
+          "우유하고 바나나를 사요.",
+          "Tôi mua sữa và chuối."
+        ]
+      ],
+      "task": "Nói hai món bạn muốn mua, nối bằng 하고."
+    }
   },
   {
     "title": "Đếm đồ vật và nói lời nhờ",
@@ -564,6 +592,20 @@
         ],
         "explanation": "Thân 가- kết thúc bằng nguyên âm, thêm -세요."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Gọi món",
+      "lines": [
+        [
+          "어서 오세요.",
+          "Xin chào quý khách."
+        ],
+        [
+          "커피 두 잔 주세요.",
+          "Cho tôi hai ly cà phê."
+        ]
+      ],
+      "task": "Gọi một thức uống và một món ăn, dùng đúng đơn vị đếm."
+    }
   }
 ]

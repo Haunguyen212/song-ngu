@@ -9,23 +9,33 @@
     "cards": [
       [
         "동아리",
-        "",
+        "dongari",
         "câu lạc bộ"
       ],
       [
         "모임",
-        "",
+        "moim",
         "buổi gặp"
       ],
       [
         "먼저",
-        "",
+        "meonjeo",
         "trước"
       ],
       [
         "전화하다",
-        "",
+        "jeonhwahada",
         "gọi điện"
+      ],
+      [
+        "같이",
+        "gachi",
+        "cùng nhau"
+      ],
+      [
+        "약속",
+        "yaksok",
+        "cuộc hẹn hoặc lời hứa"
       ]
     ],
     "grammar": [
@@ -155,7 +165,21 @@
         ],
         "explanation": "-(으)ㄹ래요? hỏi ý người nghe hoặc rủ làm chung."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Rủ và nhận lời",
+      "lines": [
+        [
+          "금요일에 같이 저녁 먹을래요?",
+          "Thứ Sáu mình ăn tối cùng nhau nhé?"
+        ],
+        [
+          "좋아요. 제가 먼저 연락할게요.",
+          "Được. Tôi sẽ liên lạc trước."
+        ]
+      ],
+      "task": "Rủ làm một việc rồi dùng -(으)ㄹ게요 để đáp lại."
+    }
   },
   {
     "id": "s2b-2",
@@ -167,23 +191,33 @@
     "cards": [
       [
         "입구",
-        "",
+        "ipgu",
         "lối vào"
       ],
       [
         "장소",
-        "",
+        "jangso",
         "địa điểm"
       ],
       [
         "거리",
-        "",
+        "geori",
         "khoảng cách"
       ],
       [
         "걸리다",
-        "",
+        "geollida",
         "mất thời gian"
+      ],
+      [
+        "길",
+        "gil",
+        "đường"
+      ],
+      [
+        "근처",
+        "geuncheo",
+        "khu vực gần đó"
       ]
     ],
     "grammar": [
@@ -313,7 +347,21 @@
         ],
         "explanation": "-ㄹ bổ nghĩa cho 장소 với hành động dự kiến."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Hẹn nơi gặp",
+      "lines": [
+        [
+          "역에서 걸으면 오래 걸려요?",
+          "Đi bộ từ ga có lâu không?"
+        ],
+        [
+          "역에서부터 우리가 만날 카페까지 십 분쯤 걸려요.",
+          "Từ ga đến quán nơi mình sẽ gặp mất khoảng mười phút."
+        ]
+      ],
+      "task": "Nói khoảng thời gian đến nơi bạn sẽ gặp bạn bè."
+    }
   },
   {
     "id": "s2b-3",
@@ -325,23 +373,33 @@
     "cards": [
       [
         "할머니",
-        "",
+        "halmeoni",
         "bà"
       ],
       [
         "목걸이",
-        "",
+        "mokgeori",
         "dây chuyền"
       ],
       [
         "직접",
-        "",
+        "jikjeop",
         "đích thân"
       ],
       [
         "추억",
-        "",
+        "chueok",
         "kỷ niệm"
+      ],
+      [
+        "편지",
+        "pyeonji",
+        "thư"
+      ],
+      [
+        "선물",
+        "seonmul",
+        "quà"
       ]
     ],
     "grammar": [
@@ -476,7 +534,21 @@
         ],
         "explanation": "보내신 kết hợp tôn kính -시- và dạng bổ nghĩa đã hoàn thành."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Kể về món đồ quý",
+      "lines": [
+        [
+          "그 가방은 어디에서 샀어요?",
+          "Bạn mua túi đó ở đâu?"
+        ],
+        [
+          "할머니께서 만드신 거예요. 동생에게도 하나 주셨어요.",
+          "Bà tôi làm. Bà cũng cho em tôi một cái."
+        ]
+      ],
+      "task": "Giới thiệu một món đồ và dùng kính ngữ khi nói về người làm."
+    }
   },
   {
     "id": "s2b-4",
@@ -488,23 +560,33 @@
     "cards": [
       [
         "중학교",
-        "",
+        "junghakgyo",
         "trường trung học cơ sở"
       ],
       [
         "길",
-        "",
+        "gil",
         "đường"
       ],
       [
         "알려 주다",
-        "",
+        "allyeo juda",
         "chỉ cho"
       ],
       [
         "우연히",
-        "",
+        "uyeonhi",
         "tình cờ"
+      ],
+      [
+        "친구",
+        "chingu",
+        "bạn"
+      ],
+      [
+        "만나다",
+        "mannada",
+        "gặp"
       ]
     ],
     "grammar": [
@@ -634,7 +716,21 @@
         ],
         "explanation": "-다가 nêu một việc xảy ra giữa chừng hành động trước."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Gặp bạn giữa đường",
+      "lines": [
+        [
+          "오늘 일찍 집에 갔어요?",
+          "Hôm nay bạn về nhà sớm à?"
+        ],
+        [
+          "집에 가다가 친구를 만났어요. 친구가 가까운 가게를 알려 줬어요.",
+          "Đang về nhà thì tôi gặp bạn. Bạn chỉ cho tôi một cửa hàng gần đó."
+        ]
+      ],
+      "task": "Kể việc xảy ra giữa chừng và một điều ai đó giúp bạn."
+    }
   },
   {
     "id": "s2b-5",
@@ -646,23 +742,33 @@
     "cards": [
       [
         "공연",
-        "",
+        "gongyeon",
         "buổi biểu diễn"
       ],
       [
         "관객",
-        "",
+        "gwangaek",
         "khán giả"
       ],
       [
         "사진",
-        "",
+        "sajin",
         "ảnh"
       ],
       [
         "규칙",
-        "",
+        "gyuchik",
         "quy tắc"
+      ],
+      [
+        "핸드폰",
+        "haendeupon",
+        "điện thoại di động"
+      ],
+      [
+        "사용하다",
+        "sayonghada",
+        "sử dụng"
       ]
     ],
     "grammar": [
@@ -792,7 +898,21 @@
         ],
         "explanation": "-지 마세요 là yêu cầu lịch sự đừng làm việc gì."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Giữ quy tắc ở buổi diễn",
+      "lines": [
+        [
+          "오늘 관객이 많네요.",
+          "Hôm nay đông khán giả nhỉ."
+        ],
+        [
+          "네. 공연 중에는 사진을 찍지 마세요.",
+          "Vâng. Xin đừng chụp ảnh trong buổi diễn."
+        ]
+      ],
+      "task": "Nhận xét một điều mới thấy rồi nhắc người nghe một nội quy."
+    }
   },
   {
     "id": "s2b-6",
@@ -804,23 +924,33 @@
     "cards": [
       [
         "도서관",
-        "",
+        "doseogwan",
         "thư viện"
       ],
       [
         "컴퓨터",
-        "",
+        "keompyuteo",
         "máy tính"
       ],
       [
         "사용하다",
-        "",
+        "sayonghada",
         "sử dụng"
       ],
       [
         "조용히",
-        "",
+        "joyonghi",
         "yên lặng"
+      ],
+      [
+        "금지",
+        "geumji",
+        "cấm"
+      ],
+      [
+        "노트북",
+        "noteubuk",
+        "máy tính xách tay"
       ]
     ],
     "grammar": [
@@ -950,7 +1080,21 @@
         ],
         "explanation": "-아/어도 돼요? dùng để xin phép."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Xin dùng máy",
+      "lines": [
+        [
+          "여기에서 컴퓨터를 써도 돼요?",
+          "Tôi dùng máy tính ở đây được không?"
+        ],
+        [
+          "네. 그런데 도서관에서 크게 말하면 안 돼요.",
+          "Được. Nhưng không được nói lớn trong thư viện."
+        ]
+      ],
+      "task": "Hỏi được phép làm một việc không, rồi nói một việc bị cấm."
+    }
   },
   {
     "id": "s2b-7",
@@ -962,23 +1106,33 @@
     "cards": [
       [
         "소식",
-        "",
+        "sosik",
         "tin tức"
       ],
       [
         "이야기",
-        "",
+        "iyagi",
         "câu chuyện"
       ],
       [
         "듣다",
-        "",
+        "deutda",
         "nghe"
       ],
       [
         "성격",
-        "",
+        "seonggyeok",
         "tính cách"
+      ],
+      [
+        "외모",
+        "oemo",
+        "ngoại hình"
+      ],
+      [
+        "말하다",
+        "malhada",
+        "nói"
       ]
     ],
     "grammar": [
@@ -1113,7 +1267,21 @@
         ],
         "explanation": "한테서 chỉ người cung cấp thông tin."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Kể nghe tin từ đâu",
+      "lines": [
+        [
+          "그 소식을 어디에서 들었어요?",
+          "Bạn nghe thông tin đó ở đâu?"
+        ],
+        [
+          "친구한테서 들었어요. 궁금하면 같이 물어봐요.",
+          "Tôi nghe từ bạn. Nếu tò mò thì mình cùng hỏi nhé."
+        ]
+      ],
+      "task": "Nói nguồn tin và dùng -(으)니까 để nêu lý do cho một lời khuyên."
+    }
   },
   {
     "id": "s2b-8",
@@ -1125,23 +1293,33 @@
     "cards": [
       [
         "머리",
-        "",
+        "meori",
         "tóc"
       ],
       [
         "길다",
-        "",
+        "gilda",
         "dài"
       ],
       [
         "짧다",
-        "",
+        "jjalda",
         "ngắn"
       ],
       [
         "예전",
-        "",
+        "yejeon",
         "trước đây"
+      ],
+      [
+        "지금",
+        "jigeum",
+        "bây giờ"
+      ],
+      [
+        "어리다",
+        "eorida",
+        "còn nhỏ tuổi"
       ]
     ],
     "grammar": [
@@ -1271,7 +1449,21 @@
         ],
         "explanation": "밖에 kết hợp với phủ định 없어요 để nêu giới hạn."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Nhìn lại ảnh cũ",
+      "lines": [
+        [
+          "예전에는 머리가 길었네요.",
+          "Trước kia tóc bạn dài nhỉ."
+        ],
+        [
+          "네, 지금은 짧아요. 그때 사진은 한 장밖에 없어요.",
+          "Vâng, bây giờ tóc tôi ngắn. Tôi chỉ có một ảnh hồi đó."
+        ]
+      ],
+      "task": "So sánh trước và nay, rồi dùng 밖에 với phủ định."
+    }
   },
   {
     "id": "s2b-9",
@@ -1283,23 +1475,33 @@
     "cards": [
       [
         "희망",
-        "",
+        "huimang",
         "mong muốn"
       ],
       [
         "관심",
-        "",
+        "gwansim",
         "mối quan tâm"
       ],
       [
         "참가하다",
-        "",
+        "chamgahada",
         "tham gia"
       ],
       [
         "한 번",
-        "",
+        "han beon",
         "một lần"
+      ],
+      [
+        "꿈",
+        "kkum",
+        "ước mơ"
+      ],
+      [
+        "바라다",
+        "barada",
+        "mong"
       ]
     ],
     "grammar": [
@@ -1429,7 +1631,21 @@
         ],
         "explanation": "-기 때문에 nối nguyên nhân với kết quả."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Giải thích vì sao tham gia",
+      "lines": [
+        [
+          "왜 이 모임에 왔어요?",
+          "Vì sao bạn đến buổi gặp này?"
+        ],
+        [
+          "운동을 좋아하기 때문에 왔어요. 저도 한 번 해 보고 싶은데요.",
+          "Tôi đến vì thích vận động. Tôi cũng muốn thử một lần."
+        ]
+      ],
+      "task": "Nói một lý do và thử kết lời bằng -는데요."
+    }
   },
   {
     "id": "s2b-10",
@@ -1441,23 +1657,33 @@
     "cards": [
       [
         "위험하다",
-        "",
+        "wiheomhada",
         "nguy hiểm"
       ],
       [
         "가파르다",
-        "",
+        "gapareuda",
         "dốc"
       ],
       [
         "헬멧",
-        "",
+        "helmet",
         "mũ bảo hiểm"
       ],
       [
         "안전하다",
-        "",
+        "anjeonhada",
         "an toàn"
+      ],
+      [
+        "자전거",
+        "jajeongeo",
+        "xe đạp"
+      ],
+      [
+        "천천히",
+        "cheoncheonhi",
+        "chậm rãi"
       ]
     ],
     "grammar": [
@@ -1587,7 +1813,21 @@
         ],
         "explanation": "-는 편이다 diễn tả xu hướng tương đối."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Nhận xét đường đi",
+      "lines": [
+        [
+          "이 길은 가파른 편이에요.",
+          "Đường này khá dốc."
+        ],
+        [
+          "그럼 자전거를 천천히 타요.",
+          "Vậy mình đạp xe chậm nhé."
+        ]
+      ],
+      "task": "Dùng -는 편이다 để nêu xu hướng và -게 để nói cách làm."
+    }
   },
   {
     "id": "s2b-11",
@@ -1599,23 +1839,33 @@
     "cards": [
       [
         "처음",
-        "",
+        "cheoeum",
         "ban đầu"
       ],
       [
         "이제",
-        "",
+        "ije",
         "bây giờ"
       ],
       [
         "익숙하다",
-        "",
+        "iksukada",
         "quen"
       ],
       [
         "답답하다",
-        "",
+        "dapdapada",
         "bức bối"
+      ],
+      [
+        "편하다",
+        "pyeonhada",
+        "thoải mái"
+      ],
+      [
+        "모르다",
+        "moreuda",
+        "không biết"
       ]
     ],
     "grammar": [
@@ -1750,7 +2000,21 @@
         ],
         "explanation": "에서는 làm nổi bật nơi diễn ra hành động hoặc dùng để đối chiếu."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Kể thay đổi khi đã quen",
+      "lines": [
+        [
+          "이제 이 동네가 익숙해?",
+          "Giờ cậu quen khu này chưa?"
+        ],
+        [
+          "응, 이제는 길을 잘 알아.",
+          "Ừ, giờ mình biết đường rồi."
+        ]
+      ],
+      "task": "Nói hai câu thân mật với bạn thân, dùng 에서는 để đối chiếu nơi chốn."
+    }
   },
   {
     "id": "s2b-12",
@@ -1762,23 +2026,33 @@
     "cards": [
       [
         "카페",
-        "",
+        "kape",
         "quán cà phê"
       ],
       [
         "운영하다",
-        "",
+        "unyeonghada",
         "điều hành"
       ],
       [
         "변화",
-        "",
+        "byeonhwa",
         "thay đổi"
       ],
       [
         "기회",
-        "",
+        "gihoe",
         "cơ hội"
+      ],
+      [
+        "시작하다",
+        "sijakada",
+        "bắt đầu"
+      ],
+      [
+        "일하다",
+        "ilhada",
+        "làm việc"
       ]
     ],
     "grammar": [
@@ -1908,6 +2182,20 @@
         ],
         "explanation": "-게 되다 chỉ sự thay đổi dẫn đến hoàn cảnh mới."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Kể cơ hội mới",
+      "lines": [
+        [
+          "다음 달부터 카페에서 일해요?",
+          "Từ tháng sau bạn làm ở quán cà phê à?"
+        ],
+        [
+          "네, 다음 달부터 언니처럼 제 카페를 운영하게 됐어요.",
+          "Vâng, từ tháng sau tôi sẽ điều hành quán của mình như chị."
+        ]
+      ],
+      "task": "So sánh với một người bằng 처럼 rồi kể một việc mới bằng -게 됐어요."
+    }
   }
 ]

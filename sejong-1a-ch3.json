@@ -191,7 +191,21 @@
         ],
         "explanation": "오늘 là hôm nay và thường đứng trực tiếp trước phần còn lại của câu."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Hỏi giờ học",
+      "lines": [
+        [
+          "수업은 몇 시에 시작해요?",
+          "Lớp bắt đầu lúc mấy giờ?"
+        ],
+        [
+          "오전 열 시 이십 분에 시작해요.",
+          "Bắt đầu lúc 10 giờ 20 sáng."
+        ]
+      ],
+      "task": "Tự nói giờ 8:15 sáng rồi so lại số dùng cho giờ và phút."
+    }
   },
   {
     "title": "Nói về thời tiết và mùa",
@@ -380,7 +394,21 @@
         ],
         "explanation": "여름 là mùa hè. 더워요 là nóng."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Nói về hôm nay",
+      "lines": [
+        [
+          "오늘 추워요?",
+          "Hôm nay trời lạnh không?"
+        ],
+        [
+          "아니요, 안 추워요.",
+          "Không, trời không lạnh."
+        ]
+      ],
+      "task": "Nói hai câu về thời tiết nơi bạn ở, một câu có 안."
+    }
   },
   {
     "title": "Kể về hoạt động cuối tuần",
@@ -569,7 +597,21 @@
         ],
         "explanation": "도서관에서 chỉ nơi gặp bạn."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Kể chuyện hôm qua",
+      "lines": [
+        [
+          "어제 뭐 했어요?",
+          "Hôm qua bạn làm gì?"
+        ],
+        [
+          "집에서 영화를 봤어요.",
+          "Tôi xem phim ở nhà."
+        ]
+      ],
+      "task": "Đổi địa điểm và hành động, giữ 에서 và đuôi quá khứ."
+    }
   },
   {
     "title": "Rủ bạn và hẹn kế hoạch",
@@ -757,6 +799,20 @@
         ],
         "explanation": "Thân 만들- đã có ㄹ cuối nên nối -까요?."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Hẹn gặp",
+      "lines": [
+        [
+          "같이 영화 볼까요?",
+          "Mình xem phim cùng nhau nhé?"
+        ],
+        [
+          "좋아요. 몇 시에 만날까요?",
+          "Được. Mình gặp lúc mấy giờ?"
+        ]
+      ],
+      "task": "Đề nghị một hoạt động rồi hỏi giờ gặp bằng -(으)ㄹ까요."
+    }
   }
 ]

@@ -1,9 +1,12 @@
-import { playKorean } from "./speech.js";
+import { playKorean, playKoreanDialogue } from "./speech.js";
 
 const sources = {
   letters: "https://www.korean.go.kr/eng_hangeul/principle/001.html",
   pronunciation: "https://www.korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002",
   sejong: "https://nuri.iksi.or.kr/front/cms/contents/layout2/learningsejong/detail.do?csCmsMastrSeq=15203&menuSn=649"
+};
+const learnerEntries = {
+  "정류장": 62519, "짧다": 71363, "밝다": 62105, "박물관": 36677
 };
 
 function element(tag, text, className) {
@@ -27,6 +30,61 @@ function shuffled(values) {
     [result[i], result[j]] = [result[j], result[i]];
   }
   return result;
+}
+
+function dialogueCard(dialogue, drill, status) {
+  const card = element("article", "", "card lesson-dialogue");
+  card.append(element("h3", dialogue.title));
+  const script = dialogue.lines.map(([ko], index) => `${index % 2 ? "나" : "가"}: ${ko}`).join("\n");
+  for (const [index, [ko]] of dialogue.lines.entries()) {
+    const line = element("p", `${index % 2 ? "B" : "A"} · ${ko}`);
+    line.lang = "ko";
+    card.append(line);
+  }
+  card.append(button("Nghe hội thoại", async event => {
+    const control = event.currentTarget;
+    control.disabled = true;
+    status.textContent = "";
+    try { await playKoreanDialogue(script); }
+    catch { status.textContent = "Chưa phát được giọng Hàn trên thiết bị này."; }
+    finally { control.disabled = false; }
+  }));
+  const translation = element("details");
+  translation.append(element("summary", "Xem nghĩa tiếng Việt"));
+  dialogue.lines.forEach(([, vi], index) => translation.append(element("p", `${index % 2 ? "B" : "A"} · ${vi}`)));
+  card.append(translation, element("h4", "Luyện nói"), element("p", dialogue.task));
+  if (drill) card.append(writingPractice(drill));
+  return card;
+}
+
+function writingPractice(drill) {
+  const form = element("form", "", "lesson-writing");
+  const label = element("label", drill.prompt);
+  const answer = element("input");
+  answer.type = "text";
+  answer.lang = "ko";
+  answer.inputMode = "text";
+  answer.autocapitalize = "off";
+  answer.autocomplete = "off";
+  answer.spellcheck = false;
+  answer.required = true;
+  answer.maxLength = 120;
+  answer.placeholder = "Nhập phần còn thiếu bằng Hangul";
+  label.append(answer);
+  const check = element("button", "Đối chiếu đáp án");
+  check.type = "submit";
+  const feedback = element("p", "", "muted");
+  feedback.setAttribute("role", "status");
+  const normalize = value => value.normalize("NFC").trim().replace(/\s+/g, " ").replace(/[.?!。？！]+$/u, "");
+  form.onsubmit = event => {
+    event.preventDefault();
+    if (!normalize(answer.value)) { feedback.textContent = "Hãy nhập phần còn thiếu."; return; }
+    const matches = normalize(answer.value) === normalize(drill.answer);
+    feedback.textContent = matches ? `Khớp đáp án mẫu. ${drill.explanation}`
+      : `Đáp án mẫu là ${drill.answer}. ${drill.explanation}`;
+  };
+  form.append(element("h4", "Tự viết"), label, check, feedback);
+  return form;
 }
 
 export async function mountHangul(root, read, write, course = {}) {
@@ -135,6 +193,12 @@ export async function mountHangul(root, read, write, course = {}) {
       if (sejong) {
         const actions = element("div", "", "actions lesson-card-actions");
         if (vocabulary) {
+          const learnerDict = element("a", "Từ điển Hàn–Việt ↗");
+          learnerDict.href = learnerEntries[written]
+            ? `https://krdict.korean.go.kr/vie/dicSearch/wordLinkViewPopup?ParaWordNo=${learnerEntries[written]}&nation=vie&nationCode=2`
+            : "https://krdict.korean.go.kr/vie/mainAction";
+          learnerDict.target = "_blank";
+          learnerDict.rel = "noopener noreferrer";
           const lookup = element("a", "우리말샘 ↗");
           lookup.href = "https://opendict.korean.go.kr/search/searchResult?query=" + encodeURIComponent(written);
           lookup.target = "_blank";
@@ -143,14 +207,17 @@ export async function mountHangul(root, read, write, course = {}) {
           naver.href = "https://korean.dict.naver.com/koendict/#/search?query=" + encodeURIComponent(written);
           naver.target = "_blank";
           naver.rel = "noopener noreferrer";
-          actions.append(lookup, naver);
+          actions.append(learnerDict, lookup, naver);
         }
         actions.append(flagContent(written, `${reading} · ${meaning}`, lesson.title));
         card.append(actions);
       }
       root.append(card);
     }
-    if (sejong) root.append(element("h3", "Từ vựng"));
+    if (sejong) {
+      root.append(element("h3", "Từ vựng"));
+      if (lesson.dialogue) root.append(element("p", "Dùng chữ Latin để gợi nhớ cách đọc. Để nghe nối âm và ngữ điệu, bấm Nghe bên cạnh chữ Hàn.", "muted"));
+    }
     lesson.cards.forEach(card => addCard(card, true));
     if (sejong) {
       root.append(element("h3", "Ngữ pháp"));
@@ -161,6 +228,7 @@ export async function mountHangul(root, read, write, course = {}) {
       }
       root.append(element("h3", "Ví dụ tự soạn"));
       lesson.examples.forEach(card => addCard(card, false));
+      if (lesson.dialogue) root.append(dialogueCard(lesson.dialogue, lesson.questions.filter(q => q.type === "fill").at(-1), status));
     }
     const history = read().attempts?.[lesson.id] ?? [];
     if (history.length) {

@@ -74,6 +74,9 @@ select { border: 1px solid var(--line); background: var(--paper); color: var(--i
 .lesson-card-actions { grid-column: 1 / -1; align-items: center; flex-wrap: wrap; }
 .lesson-card-actions button { grid-column: auto; grid-row: auto; }
 .course-book > summary { cursor: pointer; font-weight: 750; }
+.lesson-dialogue details { margin-top: .85rem; }
+.lesson-writing { margin-top: 1rem; padding-top: .25rem; border-top: 1px solid var(--line); }
+.lesson-writing input { display: block; margin-top: .4rem; width: 100%; min-height: 44px; padding: .65rem; border: 1px solid var(--line); border-radius: 9px; font: inherit; color: var(--ink); background: var(--paper); }
 .hangul-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
 .tabs { position: sticky; bottom: 0; background: var(--card); border-top: 1px solid var(--line); padding: 5px 0 calc(5px + env(safe-area-inset-bottom)); }
 .tab-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }

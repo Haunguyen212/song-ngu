@@ -181,7 +181,21 @@
         ],
         "explanation": "안녕하세요 là lời chào lịch sự phổ biến."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Gặp bạn học mới",
+      "lines": [
+        [
+          "안녕하세요? 저는 유나예요.",
+          "Xin chào, tôi là Yuna."
+        ],
+        [
+          "안녕하세요? 저는 민이에요.",
+          "Xin chào, tôi là Min."
+        ]
+      ],
+      "task": "Thay tên rồi thêm một câu giới thiệu nghề của bạn."
+    }
   },
   {
     "title": "Hỏi và nói số điện thoại",
@@ -379,7 +393,21 @@
         ],
         "explanation": "전화번호 là số điện thoại."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Xin số để liên lạc",
+      "lines": [
+        [
+          "전화번호가 뭐예요?",
+          "Số điện thoại của bạn là gì?"
+        ],
+        [
+          "전화번호 끝 네 자리는 이삼오팔이에요.",
+          "Bốn số cuối là 2358."
+        ]
+      ],
+      "task": "Đọc một nhóm bốn số giả định bằng số Hán Hàn, dùng 공 cho số 0."
+    }
   },
   {
     "title": "Đồ vật ở đâu?",
@@ -568,6 +596,20 @@
         ],
         "explanation": "어디에 hỏi ở vị trí nào."
       }
-    ]
+    ],
+    "dialogue": {
+      "title": "Tìm đồ trong phòng",
+      "lines": [
+        [
+          "가방이 어디에 있어요?",
+          "Cặp ở đâu?"
+        ],
+        [
+          "의자 옆에 있어요.",
+          "Ở cạnh ghế."
+        ]
+      ],
+      "task": "Chỉ một vật trong phòng và nói vị trí của nó bằng 에 있어요."
+    }
   }
 ]

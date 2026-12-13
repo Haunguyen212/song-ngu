@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "song-ngu:" + self.registration.scope + ":";
-const CACHE_NAME = CACHE_PREFIX + "2.1.0";
+const CACHE_NAME = CACHE_PREFIX + "2.2.0";
 const FILES = [
   "./index.html", "./app.css", "./app.js", "./storage.js", "./offline.js", "./speech.js",
   "./manifest.json", "./roadmap.json", "./icon-192.png", "./icon-512.png",
