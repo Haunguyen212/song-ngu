@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "s3a-1",
+    "title": "Hỏi thăm bạn lâu ngày",
+    "page": 13,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "안부",
+        "",
+        "lời hỏi thăm"
+      ],
+      [
+        "요즘",
+        "",
+        "dạo này"
+      ],
+      [
+        "지내다",
+        "",
+        "sống hoặc trải qua"
+      ],
+      [
+        "오랜만",
+        "",
+        "sau thời gian dài"
+      ]
+    ],
+    "grammar": [
+      [
+        "-니?",
+        "Đuôi câu hỏi thân mật, thường dùng với người nhỏ tuổi hoặc rất thân."
+      ],
+      [
+        "-자",
+        "Rủ cùng làm ở mức thân mật."
+      ]
+    ],
+    "examples": [
+      [
+        "요즘 어떻게 지내니?",
+        "",
+        "Dạo này cậu thế nào?"
+      ],
+      [
+        "다음 주에 만나자.",
+        "",
+        "Tuần tới gặp nhau nhé."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "안부 có nghĩa gì?",
+        "answer": "lời hỏi thăm",
+        "options": [
+          "dạo này",
+          "sống hoặc trải qua",
+          "sau thời gian dài"
+        ],
+        "explanation": "안부 nghĩa là lời hỏi thăm."
+      },
+      {
+        "type": "choice",
+        "prompt": "요즘 có nghĩa gì?",
+        "answer": "dạo này",
+        "options": [
+          "lời hỏi thăm",
+          "sống hoặc trải qua",
+          "sau thời gian dài"
+        ],
+        "explanation": "요즘 nghĩa là dạo này."
+      },
+      {
+        "type": "choice",
+        "prompt": "지내다 có nghĩa gì?",
+        "answer": "sống hoặc trải qua",
+        "options": [
+          "lời hỏi thăm",
+          "dạo này",
+          "sau thời gian dài"
+        ],
+        "explanation": "지내다 nghĩa là sống hoặc trải qua."
+      },
+      {
+        "type": "choice",
+        "prompt": "오랜만 có nghĩa gì?",
+        "answer": "sau thời gian dài",
+        "options": [
+          "lời hỏi thăm",
+          "dạo này",
+          "sống hoặc trải qua"
+        ],
+        "explanation": "오랜만 nghĩa là sau thời gian dài."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Dạo này cậu thế nào? »",
+        "answer": "요즘 어떻게 지내니?",
+        "options": [
+          "다음 주에 만나자.",
+          "안부",
+          "요즘"
+        ],
+        "explanation": "Mẫu -니?. Đuôi câu hỏi thân mật, thường dùng với người nhỏ tuổi hoặc rất thân."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tuần tới gặp nhau nhé. »",
+        "answer": "다음 주에 만나자.",
+        "options": [
+          "요즘 어떻게 지내니?",
+          "안부",
+          "요즘"
+        ],
+        "explanation": "Mẫu -자. Rủ cùng làm ở mức thân mật."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "다음 주에 만나자.",
+        "answer": "Tuần tới gặp nhau nhé.",
+        "options": [
+          "Dạo này cậu thế nào?",
+          "lời hỏi thăm",
+          "dạo này"
+        ],
+        "explanation": "다음 주에 만나자. nghĩa là Tuần tới gặp nhau nhé."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Dạo này cậu thế nào? »",
+        "answer": "요즘 어떻게 지내니?",
+        "options": [
+          "요즘",
+          "어떻게 지내니?"
+        ],
+        "explanation": "Mẫu -니?. Đuôi câu hỏi thân mật, thường dùng với người nhỏ tuổi hoặc rất thân."
+      }
+    ]
+  },
+  {
+    "id": "s3a-2",
+    "title": "Kể tin qua lời người khác",
+    "page": 21,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "이사하다",
+        "",
+        "chuyển nhà"
+      ],
+      [
+        "피곤하다",
+        "",
+        "mệt"
+      ],
+      [
+        "바쁘다",
+        "",
+        "bận"
+      ],
+      [
+        "소식",
+        "",
+        "tin tức"
+      ]
+    ],
+    "grammar": [
+      [
+        "-아/어 보이다",
+        "Dùng với tính từ để nhận xét dựa vào vẻ ngoài."
+      ],
+      [
+        "-는다고/-ㄴ다고/-다고 하다",
+        "Dẫn lời trần thuật. Động từ hiện tại dùng -는다고 hoặc -ㄴ다고, tính từ dùng -다고."
+      ]
+    ],
+    "examples": [
+      [
+        "오늘은 좀 피곤해 보여요.",
+        "",
+        "Hôm nay trông bạn hơi mệt."
+      ],
+      [
+        "친구가 다음 주에 이사한다고 해요.",
+        "",
+        "Bạn tôi nói tuần tới sẽ chuyển nhà."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "이사하다 có nghĩa gì?",
+        "answer": "chuyển nhà",
+        "options": [
+          "mệt",
+          "bận",
+          "tin tức"
+        ],
+        "explanation": "이사하다 nghĩa là chuyển nhà."
+      },
+      {
+        "type": "choice",
+        "prompt": "피곤하다 có nghĩa gì?",
+        "answer": "mệt",
+        "options": [
+          "chuyển nhà",
+          "bận",
+          "tin tức"
+        ],
+        "explanation": "피곤하다 nghĩa là mệt."
+      },
+      {
+        "type": "choice",
+        "prompt": "바쁘다 có nghĩa gì?",
+        "answer": "bận",
+        "options": [
+          "chuyển nhà",
+          "mệt",
+          "tin tức"
+        ],
+        "explanation": "바쁘다 nghĩa là bận."
+      },
+      {
+        "type": "choice",
+        "prompt": "소식 có nghĩa gì?",
+        "answer": "tin tức",
+        "options": [
+          "chuyển nhà",
+          "mệt",
+          "bận"
+        ],
+        "explanation": "소식 nghĩa là tin tức."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Hôm nay trông bạn hơi mệt. »",
+        "answer": "오늘은 좀 피곤해 보여요.",
+        "options": [
+          "친구가 다음 주에 이사한다고 해요.",
+          "이사하다",
+          "피곤하다"
+        ],
+        "explanation": "Mẫu -아/어 보이다. Dùng với tính từ để nhận xét dựa vào vẻ ngoài."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Bạn tôi nói tuần tới sẽ chuyển nhà. »",
+        "answer": "친구가 다음 주에 이사한다고 해요.",
+        "options": [
+          "오늘은 좀 피곤해 보여요.",
+          "이사하다",
+          "피곤하다"
+        ],
+        "explanation": "Mẫu -는다고/-ㄴ다고/-다고 하다. Dẫn lời trần thuật. Động từ hiện tại dùng -는다고 hoặc -ㄴ다고, tính từ dùng -다고."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "친구가 다음 주에 이사한다고 해요.",
+        "answer": "Bạn tôi nói tuần tới sẽ chuyển nhà.",
+        "options": [
+          "Hôm nay trông bạn hơi mệt.",
+          "chuyển nhà",
+          "mệt"
+        ],
+        "explanation": "친구가 다음 주에 이사한다고 해요. nghĩa là Bạn tôi nói tuần tới sẽ chuyển nhà."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Hôm nay trông bạn hơi mệt. »",
+        "answer": "오늘은 좀 피곤해 보여요.",
+        "options": [
+          "오늘은 좀",
+          "피곤해 보여요."
+        ],
+        "explanation": "Mẫu -아/어 보이다. Dùng với tính từ để nhận xét dựa vào vẻ ngoài."
+      }
+    ]
+  },
+  {
+    "id": "s3a-3",
+    "title": "Cân nhắc chuyện chuyển nhà",
+    "page": 29,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "옆집",
+        "",
+        "nhà bên"
+      ],
+      [
+        "보증금",
+        "",
+        "tiền đặt cọc"
+      ],
+      [
+        "짐",
+        "",
+        "hành lý hoặc đồ đạc"
+      ],
+      [
+        "계약",
+        "",
+        "hợp đồng"
+      ]
+    ],
+    "grammar": [
+      [
+        "-나/(으)ㄴ가 보다",
+        "Suy đoán dựa trên dấu hiệu. Động từ thường dùng -나 보다, tính từ thường dùng -(으)ㄴ가 보다."
+      ],
+      [
+        "-(으)ㄹ까 하다",
+        "Nói một dự định còn đang cân nhắc."
+      ]
+    ],
+    "examples": [
+      [
+        "옆집이 이사하나 봐요.",
+        "",
+        "Có vẻ nhà bên đang chuyển đi."
+      ],
+      [
+        "다음 달에 이사할까 해요.",
+        "",
+        "Tôi đang tính tháng sau chuyển nhà."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "옆집 có nghĩa gì?",
+        "answer": "nhà bên",
+        "options": [
+          "tiền đặt cọc",
+          "hành lý hoặc đồ đạc",
+          "hợp đồng"
+        ],
+        "explanation": "옆집 nghĩa là nhà bên."
+      },
+      {
+        "type": "choice",
+        "prompt": "보증금 có nghĩa gì?",
+        "answer": "tiền đặt cọc",
+        "options": [
+          "nhà bên",
+          "hành lý hoặc đồ đạc",
+          "hợp đồng"
+        ],
+        "explanation": "보증금 nghĩa là tiền đặt cọc."
+      },
+      {
+        "type": "choice",
+        "prompt": "짐 có nghĩa gì?",
+        "answer": "hành lý hoặc đồ đạc",
+        "options": [
+          "nhà bên",
+          "tiền đặt cọc",
+          "hợp đồng"
+        ],
+        "explanation": "짐 nghĩa là hành lý hoặc đồ đạc."
+      },
+      {
+        "type": "choice",
+        "prompt": "계약 có nghĩa gì?",
+        "answer": "hợp đồng",
+        "options": [
+          "nhà bên",
+          "tiền đặt cọc",
+          "hành lý hoặc đồ đạc"
+        ],
+        "explanation": "계약 nghĩa là hợp đồng."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Có vẻ nhà bên đang chuyển đi. »",
+        "answer": "옆집이 이사하나 봐요.",
+        "options": [
+          "다음 달에 이사할까 해요.",
+          "옆집",
+          "보증금"
+        ],
+        "explanation": "Mẫu -나/(으)ㄴ가 보다. Suy đoán dựa trên dấu hiệu. Động từ thường dùng -나 보다, tính từ thường dùng -(으)ㄴ가 보다."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đang tính tháng sau chuyển nhà. »",
+        "answer": "다음 달에 이사할까 해요.",
+        "options": [
+          "옆집이 이사하나 봐요.",
+          "옆집",
+          "보증금"
+        ],
+        "explanation": "Mẫu -(으)ㄹ까 하다. Nói một dự định còn đang cân nhắc."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "다음 달에 이사할까 해요.",
+        "answer": "Tôi đang tính tháng sau chuyển nhà.",
+        "options": [
+          "Có vẻ nhà bên đang chuyển đi.",
+          "nhà bên",
+          "tiền đặt cọc"
+        ],
+        "explanation": "다음 달에 이사할까 해요. nghĩa là Tôi đang tính tháng sau chuyển nhà."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Có vẻ nhà bên đang chuyển đi. »",
+        "answer": "옆집이 이사하나 봐요.",
+        "options": [
+          "옆집이",
+          "이사하나 봐요."
+        ],
+        "explanation": "Mẫu -나/(으)ㄴ가 보다. Suy đoán dựa trên dấu hiệu. Động từ thường dùng -나 보다, tính từ thường dùng -(으)ㄴ가 보다."
+      }
+    ]
+  },
+  {
+    "id": "s3a-4",
+    "title": "Chia nhau làm việc nhà",
+    "page": 37,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "빨래",
+        "",
+        "đồ giặt"
+      ],
+      [
+        "설거지",
+        "",
+        "rửa bát"
+      ],
+      [
+        "거실",
+        "",
+        "phòng khách"
+      ],
+      [
+        "청소",
+        "",
+        "dọn dẹp"
+      ]
+    ],
+    "grammar": [
+      [
+        "-지만 않으면",
+        "Đặt điều kiện miễn sao điều nêu trước không xảy ra."
+      ],
+      [
+        "-고 나서 / -(으)ㄹ 테니까",
+        "-고 나서 chỉ sau khi làm. -(으)ㄹ 테니까 nêu dự định hoặc suy đoán làm cơ sở cho vế sau."
+      ]
+    ],
+    "examples": [
+      [
+        "비가 오지만 않으면 빨래를 밖에 널어요.",
+        "",
+        "Miễn trời không mưa thì phơi đồ ngoài trời."
+      ],
+      [
+        "제가 설거지를 할 테니까 거실을 청소해 주세요.",
+        "",
+        "Tôi sẽ rửa bát, nên bạn dọn phòng khách giúp nhé."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "빨래 có nghĩa gì?",
+        "answer": "đồ giặt",
+        "options": [
+          "rửa bát",
+          "phòng khách",
+          "dọn dẹp"
+        ],
+        "explanation": "빨래 nghĩa là đồ giặt."
+      },
+      {
+        "type": "choice",
+        "prompt": "설거지 có nghĩa gì?",
+        "answer": "rửa bát",
+        "options": [
+          "đồ giặt",
+          "phòng khách",
+          "dọn dẹp"
+        ],
+        "explanation": "설거지 nghĩa là rửa bát."
+      },
+      {
+        "type": "choice",
+        "prompt": "거실 có nghĩa gì?",
+        "answer": "phòng khách",
+        "options": [
+          "đồ giặt",
+          "rửa bát",
+          "dọn dẹp"
+        ],
+        "explanation": "거실 nghĩa là phòng khách."
+      },
+      {
+        "type": "choice",
+        "prompt": "청소 có nghĩa gì?",
+        "answer": "dọn dẹp",
+        "options": [
+          "đồ giặt",
+          "rửa bát",
+          "phòng khách"
+        ],
+        "explanation": "청소 nghĩa là dọn dẹp."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Miễn trời không mưa thì phơi đồ ngoài trời. »",
+        "answer": "비가 오지만 않으면 빨래를 밖에 널어요.",
+        "options": [
+          "제가 설거지를 할 테니까 거실을 청소해 주세요.",
+          "빨래",
+          "설거지"
+        ],
+        "explanation": "Mẫu -지만 않으면. Đặt điều kiện miễn sao điều nêu trước không xảy ra."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi sẽ rửa bát, nên bạn dọn phòng khách giúp nhé. »",
+        "answer": "제가 설거지를 할 테니까 거실을 청소해 주세요.",
+        "options": [
+          "비가 오지만 않으면 빨래를 밖에 널어요.",
+          "빨래",
+          "설거지"
+        ],
+        "explanation": "Mẫu -고 나서 / -(으)ㄹ 테니까. -고 나서 chỉ sau khi làm. -(으)ㄹ 테니까 nêu dự định hoặc suy đoán làm cơ sở cho vế sau."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "제가 설거지를 할 테니까 거실을 청소해 주세요.",
+        "answer": "Tôi sẽ rửa bát, nên bạn dọn phòng khách giúp nhé.",
+        "options": [
+          "Miễn trời không mưa thì phơi đồ ngoài trời.",
+          "đồ giặt",
+          "rửa bát"
+        ],
+        "explanation": "제가 설거지를 할 테니까 거실을 청소해 주세요. nghĩa là Tôi sẽ rửa bát, nên bạn dọn phòng khách giúp nhé."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Miễn trời không mưa thì phơi đồ ngoài trời. »",
+        "answer": "비가 오지만 않으면 빨래를 밖에 널어요.",
+        "options": [
+          "비가 오지만 않으면",
+          "빨래를 밖에 널어요."
+        ],
+        "explanation": "Mẫu -지만 않으면. Đặt điều kiện miễn sao điều nêu trước không xảy ra."
+      }
+    ]
+  },
+  {
+    "id": "s3a-5",
+    "title": "Hỏi cách đổi trả",
+    "page": 45,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "환불",
+        "",
+        "hoàn tiền"
+      ],
+      [
+        "영수증",
+        "",
+        "hóa đơn"
+      ],
+      [
+        "교환",
+        "",
+        "đổi hàng"
+      ],
+      [
+        "소매",
+        "",
+        "tay áo"
+      ]
+    ],
+    "grammar": [
+      [
+        "-아/어 보니까",
+        "Nêu kết quả nhận thấy sau khi thử."
+      ],
+      [
+        "-(으)려면",
+        "Nêu điều kiện cần để thực hiện mục đích."
+      ]
+    ],
+    "examples": [
+      [
+        "입어 보니까 소매가 길어요.",
+        "",
+        "Thử mặc mới thấy tay áo dài."
+      ],
+      [
+        "환불하려면 영수증을 가져오세요.",
+        "",
+        "Muốn hoàn tiền thì hãy mang hóa đơn đến."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "환불 có nghĩa gì?",
+        "answer": "hoàn tiền",
+        "options": [
+          "hóa đơn",
+          "đổi hàng",
+          "tay áo"
+        ],
+        "explanation": "환불 nghĩa là hoàn tiền."
+      },
+      {
+        "type": "choice",
+        "prompt": "영수증 có nghĩa gì?",
+        "answer": "hóa đơn",
+        "options": [
+          "hoàn tiền",
+          "đổi hàng",
+          "tay áo"
+        ],
+        "explanation": "영수증 nghĩa là hóa đơn."
+      },
+      {
+        "type": "choice",
+        "prompt": "교환 có nghĩa gì?",
+        "answer": "đổi hàng",
+        "options": [
+          "hoàn tiền",
+          "hóa đơn",
+          "tay áo"
+        ],
+        "explanation": "교환 nghĩa là đổi hàng."
+      },
+      {
+        "type": "choice",
+        "prompt": "소매 có nghĩa gì?",
+        "answer": "tay áo",
+        "options": [
+          "hoàn tiền",
+          "hóa đơn",
+          "đổi hàng"
+        ],
+        "explanation": "소매 nghĩa là tay áo."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Thử mặc mới thấy tay áo dài. »",
+        "answer": "입어 보니까 소매가 길어요.",
+        "options": [
+          "환불하려면 영수증을 가져오세요.",
+          "환불",
+          "영수증"
+        ],
+        "explanation": "Mẫu -아/어 보니까. Nêu kết quả nhận thấy sau khi thử."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Muốn hoàn tiền thì hãy mang hóa đơn đến. »",
+        "answer": "환불하려면 영수증을 가져오세요.",
+        "options": [
+          "입어 보니까 소매가 길어요.",
+          "환불",
+          "영수증"
+        ],
+        "explanation": "Mẫu -(으)려면. Nêu điều kiện cần để thực hiện mục đích."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "환불하려면 영수증을 가져오세요.",
+        "answer": "Muốn hoàn tiền thì hãy mang hóa đơn đến.",
+        "options": [
+          "Thử mặc mới thấy tay áo dài.",
+          "hoàn tiền",
+          "hóa đơn"
+        ],
+        "explanation": "환불하려면 영수증을 가져오세요. nghĩa là Muốn hoàn tiền thì hãy mang hóa đơn đến."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Thử mặc mới thấy tay áo dài. »",
+        "answer": "입어 보니까 소매가 길어요.",
+        "options": [
+          "입어 보니까",
+          "소매가 길어요."
+        ],
+        "explanation": "Mẫu -아/어 보니까. Nêu kết quả nhận thấy sau khi thử."
+      }
+    ]
+  },
+  {
+    "id": "s3a-6",
+    "title": "Quyết định sửa đồ",
+    "page": 53,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "고장",
+        "",
+        "sự hỏng hóc"
+      ],
+      [
+        "수리",
+        "",
+        "sửa chữa"
+      ],
+      [
+        "지퍼",
+        "",
+        "khóa kéo"
+      ],
+      [
+        "아직",
+        "",
+        "vẫn"
+      ]
+    ],
+    "grammar": [
+      [
+        "-잖아요",
+        "Nhắc một điều người nói xem là đã biết hoặc hiển nhiên. Sắc thái phụ thuộc ngữ điệu."
+      ],
+      [
+        "-(으)려다가",
+        "Đã định làm việc trước nhưng đổi sang việc khác."
+      ]
+    ],
+    "examples": [
+      [
+        "이 가방은 아직 쓸 수 있잖아요.",
+        "",
+        "Cái túi này vẫn dùng được mà."
+      ],
+      [
+        "새 가방을 사려다가 지퍼만 고쳤어요.",
+        "",
+        "Tôi định mua túi mới nhưng chỉ sửa khóa kéo."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "고장 có nghĩa gì?",
+        "answer": "sự hỏng hóc",
+        "options": [
+          "sửa chữa",
+          "khóa kéo",
+          "vẫn"
+        ],
+        "explanation": "고장 nghĩa là sự hỏng hóc."
+      },
+      {
+        "type": "choice",
+        "prompt": "수리 có nghĩa gì?",
+        "answer": "sửa chữa",
+        "options": [
+          "sự hỏng hóc",
+          "khóa kéo",
+          "vẫn"
+        ],
+        "explanation": "수리 nghĩa là sửa chữa."
+      },
+      {
+        "type": "choice",
+        "prompt": "지퍼 có nghĩa gì?",
+        "answer": "khóa kéo",
+        "options": [
+          "sự hỏng hóc",
+          "sửa chữa",
+          "vẫn"
+        ],
+        "explanation": "지퍼 nghĩa là khóa kéo."
+      },
+      {
+        "type": "choice",
+        "prompt": "아직 có nghĩa gì?",
+        "answer": "vẫn",
+        "options": [
+          "sự hỏng hóc",
+          "sửa chữa",
+          "khóa kéo"
+        ],
+        "explanation": "아직 nghĩa là vẫn."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Cái túi này vẫn dùng được mà. »",
+        "answer": "이 가방은 아직 쓸 수 있잖아요.",
+        "options": [
+          "새 가방을 사려다가 지퍼만 고쳤어요.",
+          "고장",
+          "수리"
+        ],
+        "explanation": "Mẫu -잖아요. Nhắc một điều người nói xem là đã biết hoặc hiển nhiên. Sắc thái phụ thuộc ngữ điệu."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi định mua túi mới nhưng chỉ sửa khóa kéo. »",
+        "answer": "새 가방을 사려다가 지퍼만 고쳤어요.",
+        "options": [
+          "이 가방은 아직 쓸 수 있잖아요.",
+          "고장",
+          "수리"
+        ],
+        "explanation": "Mẫu -(으)려다가. Đã định làm việc trước nhưng đổi sang việc khác."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "새 가방을 사려다가 지퍼만 고쳤어요.",
+        "answer": "Tôi định mua túi mới nhưng chỉ sửa khóa kéo.",
+        "options": [
+          "Cái túi này vẫn dùng được mà.",
+          "sự hỏng hóc",
+          "sửa chữa"
+        ],
+        "explanation": "새 가방을 사려다가 지퍼만 고쳤어요. nghĩa là Tôi định mua túi mới nhưng chỉ sửa khóa kéo."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Cái túi này vẫn dùng được mà. »",
+        "answer": "이 가방은 아직 쓸 수 있잖아요.",
+        "options": [
+          "이 가방은 아직",
+          "쓸 수 있잖아요."
+        ],
+        "explanation": "Mẫu -잖아요. Nhắc một điều người nói xem là đã biết hoặc hiển nhiên. Sắc thái phụ thuộc ngữ điệu."
+      }
+    ]
+  },
+  {
+    "id": "s3a-7",
+    "title": "Nói thời gian kể từ một kỷ niệm",
+    "page": 61,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "기념일",
+        "",
+        "ngày kỷ niệm"
+      ],
+      [
+        "동네",
+        "",
+        "khu phố"
+      ],
+      [
+        "일 년",
+        "",
+        "một năm"
+      ],
+      [
+        "기념하다",
+        "",
+        "kỷ niệm"
+      ]
+    ],
+    "grammar": [
+      [
+        "-(으)ㄴ 지",
+        "Tính thời gian kể từ khi hành động xảy ra. Viết cách trước 지."
+      ],
+      [
+        "-자고 하다",
+        "Tường thuật lời rủ hoặc đề nghị cùng làm."
+      ]
+    ],
+    "examples": [
+      [
+        "이 동네로 이사 온 지 일 년이 됐어요.",
+        "",
+        "Tôi chuyển đến khu này được một năm rồi."
+      ],
+      [
+        "친구가 기념일에 만나자고 했어요.",
+        "",
+        "Bạn tôi rủ gặp vào ngày kỷ niệm."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "기념일 có nghĩa gì?",
+        "answer": "ngày kỷ niệm",
+        "options": [
+          "khu phố",
+          "một năm",
+          "kỷ niệm"
+        ],
+        "explanation": "기념일 nghĩa là ngày kỷ niệm."
+      },
+      {
+        "type": "choice",
+        "prompt": "동네 có nghĩa gì?",
+        "answer": "khu phố",
+        "options": [
+          "ngày kỷ niệm",
+          "một năm",
+          "kỷ niệm"
+        ],
+        "explanation": "동네 nghĩa là khu phố."
+      },
+      {
+        "type": "choice",
+        "prompt": "일 년 có nghĩa gì?",
+        "answer": "một năm",
+        "options": [
+          "ngày kỷ niệm",
+          "khu phố",
+          "kỷ niệm"
+        ],
+        "explanation": "일 년 nghĩa là một năm."
+      },
+      {
+        "type": "choice",
+        "prompt": "기념하다 có nghĩa gì?",
+        "answer": "kỷ niệm",
+        "options": [
+          "ngày kỷ niệm",
+          "khu phố",
+          "một năm"
+        ],
+        "explanation": "기념하다 nghĩa là kỷ niệm."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi chuyển đến khu này được một năm rồi. »",
+        "answer": "이 동네로 이사 온 지 일 년이 됐어요.",
+        "options": [
+          "친구가 기념일에 만나자고 했어요.",
+          "기념일",
+          "동네"
+        ],
+        "explanation": "Mẫu -(으)ㄴ 지. Tính thời gian kể từ khi hành động xảy ra. Viết cách trước 지."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Bạn tôi rủ gặp vào ngày kỷ niệm. »",
+        "answer": "친구가 기념일에 만나자고 했어요.",
+        "options": [
+          "이 동네로 이사 온 지 일 년이 됐어요.",
+          "기념일",
+          "동네"
+        ],
+        "explanation": "Mẫu -자고 하다. Tường thuật lời rủ hoặc đề nghị cùng làm."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "친구가 기념일에 만나자고 했어요.",
+        "answer": "Bạn tôi rủ gặp vào ngày kỷ niệm.",
+        "options": [
+          "Tôi chuyển đến khu này được một năm rồi.",
+          "ngày kỷ niệm",
+          "khu phố"
+        ],
+        "explanation": "친구가 기념일에 만나자고 했어요. nghĩa là Bạn tôi rủ gặp vào ngày kỷ niệm."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi chuyển đến khu này được một năm rồi. »",
+        "answer": "이 동네로 이사 온 지 일 년이 됐어요.",
+        "options": [
+          "이 동네로 이사 온",
+          "지 일 년이 됐어요."
+        ],
+        "explanation": "Mẫu -(으)ㄴ 지. Tính thời gian kể từ khi hành động xảy ra. Viết cách trước 지."
+      }
+    ]
+  },
+  {
+    "id": "s3a-8",
+    "title": "Nói mục đích của một sự kiện",
+    "page": 69,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "행사",
+        "",
+        "sự kiện"
+      ],
+      [
+        "안내문",
+        "",
+        "thông báo"
+      ],
+      [
+        "준비하다",
+        "",
+        "chuẩn bị"
+      ],
+      [
+        "한글날",
+        "",
+        "Ngày Hangeul"
+      ]
+    ],
+    "grammar": [
+      [
+        "-기 위해서",
+        "Nêu mục đích của hành động có chủ ý."
+      ],
+      [
+        "-아야겠다/어야겠다",
+        "Nói mình thấy cần phải làm một việc."
+      ]
+    ],
+    "examples": [
+      [
+        "행사를 준비하기 위해서 일찍 왔어요.",
+        "",
+        "Tôi đến sớm để chuẩn bị sự kiện."
+      ],
+      [
+        "안내문을 먼저 읽어야겠어요.",
+        "",
+        "Chắc tôi cần đọc thông báo trước."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "행사 có nghĩa gì?",
+        "answer": "sự kiện",
+        "options": [
+          "thông báo",
+          "chuẩn bị",
+          "Ngày Hangeul"
+        ],
+        "explanation": "행사 nghĩa là sự kiện."
+      },
+      {
+        "type": "choice",
+        "prompt": "안내문 có nghĩa gì?",
+        "answer": "thông báo",
+        "options": [
+          "sự kiện",
+          "chuẩn bị",
+          "Ngày Hangeul"
+        ],
+        "explanation": "안내문 nghĩa là thông báo."
+      },
+      {
+        "type": "choice",
+        "prompt": "준비하다 có nghĩa gì?",
+        "answer": "chuẩn bị",
+        "options": [
+          "sự kiện",
+          "thông báo",
+          "Ngày Hangeul"
+        ],
+        "explanation": "준비하다 nghĩa là chuẩn bị."
+      },
+      {
+        "type": "choice",
+        "prompt": "한글날 có nghĩa gì?",
+        "answer": "Ngày Hangeul",
+        "options": [
+          "sự kiện",
+          "thông báo",
+          "chuẩn bị"
+        ],
+        "explanation": "한글날 nghĩa là Ngày Hangeul."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đến sớm để chuẩn bị sự kiện. »",
+        "answer": "행사를 준비하기 위해서 일찍 왔어요.",
+        "options": [
+          "안내문을 먼저 읽어야겠어요.",
+          "행사",
+          "안내문"
+        ],
+        "explanation": "Mẫu -기 위해서. Nêu mục đích của hành động có chủ ý."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Chắc tôi cần đọc thông báo trước. »",
+        "answer": "안내문을 먼저 읽어야겠어요.",
+        "options": [
+          "행사를 준비하기 위해서 일찍 왔어요.",
+          "행사",
+          "안내문"
+        ],
+        "explanation": "Mẫu -아야겠다/어야겠다. Nói mình thấy cần phải làm một việc."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "안내문을 먼저 읽어야겠어요.",
+        "answer": "Chắc tôi cần đọc thông báo trước.",
+        "options": [
+          "Tôi đến sớm để chuẩn bị sự kiện.",
+          "sự kiện",
+          "thông báo"
+        ],
+        "explanation": "안내문을 먼저 읽어야겠어요. nghĩa là Chắc tôi cần đọc thông báo trước."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi đến sớm để chuẩn bị sự kiện. »",
+        "answer": "행사를 준비하기 위해서 일찍 왔어요.",
+        "options": [
+          "행사를 준비하기",
+          "위해서 일찍 왔어요."
+        ],
+        "explanation": "Mẫu -기 위해서. Nêu mục đích của hành động có chủ ý."
+      }
+    ]
+  },
+  {
+    "id": "s3a-9",
+    "title": "Kể thay đổi về cảm xúc",
+    "page": 77,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "기분",
+        "",
+        "tâm trạng"
+      ],
+      [
+        "감정",
+        "",
+        "cảm xúc"
+      ],
+      [
+        "걱정",
+        "",
+        "lo lắng"
+      ],
+      [
+        "대신",
+        "",
+        "thay cho"
+      ]
+    ],
+    "grammar": [
+      [
+        "-아/어지다",
+        "Diễn tả trạng thái thay đổi. 좋다 thành 좋아지다."
+      ],
+      [
+        "-는/(으)ㄴ 대신에",
+        "Chỉ sự thay thế hoặc đánh đổi. Dạng bổ nghĩa phụ thuộc từ loại."
+      ]
+    ],
+    "examples": [
+      [
+        "음악을 들으면 기분이 좋아져요.",
+        "",
+        "Nghe nhạc thì tâm trạng tôi tốt lên."
+      ],
+      [
+        "커피를 마시는 대신에 물을 마셔요.",
+        "",
+        "Tôi uống nước thay vì uống cà phê."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "기분 có nghĩa gì?",
+        "answer": "tâm trạng",
+        "options": [
+          "cảm xúc",
+          "lo lắng",
+          "thay cho"
+        ],
+        "explanation": "기분 nghĩa là tâm trạng."
+      },
+      {
+        "type": "choice",
+        "prompt": "감정 có nghĩa gì?",
+        "answer": "cảm xúc",
+        "options": [
+          "tâm trạng",
+          "lo lắng",
+          "thay cho"
+        ],
+        "explanation": "감정 nghĩa là cảm xúc."
+      },
+      {
+        "type": "choice",
+        "prompt": "걱정 có nghĩa gì?",
+        "answer": "lo lắng",
+        "options": [
+          "tâm trạng",
+          "cảm xúc",
+          "thay cho"
+        ],
+        "explanation": "걱정 nghĩa là lo lắng."
+      },
+      {
+        "type": "choice",
+        "prompt": "대신 có nghĩa gì?",
+        "answer": "thay cho",
+        "options": [
+          "tâm trạng",
+          "cảm xúc",
+          "lo lắng"
+        ],
+        "explanation": "대신 nghĩa là thay cho."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Nghe nhạc thì tâm trạng tôi tốt lên. »",
+        "answer": "음악을 들으면 기분이 좋아져요.",
+        "options": [
+          "커피를 마시는 대신에 물을 마셔요.",
+          "기분",
+          "감정"
+        ],
+        "explanation": "Mẫu -아/어지다. Diễn tả trạng thái thay đổi. 좋다 thành 좋아지다."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi uống nước thay vì uống cà phê. »",
+        "answer": "커피를 마시는 대신에 물을 마셔요.",
+        "options": [
+          "음악을 들으면 기분이 좋아져요.",
+          "기분",
+          "감정"
+        ],
+        "explanation": "Mẫu -는/(으)ㄴ 대신에. Chỉ sự thay thế hoặc đánh đổi. Dạng bổ nghĩa phụ thuộc từ loại."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "커피를 마시는 대신에 물을 마셔요.",
+        "answer": "Tôi uống nước thay vì uống cà phê.",
+        "options": [
+          "Nghe nhạc thì tâm trạng tôi tốt lên.",
+          "tâm trạng",
+          "cảm xúc"
+        ],
+        "explanation": "커피를 마시는 대신에 물을 마셔요. nghĩa là Tôi uống nước thay vì uống cà phê."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Nghe nhạc thì tâm trạng tôi tốt lên. »",
+        "answer": "음악을 들으면 기분이 좋아져요.",
+        "options": [
+          "음악을 들으면",
+          "기분이 좋아져요."
+        ],
+        "explanation": "Mẫu -아/어지다. Diễn tả trạng thái thay đổi. 좋다 thành 좋아지다."
+      }
+    ]
+  },
+  {
+    "id": "s3a-10",
+    "title": "Nêu lời dặn chăm sóc sức khỏe",
+    "page": 85,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "충분히",
+        "",
+        "đủ"
+      ],
+      [
+        "휴식",
+        "",
+        "nghỉ ngơi"
+      ],
+      [
+        "몸",
+        "",
+        "cơ thể"
+      ],
+      [
+        "낫다",
+        "",
+        "khỏi"
+      ]
+    ],
+    "grammar": [
+      [
+        "-도록 하다",
+        "Dùng để hướng dẫn hoặc dặn thực hiện một việc."
+      ],
+      [
+        "-아야/어야",
+        "Đặt điều kiện cần để có kết quả ở vế sau."
+      ]
+    ],
+    "examples": [
+      [
+        "오늘은 일찍 자도록 하세요.",
+        "",
+        "Hôm nay hãy cố ngủ sớm nhé."
+      ],
+      [
+        "충분히 쉬어야 몸이 나아요.",
+        "",
+        "Phải nghỉ đủ thì cơ thể mới khỏe lại."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "충분히 có nghĩa gì?",
+        "answer": "đủ",
+        "options": [
+          "nghỉ ngơi",
+          "cơ thể",
+          "khỏi"
+        ],
+        "explanation": "충분히 nghĩa là đủ."
+      },
+      {
+        "type": "choice",
+        "prompt": "휴식 có nghĩa gì?",
+        "answer": "nghỉ ngơi",
+        "options": [
+          "đủ",
+          "cơ thể",
+          "khỏi"
+        ],
+        "explanation": "휴식 nghĩa là nghỉ ngơi."
+      },
+      {
+        "type": "choice",
+        "prompt": "몸 có nghĩa gì?",
+        "answer": "cơ thể",
+        "options": [
+          "đủ",
+          "nghỉ ngơi",
+          "khỏi"
+        ],
+        "explanation": "몸 nghĩa là cơ thể."
+      },
+      {
+        "type": "choice",
+        "prompt": "낫다 có nghĩa gì?",
+        "answer": "khỏi",
+        "options": [
+          "đủ",
+          "nghỉ ngơi",
+          "cơ thể"
+        ],
+        "explanation": "낫다 nghĩa là khỏi."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Hôm nay hãy cố ngủ sớm nhé. »",
+        "answer": "오늘은 일찍 자도록 하세요.",
+        "options": [
+          "충분히 쉬어야 몸이 나아요.",
+          "충분히",
+          "휴식"
+        ],
+        "explanation": "Mẫu -도록 하다. Dùng để hướng dẫn hoặc dặn thực hiện một việc."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Phải nghỉ đủ thì cơ thể mới khỏe lại. »",
+        "answer": "충분히 쉬어야 몸이 나아요.",
+        "options": [
+          "오늘은 일찍 자도록 하세요.",
+          "충분히",
+          "휴식"
+        ],
+        "explanation": "Mẫu -아야/어야. Đặt điều kiện cần để có kết quả ở vế sau."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "충분히 쉬어야 몸이 나아요.",
+        "answer": "Phải nghỉ đủ thì cơ thể mới khỏe lại.",
+        "options": [
+          "Hôm nay hãy cố ngủ sớm nhé.",
+          "đủ",
+          "nghỉ ngơi"
+        ],
+        "explanation": "충분히 쉬어야 몸이 나아요. nghĩa là Phải nghỉ đủ thì cơ thể mới khỏe lại."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Hôm nay hãy cố ngủ sớm nhé. »",
+        "answer": "오늘은 일찍 자도록 하세요.",
+        "options": [
+          "오늘은 일찍",
+          "자도록 하세요."
+        ],
+        "explanation": "Mẫu -도록 하다. Dùng để hướng dẫn hoặc dặn thực hiện một việc."
+      }
+    ]
+  },
+  {
+    "id": "s3a-11",
+    "title": "Nói về trải nghiệm giải trí",
+    "page": 93,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "여가",
+        "",
+        "thời gian rảnh"
+      ],
+      [
+        "산책",
+        "",
+        "đi dạo"
+      ],
+      [
+        "익숙하다",
+        "",
+        "quen"
+      ],
+      [
+        "조용하다",
+        "",
+        "yên tĩnh"
+      ]
+    ],
+    "grammar": [
+      [
+        "-다 보면",
+        "Sau khi làm một việc nhiều lần hoặc liên tục sẽ có kết quả nào đó."
+      ],
+      [
+        "-더라고요",
+        "Kể lại điều bản thân quan sát hoặc trải nghiệm, thường mang phát hiện riêng."
+      ]
+    ],
+    "examples": [
+      [
+        "매일 걷다 보면 길에 익숙해져요.",
+        "",
+        "Đi bộ hằng ngày rồi sẽ quen đường."
+      ],
+      [
+        "아침에 공원이 조용하더라고요.",
+        "",
+        "Tôi thấy buổi sáng công viên yên tĩnh."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "여가 có nghĩa gì?",
+        "answer": "thời gian rảnh",
+        "options": [
+          "đi dạo",
+          "quen",
+          "yên tĩnh"
+        ],
+        "explanation": "여가 nghĩa là thời gian rảnh."
+      },
+      {
+        "type": "choice",
+        "prompt": "산책 có nghĩa gì?",
+        "answer": "đi dạo",
+        "options": [
+          "thời gian rảnh",
+          "quen",
+          "yên tĩnh"
+        ],
+        "explanation": "산책 nghĩa là đi dạo."
+      },
+      {
+        "type": "choice",
+        "prompt": "익숙하다 có nghĩa gì?",
+        "answer": "quen",
+        "options": [
+          "thời gian rảnh",
+          "đi dạo",
+          "yên tĩnh"
+        ],
+        "explanation": "익숙하다 nghĩa là quen."
+      },
+      {
+        "type": "choice",
+        "prompt": "조용하다 có nghĩa gì?",
+        "answer": "yên tĩnh",
+        "options": [
+          "thời gian rảnh",
+          "đi dạo",
+          "quen"
+        ],
+        "explanation": "조용하다 nghĩa là yên tĩnh."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Đi bộ hằng ngày rồi sẽ quen đường. »",
+        "answer": "매일 걷다 보면 길에 익숙해져요.",
+        "options": [
+          "아침에 공원이 조용하더라고요.",
+          "여가",
+          "산책"
+        ],
+        "explanation": "Mẫu -다 보면. Sau khi làm một việc nhiều lần hoặc liên tục sẽ có kết quả nào đó."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi thấy buổi sáng công viên yên tĩnh. »",
+        "answer": "아침에 공원이 조용하더라고요.",
+        "options": [
+          "매일 걷다 보면 길에 익숙해져요.",
+          "여가",
+          "산책"
+        ],
+        "explanation": "Mẫu -더라고요. Kể lại điều bản thân quan sát hoặc trải nghiệm, thường mang phát hiện riêng."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "아침에 공원이 조용하더라고요.",
+        "answer": "Tôi thấy buổi sáng công viên yên tĩnh.",
+        "options": [
+          "Đi bộ hằng ngày rồi sẽ quen đường.",
+          "thời gian rảnh",
+          "đi dạo"
+        ],
+        "explanation": "아침에 공원이 조용하더라고요. nghĩa là Tôi thấy buổi sáng công viên yên tĩnh."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Đi bộ hằng ngày rồi sẽ quen đường. »",
+        "answer": "매일 걷다 보면 길에 익숙해져요.",
+        "options": [
+          "매일 걷다",
+          "보면 길에 익숙해져요."
+        ],
+        "explanation": "Mẫu -다 보면. Sau khi làm một việc nhiều lần hoặc liên tục sẽ có kết quả nào đó."
+      }
+    ]
+  },
+  {
+    "id": "s3a-12",
+    "title": "Viết lời giới thiệu và dẫn lời khuyên",
+    "page": 101,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "추천하다",
+        "",
+        "giới thiệu"
+      ],
+      [
+        "영화",
+        "",
+        "phim"
+      ],
+      [
+        "주인공",
+        "",
+        "nhân vật chính"
+      ],
+      [
+        "장면",
+        "",
+        "cảnh"
+      ]
+    ],
+    "grammar": [
+      [
+        "-는다/-ㄴ다/-다",
+        "Dạng trần thuật thường gặp trong văn viết trung tính. Động từ hiện tại dùng -는다 hoặc -ㄴ다."
+      ],
+      [
+        "-(으)라고 하다",
+        "Dẫn lại lời yêu cầu hay mệnh lệnh."
+      ]
+    ],
+    "examples": [
+      [
+        "그는 주말마다 영화를 본다.",
+        "",
+        "Anh ấy xem phim mỗi cuối tuần."
+      ],
+      [
+        "친구가 그 영화를 꼭 보라고 했어요.",
+        "",
+        "Bạn tôi bảo nhất định nên xem phim đó."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "추천하다 có nghĩa gì?",
+        "answer": "giới thiệu",
+        "options": [
+          "phim",
+          "nhân vật chính",
+          "cảnh"
+        ],
+        "explanation": "추천하다 nghĩa là giới thiệu."
+      },
+      {
+        "type": "choice",
+        "prompt": "영화 có nghĩa gì?",
+        "answer": "phim",
+        "options": [
+          "giới thiệu",
+          "nhân vật chính",
+          "cảnh"
+        ],
+        "explanation": "영화 nghĩa là phim."
+      },
+      {
+        "type": "choice",
+        "prompt": "주인공 có nghĩa gì?",
+        "answer": "nhân vật chính",
+        "options": [
+          "giới thiệu",
+          "phim",
+          "cảnh"
+        ],
+        "explanation": "주인공 nghĩa là nhân vật chính."
+      },
+      {
+        "type": "choice",
+        "prompt": "장면 có nghĩa gì?",
+        "answer": "cảnh",
+        "options": [
+          "giới thiệu",
+          "phim",
+          "nhân vật chính"
+        ],
+        "explanation": "장면 nghĩa là cảnh."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Anh ấy xem phim mỗi cuối tuần. »",
+        "answer": "그는 주말마다 영화를 본다.",
+        "options": [
+          "친구가 그 영화를 꼭 보라고 했어요.",
+          "추천하다",
+          "영화"
+        ],
+        "explanation": "Mẫu -는다/-ㄴ다/-다. Dạng trần thuật thường gặp trong văn viết trung tính. Động từ hiện tại dùng -는다 hoặc -ㄴ다."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Bạn tôi bảo nhất định nên xem phim đó. »",
+        "answer": "친구가 그 영화를 꼭 보라고 했어요.",
+        "options": [
+          "그는 주말마다 영화를 본다.",
+          "추천하다",
+          "영화"
+        ],
+        "explanation": "Mẫu -(으)라고 하다. Dẫn lại lời yêu cầu hay mệnh lệnh."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "친구가 그 영화를 꼭 보라고 했어요.",
+        "answer": "Bạn tôi bảo nhất định nên xem phim đó.",
+        "options": [
+          "Anh ấy xem phim mỗi cuối tuần.",
+          "giới thiệu",
+          "phim"
+        ],
+        "explanation": "친구가 그 영화를 꼭 보라고 했어요. nghĩa là Bạn tôi bảo nhất định nên xem phim đó."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Anh ấy xem phim mỗi cuối tuần. »",
+        "answer": "그는 주말마다 영화를 본다.",
+        "options": [
+          "그는 주말마다",
+          "영화를 본다."
+        ],
+        "explanation": "Mẫu -는다/-ㄴ다/-다. Dạng trần thuật thường gặp trong văn viết trung tính. Động từ hiện tại dùng -는다 hoặc -ㄴ다."
+      }
+    ]
+  }
+]

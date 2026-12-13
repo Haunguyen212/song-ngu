@@ -52,15 +52,20 @@ function button(label, action) {
 }
 
 export async function mountTopik(root, read, write) {
-  const response = await fetch("./topik-sample.json");
-  if (!response.ok) throw new Error("Chưa tải được đề mẫu.");
-  const sample = validatePaper(await response.json());
+  const builtIn = await Promise.all([
+    ["sample", "./topik-sample.json"], ["level3", "./topik-level3.json"]
+  ].map(async ([id, url]) => {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error("Chưa tải được đề mẫu.");
+    return { id, data: validatePaper(await response.json()) };
+  }));
   const area = root.querySelector("#topik-area");
   const status = root.querySelector("#topik-status");
   const imported = () => read().topikPapers ?? [];
   const draft = () => read().topikDraft;
   const history = () => read().topikHistory ?? [];
-  const paperById = id => id === "sample" ? sample : imported().find(paper => paper.id === id)?.data;
+  const papers = () => [...builtIn, ...imported()];
+  const paperById = id => papers().find(paper => paper.id === id)?.data;
   let screen = "menu";
   let busy = false;
   let timer;
@@ -106,7 +111,7 @@ export async function mountTopik(root, read, write) {
     select.id = "topik-paper";
     const label = el("label", "Chọn đề");
     label.htmlFor = select.id;
-    for (const { id, data } of [{ id: "sample", data: sample }, ...imported()]) {
+    for (const { id, data } of papers()) {
       const option = el("option", data.title);
       option.value = id;
       select.append(option);

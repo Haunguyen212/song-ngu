@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "s1b-1",
+    "title": "Món ăn yêu thích",
+    "page": 13,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "음식",
+        "",
+        "món ăn"
+      ],
+      [
+        "김치",
+        "",
+        "kimchi"
+      ],
+      [
+        "매운 음식",
+        "",
+        "đồ cay"
+      ],
+      [
+        "좋아하다",
+        "",
+        "thích"
+      ]
+    ],
+    "grammar": [
+      [
+        "무슨",
+        "Hỏi loại hay tên của một thứ, đặt trước danh từ."
+      ],
+      [
+        "못",
+        "Đặt trước động từ để nói không thể làm, do khả năng hoặc hoàn cảnh."
+      ]
+    ],
+    "examples": [
+      [
+        "무슨 음식을 자주 먹어요?",
+        "",
+        "Bạn thường ăn món gì?"
+      ],
+      [
+        "저는 매운 음식을 못 먹어요.",
+        "",
+        "Tôi không ăn được đồ cay."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "음식 có nghĩa gì?",
+        "answer": "món ăn",
+        "options": [
+          "kimchi",
+          "đồ cay",
+          "thích"
+        ],
+        "explanation": "음식 nghĩa là món ăn."
+      },
+      {
+        "type": "choice",
+        "prompt": "김치 có nghĩa gì?",
+        "answer": "kimchi",
+        "options": [
+          "món ăn",
+          "đồ cay",
+          "thích"
+        ],
+        "explanation": "김치 nghĩa là kimchi."
+      },
+      {
+        "type": "choice",
+        "prompt": "매운 음식 có nghĩa gì?",
+        "answer": "đồ cay",
+        "options": [
+          "món ăn",
+          "kimchi",
+          "thích"
+        ],
+        "explanation": "매운 음식 nghĩa là đồ cay."
+      },
+      {
+        "type": "choice",
+        "prompt": "좋아하다 có nghĩa gì?",
+        "answer": "thích",
+        "options": [
+          "món ăn",
+          "kimchi",
+          "đồ cay"
+        ],
+        "explanation": "좋아하다 nghĩa là thích."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Bạn thường ăn món gì? »",
+        "answer": "무슨 음식을 자주 먹어요?",
+        "options": [
+          "저는 매운 음식을 못 먹어요.",
+          "음식",
+          "김치"
+        ],
+        "explanation": "Mẫu 무슨. Hỏi loại hay tên của một thứ, đặt trước danh từ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi không ăn được đồ cay. »",
+        "answer": "저는 매운 음식을 못 먹어요.",
+        "options": [
+          "무슨 음식을 자주 먹어요?",
+          "음식",
+          "김치"
+        ],
+        "explanation": "Mẫu 못. Đặt trước động từ để nói không thể làm, do khả năng hoặc hoàn cảnh."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "저는 매운 음식을 못 먹어요.",
+        "answer": "Tôi không ăn được đồ cay.",
+        "options": [
+          "Bạn thường ăn món gì?",
+          "món ăn",
+          "kimchi"
+        ],
+        "explanation": "저는 매운 음식을 못 먹어요. nghĩa là Tôi không ăn được đồ cay."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Bạn thường ăn món gì? »",
+        "answer": "무슨 음식을 자주 먹어요?",
+        "options": [
+          "무슨 음식을",
+          "자주 먹어요?"
+        ],
+        "explanation": "Mẫu 무슨. Hỏi loại hay tên của một thứ, đặt trước danh từ."
+      }
+    ]
+  },
+  {
+    "id": "s1b-2",
+    "title": "Đến thư viện mượn sách",
+    "page": 21,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "도서관",
+        "",
+        "thư viện"
+      ],
+      [
+        "빌리다",
+        "",
+        "mượn"
+      ],
+      [
+        "잡지",
+        "",
+        "tạp chí"
+      ],
+      [
+        "책",
+        "",
+        "sách"
+      ]
+    ],
+    "grammar": [
+      [
+        "-(으)러 가다",
+        "Mục đích di chuyển. Thân có phụ âm cuối khác ㄹ dùng -으러, còn lại dùng -러."
+      ],
+      [
+        "도",
+        "Gắn sau danh từ để thêm một đối tượng tương tự."
+      ]
+    ],
+    "examples": [
+      [
+        "책을 빌리러 도서관에 가요.",
+        "",
+        "Tôi đi thư viện để mượn sách."
+      ],
+      [
+        "잡지도 빌려요.",
+        "",
+        "Tôi cũng mượn tạp chí."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "도서관 có nghĩa gì?",
+        "answer": "thư viện",
+        "options": [
+          "mượn",
+          "tạp chí",
+          "sách"
+        ],
+        "explanation": "도서관 nghĩa là thư viện."
+      },
+      {
+        "type": "choice",
+        "prompt": "빌리다 có nghĩa gì?",
+        "answer": "mượn",
+        "options": [
+          "thư viện",
+          "tạp chí",
+          "sách"
+        ],
+        "explanation": "빌리다 nghĩa là mượn."
+      },
+      {
+        "type": "choice",
+        "prompt": "잡지 có nghĩa gì?",
+        "answer": "tạp chí",
+        "options": [
+          "thư viện",
+          "mượn",
+          "sách"
+        ],
+        "explanation": "잡지 nghĩa là tạp chí."
+      },
+      {
+        "type": "choice",
+        "prompt": "책 có nghĩa gì?",
+        "answer": "sách",
+        "options": [
+          "thư viện",
+          "mượn",
+          "tạp chí"
+        ],
+        "explanation": "책 nghĩa là sách."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đi thư viện để mượn sách. »",
+        "answer": "책을 빌리러 도서관에 가요.",
+        "options": [
+          "잡지도 빌려요.",
+          "도서관",
+          "빌리다"
+        ],
+        "explanation": "Mẫu -(으)러 가다. Mục đích di chuyển. Thân có phụ âm cuối khác ㄹ dùng -으러, còn lại dùng -러."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi cũng mượn tạp chí. »",
+        "answer": "잡지도 빌려요.",
+        "options": [
+          "책을 빌리러 도서관에 가요.",
+          "도서관",
+          "빌리다"
+        ],
+        "explanation": "Mẫu 도. Gắn sau danh từ để thêm một đối tượng tương tự."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "잡지도 빌려요.",
+        "answer": "Tôi cũng mượn tạp chí.",
+        "options": [
+          "Tôi đi thư viện để mượn sách.",
+          "thư viện",
+          "mượn"
+        ],
+        "explanation": "잡지도 빌려요. nghĩa là Tôi cũng mượn tạp chí."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi đi thư viện để mượn sách. »",
+        "answer": "책을 빌리러 도서관에 가요.",
+        "options": [
+          "책을 빌리러",
+          "도서관에 가요."
+        ],
+        "explanation": "Mẫu -(으)러 가다. Mục đích di chuyển. Thân có phụ âm cuối khác ㄹ dùng -으러, còn lại dùng -러."
+      }
+    ]
+  },
+  {
+    "id": "s1b-3",
+    "title": "Kế hoạch mua sắm",
+    "page": 29,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "값",
+        "",
+        "giá"
+      ],
+      [
+        "백화점",
+        "",
+        "trung tâm thương mại"
+      ],
+      [
+        "싸다",
+        "",
+        "rẻ"
+      ],
+      [
+        "비싸다",
+        "",
+        "đắt"
+      ]
+    ],
+    "grammar": [
+      [
+        "-아서/어서",
+        "Nối nguyên nhân với kết quả. 하다 thường thành 해서."
+      ],
+      [
+        "-(으)ㄹ 거예요",
+        "Nói dự định. Thân có phụ âm cuối khác ㄹ dùng -을, còn lại dùng -ㄹ hoặc giữ ㄹ có sẵn."
+      ]
+    ],
+    "examples": [
+      [
+        "값이 싸서 여기에서 사요.",
+        "",
+        "Vì giá rẻ nên tôi mua ở đây."
+      ],
+      [
+        "내일 백화점에 갈 거예요.",
+        "",
+        "Mai tôi định đi trung tâm thương mại."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "값 có nghĩa gì?",
+        "answer": "giá",
+        "options": [
+          "trung tâm thương mại",
+          "rẻ",
+          "đắt"
+        ],
+        "explanation": "값 nghĩa là giá."
+      },
+      {
+        "type": "choice",
+        "prompt": "백화점 có nghĩa gì?",
+        "answer": "trung tâm thương mại",
+        "options": [
+          "giá",
+          "rẻ",
+          "đắt"
+        ],
+        "explanation": "백화점 nghĩa là trung tâm thương mại."
+      },
+      {
+        "type": "choice",
+        "prompt": "싸다 có nghĩa gì?",
+        "answer": "rẻ",
+        "options": [
+          "giá",
+          "trung tâm thương mại",
+          "đắt"
+        ],
+        "explanation": "싸다 nghĩa là rẻ."
+      },
+      {
+        "type": "choice",
+        "prompt": "비싸다 có nghĩa gì?",
+        "answer": "đắt",
+        "options": [
+          "giá",
+          "trung tâm thương mại",
+          "rẻ"
+        ],
+        "explanation": "비싸다 nghĩa là đắt."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Vì giá rẻ nên tôi mua ở đây. »",
+        "answer": "값이 싸서 여기에서 사요.",
+        "options": [
+          "내일 백화점에 갈 거예요.",
+          "값",
+          "백화점"
+        ],
+        "explanation": "Mẫu -아서/어서. Nối nguyên nhân với kết quả. 하다 thường thành 해서."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Mai tôi định đi trung tâm thương mại. »",
+        "answer": "내일 백화점에 갈 거예요.",
+        "options": [
+          "값이 싸서 여기에서 사요.",
+          "값",
+          "백화점"
+        ],
+        "explanation": "Mẫu -(으)ㄹ 거예요. Nói dự định. Thân có phụ âm cuối khác ㄹ dùng -을, còn lại dùng -ㄹ hoặc giữ ㄹ có sẵn."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "내일 백화점에 갈 거예요.",
+        "answer": "Mai tôi định đi trung tâm thương mại.",
+        "options": [
+          "Vì giá rẻ nên tôi mua ở đây.",
+          "giá",
+          "trung tâm thương mại"
+        ],
+        "explanation": "내일 백화점에 갈 거예요. nghĩa là Mai tôi định đi trung tâm thương mại."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Vì giá rẻ nên tôi mua ở đây. »",
+        "answer": "값이 싸서 여기에서 사요.",
+        "options": [
+          "값이 싸서",
+          "여기에서 사요."
+        ],
+        "explanation": "Mẫu -아서/어서. Nối nguyên nhân với kết quả. 하다 thường thành 해서."
+      }
+    ]
+  },
+  {
+    "id": "s1b-4",
+    "title": "Hỏi kích cỡ món đồ",
+    "page": 37,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "사이즈",
+        "",
+        "kích cỡ"
+      ],
+      [
+        "작다",
+        "",
+        "nhỏ"
+      ],
+      [
+        "크다",
+        "",
+        "to"
+      ],
+      [
+        "가방",
+        "",
+        "cặp hoặc túi"
+      ]
+    ],
+    "grammar": [
+      [
+        "-(으)ㄴ",
+        "Đặt sau thân tính từ để bổ nghĩa danh từ. Sau phụ âm thường dùng -은, sau nguyên âm dùng -ㄴ."
+      ],
+      [
+        "-ㅂ니다/습니다",
+        "Đuôi trần thuật trang trọng. Sau nguyên âm dùng -ㅂ니다, sau phụ âm thường dùng -습니다."
+      ]
+    ],
+    "examples": [
+      [
+        "작은 가방을 찾고 있어요.",
+        "",
+        "Tôi đang tìm túi nhỏ."
+      ],
+      [
+        "이 가방은 조금 작습니다.",
+        "",
+        "Chiếc túi này hơi nhỏ."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "사이즈 có nghĩa gì?",
+        "answer": "kích cỡ",
+        "options": [
+          "nhỏ",
+          "to",
+          "cặp hoặc túi"
+        ],
+        "explanation": "사이즈 nghĩa là kích cỡ."
+      },
+      {
+        "type": "choice",
+        "prompt": "작다 có nghĩa gì?",
+        "answer": "nhỏ",
+        "options": [
+          "kích cỡ",
+          "to",
+          "cặp hoặc túi"
+        ],
+        "explanation": "작다 nghĩa là nhỏ."
+      },
+      {
+        "type": "choice",
+        "prompt": "크다 có nghĩa gì?",
+        "answer": "to",
+        "options": [
+          "kích cỡ",
+          "nhỏ",
+          "cặp hoặc túi"
+        ],
+        "explanation": "크다 nghĩa là to."
+      },
+      {
+        "type": "choice",
+        "prompt": "가방 có nghĩa gì?",
+        "answer": "cặp hoặc túi",
+        "options": [
+          "kích cỡ",
+          "nhỏ",
+          "to"
+        ],
+        "explanation": "가방 nghĩa là cặp hoặc túi."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đang tìm túi nhỏ. »",
+        "answer": "작은 가방을 찾고 있어요.",
+        "options": [
+          "이 가방은 조금 작습니다.",
+          "사이즈",
+          "작다"
+        ],
+        "explanation": "Mẫu -(으)ㄴ. Đặt sau thân tính từ để bổ nghĩa danh từ. Sau phụ âm thường dùng -은, sau nguyên âm dùng -ㄴ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Chiếc túi này hơi nhỏ. »",
+        "answer": "이 가방은 조금 작습니다.",
+        "options": [
+          "작은 가방을 찾고 있어요.",
+          "사이즈",
+          "작다"
+        ],
+        "explanation": "Mẫu -ㅂ니다/습니다. Đuôi trần thuật trang trọng. Sau nguyên âm dùng -ㅂ니다, sau phụ âm thường dùng -습니다."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "이 가방은 조금 작습니다.",
+        "answer": "Chiếc túi này hơi nhỏ.",
+        "options": [
+          "Tôi đang tìm túi nhỏ.",
+          "kích cỡ",
+          "nhỏ"
+        ],
+        "explanation": "이 가방은 조금 작습니다. nghĩa là Chiếc túi này hơi nhỏ."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi đang tìm túi nhỏ. »",
+        "answer": "작은 가방을 찾고 있어요.",
+        "options": [
+          "작은 가방을",
+          "찾고 있어요."
+        ],
+        "explanation": "Mẫu -(으)ㄴ. Đặt sau thân tính từ để bổ nghĩa danh từ. Sau phụ âm thường dùng -은, sau nguyên âm dùng -ㄴ."
+      }
+    ]
+  },
+  {
+    "id": "s1b-5",
+    "title": "Hỏi đường đến nhà hàng",
+    "page": 45,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "약국",
+        "",
+        "hiệu thuốc"
+      ],
+      [
+        "식당",
+        "",
+        "nhà hàng"
+      ],
+      [
+        "왼쪽",
+        "",
+        "bên trái"
+      ],
+      [
+        "오른쪽",
+        "",
+        "bên phải"
+      ]
+    ],
+    "grammar": [
+      [
+        "어디",
+        "Từ để hỏi vị trí. 어디에 hỏi ở đâu hoặc đến đâu tùy động từ."
+      ],
+      [
+        "-(으)로",
+        "Chỉ hướng hoặc phương tiện. Sau nguyên âm hoặc ㄹ dùng 로, sau phụ âm còn lại dùng 으로."
+      ]
+    ],
+    "examples": [
+      [
+        "약국이 어디에 있어요?",
+        "",
+        "Hiệu thuốc ở đâu?"
+      ],
+      [
+        "왼쪽으로 가세요.",
+        "",
+        "Hãy đi về bên trái."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "약국 có nghĩa gì?",
+        "answer": "hiệu thuốc",
+        "options": [
+          "nhà hàng",
+          "bên trái",
+          "bên phải"
+        ],
+        "explanation": "약국 nghĩa là hiệu thuốc."
+      },
+      {
+        "type": "choice",
+        "prompt": "식당 có nghĩa gì?",
+        "answer": "nhà hàng",
+        "options": [
+          "hiệu thuốc",
+          "bên trái",
+          "bên phải"
+        ],
+        "explanation": "식당 nghĩa là nhà hàng."
+      },
+      {
+        "type": "choice",
+        "prompt": "왼쪽 có nghĩa gì?",
+        "answer": "bên trái",
+        "options": [
+          "hiệu thuốc",
+          "nhà hàng",
+          "bên phải"
+        ],
+        "explanation": "왼쪽 nghĩa là bên trái."
+      },
+      {
+        "type": "choice",
+        "prompt": "오른쪽 có nghĩa gì?",
+        "answer": "bên phải",
+        "options": [
+          "hiệu thuốc",
+          "nhà hàng",
+          "bên trái"
+        ],
+        "explanation": "오른쪽 nghĩa là bên phải."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Hiệu thuốc ở đâu? »",
+        "answer": "약국이 어디에 있어요?",
+        "options": [
+          "왼쪽으로 가세요.",
+          "약국",
+          "식당"
+        ],
+        "explanation": "Mẫu 어디. Từ để hỏi vị trí. 어디에 hỏi ở đâu hoặc đến đâu tùy động từ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Hãy đi về bên trái. »",
+        "answer": "왼쪽으로 가세요.",
+        "options": [
+          "약국이 어디에 있어요?",
+          "약국",
+          "식당"
+        ],
+        "explanation": "Mẫu -(으)로. Chỉ hướng hoặc phương tiện. Sau nguyên âm hoặc ㄹ dùng 로, sau phụ âm còn lại dùng 으로."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "왼쪽으로 가세요.",
+        "answer": "Hãy đi về bên trái.",
+        "options": [
+          "Hiệu thuốc ở đâu?",
+          "hiệu thuốc",
+          "nhà hàng"
+        ],
+        "explanation": "왼쪽으로 가세요. nghĩa là Hãy đi về bên trái."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Hiệu thuốc ở đâu? »",
+        "answer": "약국이 어디에 있어요?",
+        "options": [
+          "약국이",
+          "어디에 있어요?"
+        ],
+        "explanation": "Mẫu 어디. Từ để hỏi vị trí. 어디에 hỏi ở đâu hoặc đến đâu tùy động từ."
+      }
+    ]
+  },
+  {
+    "id": "s1b-6",
+    "title": "Đi từ đâu đến đâu",
+    "page": 53,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "역",
+        "",
+        "ga"
+      ],
+      [
+        "박물관",
+        "",
+        "bảo tàng"
+      ],
+      [
+        "걷다",
+        "",
+        "đi bộ"
+      ],
+      [
+        "어떻게",
+        "",
+        "bằng cách nào"
+      ]
+    ],
+    "grammar": [
+      [
+        "에서…까지",
+        "Dùng 에서 sau điểm xuất phát, 까지 sau điểm đến."
+      ],
+      [
+        "-아요/어요?",
+        "Dùng đuôi lịch sự với ngữ điệu hỏi để hỏi cách đi."
+      ]
+    ],
+    "examples": [
+      [
+        "역에서 박물관까지 걸어요.",
+        "",
+        "Tôi đi bộ từ ga đến bảo tàng."
+      ],
+      [
+        "박물관까지 어떻게 가요?",
+        "",
+        "Đi đến bảo tàng bằng cách nào?"
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "역 có nghĩa gì?",
+        "answer": "ga",
+        "options": [
+          "bảo tàng",
+          "đi bộ",
+          "bằng cách nào"
+        ],
+        "explanation": "역 nghĩa là ga."
+      },
+      {
+        "type": "choice",
+        "prompt": "박물관 có nghĩa gì?",
+        "answer": "bảo tàng",
+        "options": [
+          "ga",
+          "đi bộ",
+          "bằng cách nào"
+        ],
+        "explanation": "박물관 nghĩa là bảo tàng."
+      },
+      {
+        "type": "choice",
+        "prompt": "걷다 có nghĩa gì?",
+        "answer": "đi bộ",
+        "options": [
+          "ga",
+          "bảo tàng",
+          "bằng cách nào"
+        ],
+        "explanation": "걷다 nghĩa là đi bộ."
+      },
+      {
+        "type": "choice",
+        "prompt": "어떻게 có nghĩa gì?",
+        "answer": "bằng cách nào",
+        "options": [
+          "ga",
+          "bảo tàng",
+          "đi bộ"
+        ],
+        "explanation": "어떻게 nghĩa là bằng cách nào."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đi bộ từ ga đến bảo tàng. »",
+        "answer": "역에서 박물관까지 걸어요.",
+        "options": [
+          "박물관까지 어떻게 가요?",
+          "역",
+          "박물관"
+        ],
+        "explanation": "Mẫu 에서…까지. Dùng 에서 sau điểm xuất phát, 까지 sau điểm đến."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Đi đến bảo tàng bằng cách nào? »",
+        "answer": "박물관까지 어떻게 가요?",
+        "options": [
+          "역에서 박물관까지 걸어요.",
+          "역",
+          "박물관"
+        ],
+        "explanation": "Mẫu -아요/어요?. Dùng đuôi lịch sự với ngữ điệu hỏi để hỏi cách đi."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "박물관까지 어떻게 가요?",
+        "answer": "Đi đến bảo tàng bằng cách nào?",
+        "options": [
+          "Tôi đi bộ từ ga đến bảo tàng.",
+          "ga",
+          "bảo tàng"
+        ],
+        "explanation": "박물관까지 어떻게 가요? nghĩa là Đi đến bảo tàng bằng cách nào?"
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi đi bộ từ ga đến bảo tàng. »",
+        "answer": "역에서 박물관까지 걸어요.",
+        "options": [
+          "역에서",
+          "박물관까지 걸어요."
+        ],
+        "explanation": "Mẫu 에서…까지. Dùng 에서 sau điểm xuất phát, 까지 sau điểm đến."
+      }
+    ]
+  },
+  {
+    "id": "s1b-7",
+    "title": "Dự định đi du lịch",
+    "page": 61,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "제주도",
+        "",
+        "đảo Jeju"
+      ],
+      [
+        "바다",
+        "",
+        "biển"
+      ],
+      [
+        "사진",
+        "",
+        "ảnh"
+      ],
+      [
+        "구경하다",
+        "",
+        "tham quan"
+      ]
+    ],
+    "grammar": [
+      [
+        "-(으)려고 하다",
+        "Nêu dự định. Thân có phụ âm cuối khác ㄹ dùng -으려고, còn lại dùng -려고."
+      ],
+      [
+        "-고",
+        "Nối các hoạt động theo trật tự hoặc liệt kê."
+      ]
+    ],
+    "examples": [
+      [
+        "다음 달에 제주도에 가려고 해요.",
+        "",
+        "Tháng sau tôi định đi Jeju."
+      ],
+      [
+        "사진을 찍고 바다를 구경해요.",
+        "",
+        "Tôi chụp ảnh rồi ngắm biển."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "제주도 có nghĩa gì?",
+        "answer": "đảo Jeju",
+        "options": [
+          "biển",
+          "ảnh",
+          "tham quan"
+        ],
+        "explanation": "제주도 nghĩa là đảo Jeju."
+      },
+      {
+        "type": "choice",
+        "prompt": "바다 có nghĩa gì?",
+        "answer": "biển",
+        "options": [
+          "đảo Jeju",
+          "ảnh",
+          "tham quan"
+        ],
+        "explanation": "바다 nghĩa là biển."
+      },
+      {
+        "type": "choice",
+        "prompt": "사진 có nghĩa gì?",
+        "answer": "ảnh",
+        "options": [
+          "đảo Jeju",
+          "biển",
+          "tham quan"
+        ],
+        "explanation": "사진 nghĩa là ảnh."
+      },
+      {
+        "type": "choice",
+        "prompt": "구경하다 có nghĩa gì?",
+        "answer": "tham quan",
+        "options": [
+          "đảo Jeju",
+          "biển",
+          "ảnh"
+        ],
+        "explanation": "구경하다 nghĩa là tham quan."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tháng sau tôi định đi Jeju. »",
+        "answer": "다음 달에 제주도에 가려고 해요.",
+        "options": [
+          "사진을 찍고 바다를 구경해요.",
+          "제주도",
+          "바다"
+        ],
+        "explanation": "Mẫu -(으)려고 하다. Nêu dự định. Thân có phụ âm cuối khác ㄹ dùng -으려고, còn lại dùng -려고."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi chụp ảnh rồi ngắm biển. »",
+        "answer": "사진을 찍고 바다를 구경해요.",
+        "options": [
+          "다음 달에 제주도에 가려고 해요.",
+          "제주도",
+          "바다"
+        ],
+        "explanation": "Mẫu -고. Nối các hoạt động theo trật tự hoặc liệt kê."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "사진을 찍고 바다를 구경해요.",
+        "answer": "Tôi chụp ảnh rồi ngắm biển.",
+        "options": [
+          "Tháng sau tôi định đi Jeju.",
+          "đảo Jeju",
+          "biển"
+        ],
+        "explanation": "사진을 찍고 바다를 구경해요. nghĩa là Tôi chụp ảnh rồi ngắm biển."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tháng sau tôi định đi Jeju. »",
+        "answer": "다음 달에 제주도에 가려고 해요.",
+        "options": [
+          "다음 달에",
+          "제주도에 가려고 해요."
+        ],
+        "explanation": "Mẫu -(으)려고 하다. Nêu dự định. Thân có phụ âm cuối khác ㄹ dùng -으려고, còn lại dùng -려고."
+      }
+    ]
+  },
+  {
+    "id": "s1b-8",
+    "title": "Kể chuyến đi và so sánh",
+    "page": 69,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "출발하다",
+        "",
+        "khởi hành"
+      ],
+      [
+        "기차",
+        "",
+        "tàu hỏa"
+      ],
+      [
+        "버스",
+        "",
+        "xe buýt"
+      ],
+      [
+        "빠르다",
+        "",
+        "nhanh"
+      ]
+    ],
+    "grammar": [
+      [
+        "-(으)ㄴ 후에",
+        "Nói việc xảy ra sau một hành động. Sau phụ âm thường dùng -은, sau nguyên âm dùng -ㄴ."
+      ],
+      [
+        "보다",
+        "Gắn sau đối tượng dùng làm mốc so sánh."
+      ]
+    ],
+    "examples": [
+      [
+        "아침을 먹은 후에 출발했어요.",
+        "",
+        "Tôi khởi hành sau khi ăn sáng."
+      ],
+      [
+        "기차가 버스보다 빨라요.",
+        "",
+        "Tàu hỏa nhanh hơn xe buýt."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "출발하다 có nghĩa gì?",
+        "answer": "khởi hành",
+        "options": [
+          "tàu hỏa",
+          "xe buýt",
+          "nhanh"
+        ],
+        "explanation": "출발하다 nghĩa là khởi hành."
+      },
+      {
+        "type": "choice",
+        "prompt": "기차 có nghĩa gì?",
+        "answer": "tàu hỏa",
+        "options": [
+          "khởi hành",
+          "xe buýt",
+          "nhanh"
+        ],
+        "explanation": "기차 nghĩa là tàu hỏa."
+      },
+      {
+        "type": "choice",
+        "prompt": "버스 có nghĩa gì?",
+        "answer": "xe buýt",
+        "options": [
+          "khởi hành",
+          "tàu hỏa",
+          "nhanh"
+        ],
+        "explanation": "버스 nghĩa là xe buýt."
+      },
+      {
+        "type": "choice",
+        "prompt": "빠르다 có nghĩa gì?",
+        "answer": "nhanh",
+        "options": [
+          "khởi hành",
+          "tàu hỏa",
+          "xe buýt"
+        ],
+        "explanation": "빠르다 nghĩa là nhanh."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi khởi hành sau khi ăn sáng. »",
+        "answer": "아침을 먹은 후에 출발했어요.",
+        "options": [
+          "기차가 버스보다 빨라요.",
+          "출발하다",
+          "기차"
+        ],
+        "explanation": "Mẫu -(으)ㄴ 후에. Nói việc xảy ra sau một hành động. Sau phụ âm thường dùng -은, sau nguyên âm dùng -ㄴ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tàu hỏa nhanh hơn xe buýt. »",
+        "answer": "기차가 버스보다 빨라요.",
+        "options": [
+          "아침을 먹은 후에 출발했어요.",
+          "출발하다",
+          "기차"
+        ],
+        "explanation": "Mẫu 보다. Gắn sau đối tượng dùng làm mốc so sánh."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "기차가 버스보다 빨라요.",
+        "answer": "Tàu hỏa nhanh hơn xe buýt.",
+        "options": [
+          "Tôi khởi hành sau khi ăn sáng.",
+          "khởi hành",
+          "tàu hỏa"
+        ],
+        "explanation": "기차가 버스보다 빨라요. nghĩa là Tàu hỏa nhanh hơn xe buýt."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi khởi hành sau khi ăn sáng. »",
+        "answer": "아침을 먹은 후에 출발했어요.",
+        "options": [
+          "아침을 먹은",
+          "후에 출발했어요."
+        ],
+        "explanation": "Mẫu -(으)ㄴ 후에. Nói việc xảy ra sau một hành động. Sau phụ âm thường dùng -은, sau nguyên âm dùng -ㄴ."
+      }
+    ]
+  },
+  {
+    "id": "s1b-9",
+    "title": "Nói triệu chứng và lời khuyên",
+    "page": 77,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "목",
+        "",
+        "cổ họng"
+      ],
+      [
+        "열",
+        "",
+        "sốt"
+      ],
+      [
+        "아프다",
+        "",
+        "đau"
+      ],
+      [
+        "쉬다",
+        "",
+        "nghỉ"
+      ]
+    ],
+    "grammar": [
+      [
+        "-지만",
+        "Nối hai vế tương phản. Gắn sau thân vị từ."
+      ],
+      [
+        "-아야/어야 되다",
+        "Nói việc cần làm. 하다 thành 해야 돼요."
+      ]
+    ],
+    "examples": [
+      [
+        "목이 아프지만 열은 없어요.",
+        "",
+        "Tôi đau họng nhưng không sốt."
+      ],
+      [
+        "오늘은 집에서 쉬어야 돼요.",
+        "",
+        "Hôm nay tôi cần nghỉ ở nhà."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "목 có nghĩa gì?",
+        "answer": "cổ họng",
+        "options": [
+          "sốt",
+          "đau",
+          "nghỉ"
+        ],
+        "explanation": "목 nghĩa là cổ họng."
+      },
+      {
+        "type": "choice",
+        "prompt": "열 có nghĩa gì?",
+        "answer": "sốt",
+        "options": [
+          "cổ họng",
+          "đau",
+          "nghỉ"
+        ],
+        "explanation": "열 nghĩa là sốt."
+      },
+      {
+        "type": "choice",
+        "prompt": "아프다 có nghĩa gì?",
+        "answer": "đau",
+        "options": [
+          "cổ họng",
+          "sốt",
+          "nghỉ"
+        ],
+        "explanation": "아프다 nghĩa là đau."
+      },
+      {
+        "type": "choice",
+        "prompt": "쉬다 có nghĩa gì?",
+        "answer": "nghỉ",
+        "options": [
+          "cổ họng",
+          "sốt",
+          "đau"
+        ],
+        "explanation": "쉬다 nghĩa là nghỉ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đau họng nhưng không sốt. »",
+        "answer": "목이 아프지만 열은 없어요.",
+        "options": [
+          "오늘은 집에서 쉬어야 돼요.",
+          "목",
+          "열"
+        ],
+        "explanation": "Mẫu -지만. Nối hai vế tương phản. Gắn sau thân vị từ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Hôm nay tôi cần nghỉ ở nhà. »",
+        "answer": "오늘은 집에서 쉬어야 돼요.",
+        "options": [
+          "목이 아프지만 열은 없어요.",
+          "목",
+          "열"
+        ],
+        "explanation": "Mẫu -아야/어야 되다. Nói việc cần làm. 하다 thành 해야 돼요."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "오늘은 집에서 쉬어야 돼요.",
+        "answer": "Hôm nay tôi cần nghỉ ở nhà.",
+        "options": [
+          "Tôi đau họng nhưng không sốt.",
+          "cổ họng",
+          "sốt"
+        ],
+        "explanation": "오늘은 집에서 쉬어야 돼요. nghĩa là Hôm nay tôi cần nghỉ ở nhà."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi đau họng nhưng không sốt. »",
+        "answer": "목이 아프지만 열은 없어요.",
+        "options": [
+          "목이 아프지만",
+          "열은 없어요."
+        ],
+        "explanation": "Mẫu -지만. Nối hai vế tương phản. Gắn sau thân vị từ."
+      }
+    ]
+  },
+  {
+    "id": "s1b-10",
+    "title": "Việc làm trước một hoạt động",
+    "page": 85,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "자다",
+        "",
+        "ngủ"
+      ],
+      [
+        "닦다",
+        "",
+        "chải hoặc lau"
+      ],
+      [
+        "수영하다",
+        "",
+        "bơi"
+      ],
+      [
+        "집",
+        "",
+        "nhà"
+      ]
+    ],
+    "grammar": [
+      [
+        "-기 전에",
+        "Gắn vào thân động từ để nói trước khi làm việc đó."
+      ],
+      [
+        "-아서/어서",
+        "Có thể nối hai việc liên tiếp gắn với nhau, như đi đến nơi rồi làm việc ở đó."
+      ]
+    ],
+    "examples": [
+      [
+        "자기 전에 이를 닦아요.",
+        "",
+        "Tôi đánh răng trước khi ngủ."
+      ],
+      [
+        "집에 가서 쉬어요.",
+        "",
+        "Tôi về nhà rồi nghỉ."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "자다 có nghĩa gì?",
+        "answer": "ngủ",
+        "options": [
+          "chải hoặc lau",
+          "bơi",
+          "nhà"
+        ],
+        "explanation": "자다 nghĩa là ngủ."
+      },
+      {
+        "type": "choice",
+        "prompt": "닦다 có nghĩa gì?",
+        "answer": "chải hoặc lau",
+        "options": [
+          "ngủ",
+          "bơi",
+          "nhà"
+        ],
+        "explanation": "닦다 nghĩa là chải hoặc lau."
+      },
+      {
+        "type": "choice",
+        "prompt": "수영하다 có nghĩa gì?",
+        "answer": "bơi",
+        "options": [
+          "ngủ",
+          "chải hoặc lau",
+          "nhà"
+        ],
+        "explanation": "수영하다 nghĩa là bơi."
+      },
+      {
+        "type": "choice",
+        "prompt": "집 có nghĩa gì?",
+        "answer": "nhà",
+        "options": [
+          "ngủ",
+          "chải hoặc lau",
+          "bơi"
+        ],
+        "explanation": "집 nghĩa là nhà."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đánh răng trước khi ngủ. »",
+        "answer": "자기 전에 이를 닦아요.",
+        "options": [
+          "집에 가서 쉬어요.",
+          "자다",
+          "닦다"
+        ],
+        "explanation": "Mẫu -기 전에. Gắn vào thân động từ để nói trước khi làm việc đó."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi về nhà rồi nghỉ. »",
+        "answer": "집에 가서 쉬어요.",
+        "options": [
+          "자기 전에 이를 닦아요.",
+          "자다",
+          "닦다"
+        ],
+        "explanation": "Mẫu -아서/어서. Có thể nối hai việc liên tiếp gắn với nhau, như đi đến nơi rồi làm việc ở đó."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "집에 가서 쉬어요.",
+        "answer": "Tôi về nhà rồi nghỉ.",
+        "options": [
+          "Tôi đánh răng trước khi ngủ.",
+          "ngủ",
+          "chải hoặc lau"
+        ],
+        "explanation": "집에 가서 쉬어요. nghĩa là Tôi về nhà rồi nghỉ."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi đánh răng trước khi ngủ. »",
+        "answer": "자기 전에 이를 닦아요.",
+        "options": [
+          "자기 전에",
+          "이를 닦아요."
+        ],
+        "explanation": "Mẫu -기 전에. Gắn vào thân động từ để nói trước khi làm việc đó."
+      }
+    ]
+  },
+  {
+    "id": "s1b-11",
+    "title": "Nói khả năng và việc đang làm",
+    "page": 93,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "자전거",
+        "",
+        "xe đạp"
+      ],
+      [
+        "타다",
+        "",
+        "đi hoặc lên phương tiện"
+      ],
+      [
+        "동생",
+        "",
+        "em"
+      ],
+      [
+        "저녁",
+        "",
+        "bữa tối"
+      ]
+    ],
+    "grammar": [
+      [
+        "-(으)ㄹ 수 있다/없다",
+        "Nói có hoặc không có khả năng. Thân có phụ âm cuối khác ㄹ dùng -을."
+      ],
+      [
+        "-고 있다",
+        "Chỉ hành động đang diễn ra trong ví dụ này."
+      ]
+    ],
+    "examples": [
+      [
+        "저는 자전거를 탈 수 있어요.",
+        "",
+        "Tôi biết đi xe đạp."
+      ],
+      [
+        "동생이 저녁을 만들고 있어요.",
+        "",
+        "Em tôi đang nấu bữa tối."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "자전거 có nghĩa gì?",
+        "answer": "xe đạp",
+        "options": [
+          "đi hoặc lên phương tiện",
+          "em",
+          "bữa tối"
+        ],
+        "explanation": "자전거 nghĩa là xe đạp."
+      },
+      {
+        "type": "choice",
+        "prompt": "타다 có nghĩa gì?",
+        "answer": "đi hoặc lên phương tiện",
+        "options": [
+          "xe đạp",
+          "em",
+          "bữa tối"
+        ],
+        "explanation": "타다 nghĩa là đi hoặc lên phương tiện."
+      },
+      {
+        "type": "choice",
+        "prompt": "동생 có nghĩa gì?",
+        "answer": "em",
+        "options": [
+          "xe đạp",
+          "đi hoặc lên phương tiện",
+          "bữa tối"
+        ],
+        "explanation": "동생 nghĩa là em."
+      },
+      {
+        "type": "choice",
+        "prompt": "저녁 có nghĩa gì?",
+        "answer": "bữa tối",
+        "options": [
+          "xe đạp",
+          "đi hoặc lên phương tiện",
+          "em"
+        ],
+        "explanation": "저녁 nghĩa là bữa tối."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi biết đi xe đạp. »",
+        "answer": "저는 자전거를 탈 수 있어요.",
+        "options": [
+          "동생이 저녁을 만들고 있어요.",
+          "자전거",
+          "타다"
+        ],
+        "explanation": "Mẫu -(으)ㄹ 수 있다/없다. Nói có hoặc không có khả năng. Thân có phụ âm cuối khác ㄹ dùng -을."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Em tôi đang nấu bữa tối. »",
+        "answer": "동생이 저녁을 만들고 있어요.",
+        "options": [
+          "저는 자전거를 탈 수 있어요.",
+          "자전거",
+          "타다"
+        ],
+        "explanation": "Mẫu -고 있다. Chỉ hành động đang diễn ra trong ví dụ này."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "동생이 저녁을 만들고 있어요.",
+        "answer": "Em tôi đang nấu bữa tối.",
+        "options": [
+          "Tôi biết đi xe đạp.",
+          "xe đạp",
+          "đi hoặc lên phương tiện"
+        ],
+        "explanation": "동생이 저녁을 만들고 있어요. nghĩa là Em tôi đang nấu bữa tối."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi biết đi xe đạp. »",
+        "answer": "저는 자전거를 탈 수 있어요.",
+        "options": [
+          "저는 자전거를",
+          "탈 수 있어요."
+        ],
+        "explanation": "Mẫu -(으)ㄹ 수 있다/없다. Nói có hoặc không có khả năng. Thân có phụ âm cuối khác ㄹ dùng -을."
+      }
+    ]
+  },
+  {
+    "id": "s1b-12",
+    "title": "Tặng quà và nêu lý do",
+    "page": 101,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "선물",
+        "",
+        "quà"
+      ],
+      [
+        "생일",
+        "",
+        "sinh nhật"
+      ],
+      [
+        "친구",
+        "",
+        "bạn"
+      ],
+      [
+        "펜",
+        "",
+        "bút"
+      ]
+    ],
+    "grammar": [
+      [
+        "에게/한테",
+        "Đánh dấu người nhận. 한테 thường gặp trong lời nói thân mật hơn."
+      ],
+      [
+        "-(으)니까",
+        "Nêu lý do để đề nghị hoặc quyết định ở vế sau. Sau nguyên âm dùng -니까."
+      ]
+    ],
+    "examples": [
+      [
+        "친구한테 책을 선물했어요.",
+        "",
+        "Tôi tặng sách cho bạn."
+      ],
+      [
+        "생일이니까 같이 저녁을 먹어요.",
+        "",
+        "Vì là sinh nhật nên mình ăn tối cùng nhau nhé."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "선물 có nghĩa gì?",
+        "answer": "quà",
+        "options": [
+          "sinh nhật",
+          "bạn",
+          "bút"
+        ],
+        "explanation": "선물 nghĩa là quà."
+      },
+      {
+        "type": "choice",
+        "prompt": "생일 có nghĩa gì?",
+        "answer": "sinh nhật",
+        "options": [
+          "quà",
+          "bạn",
+          "bút"
+        ],
+        "explanation": "생일 nghĩa là sinh nhật."
+      },
+      {
+        "type": "choice",
+        "prompt": "친구 có nghĩa gì?",
+        "answer": "bạn",
+        "options": [
+          "quà",
+          "sinh nhật",
+          "bút"
+        ],
+        "explanation": "친구 nghĩa là bạn."
+      },
+      {
+        "type": "choice",
+        "prompt": "펜 có nghĩa gì?",
+        "answer": "bút",
+        "options": [
+          "quà",
+          "sinh nhật",
+          "bạn"
+        ],
+        "explanation": "펜 nghĩa là bút."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi tặng sách cho bạn. »",
+        "answer": "친구한테 책을 선물했어요.",
+        "options": [
+          "생일이니까 같이 저녁을 먹어요.",
+          "선물",
+          "생일"
+        ],
+        "explanation": "Mẫu 에게/한테. Đánh dấu người nhận. 한테 thường gặp trong lời nói thân mật hơn."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Vì là sinh nhật nên mình ăn tối cùng nhau nhé. »",
+        "answer": "생일이니까 같이 저녁을 먹어요.",
+        "options": [
+          "친구한테 책을 선물했어요.",
+          "선물",
+          "생일"
+        ],
+        "explanation": "Mẫu -(으)니까. Nêu lý do để đề nghị hoặc quyết định ở vế sau. Sau nguyên âm dùng -니까."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "생일이니까 같이 저녁을 먹어요.",
+        "answer": "Vì là sinh nhật nên mình ăn tối cùng nhau nhé.",
+        "options": [
+          "Tôi tặng sách cho bạn.",
+          "quà",
+          "sinh nhật"
+        ],
+        "explanation": "생일이니까 같이 저녁을 먹어요. nghĩa là Vì là sinh nhật nên mình ăn tối cùng nhau nhé."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi tặng sách cho bạn. »",
+        "answer": "친구한테 책을 선물했어요.",
+        "options": [
+          "친구한테",
+          "책을 선물했어요."
+        ],
+        "explanation": "Mẫu 에게/한테. Đánh dấu người nhận. 한테 thường gặp trong lời nói thân mật hơn."
+      }
+    ]
+  }
+]

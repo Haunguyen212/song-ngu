@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "s3b-1",
+    "title": "Kể trải nghiệm tình nguyện",
+    "page": 13,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "봉사",
+        "",
+        "tình nguyện"
+      ],
+      [
+        "어르신",
+        "",
+        "cụ cao tuổi"
+      ],
+      [
+        "신문",
+        "",
+        "báo"
+      ],
+      [
+        "도움",
+        "",
+        "sự giúp đỡ"
+      ]
+    ],
+    "grammar": [
+      [
+        "-아/어도",
+        "Nối điều kiện nhượng bộ, dù việc đó xảy ra."
+      ],
+      [
+        "-아/어 드리다",
+        "Làm một việc giúp người cần được kính trọng."
+      ]
+    ],
+    "examples": [
+      [
+        "시간이 짧아도 할 수 있는 일이 있어요.",
+        "",
+        "Dù thời gian ngắn vẫn có việc làm được."
+      ],
+      [
+        "어르신께 신문을 읽어 드렸어요.",
+        "",
+        "Tôi đọc báo cho cụ nghe."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "봉사 có nghĩa gì?",
+        "answer": "tình nguyện",
+        "options": [
+          "cụ cao tuổi",
+          "báo",
+          "sự giúp đỡ"
+        ],
+        "explanation": "봉사 nghĩa là tình nguyện."
+      },
+      {
+        "type": "choice",
+        "prompt": "어르신 có nghĩa gì?",
+        "answer": "cụ cao tuổi",
+        "options": [
+          "tình nguyện",
+          "báo",
+          "sự giúp đỡ"
+        ],
+        "explanation": "어르신 nghĩa là cụ cao tuổi."
+      },
+      {
+        "type": "choice",
+        "prompt": "신문 có nghĩa gì?",
+        "answer": "báo",
+        "options": [
+          "tình nguyện",
+          "cụ cao tuổi",
+          "sự giúp đỡ"
+        ],
+        "explanation": "신문 nghĩa là báo."
+      },
+      {
+        "type": "choice",
+        "prompt": "도움 có nghĩa gì?",
+        "answer": "sự giúp đỡ",
+        "options": [
+          "tình nguyện",
+          "cụ cao tuổi",
+          "báo"
+        ],
+        "explanation": "도움 nghĩa là sự giúp đỡ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Dù thời gian ngắn vẫn có việc làm được. »",
+        "answer": "시간이 짧아도 할 수 있는 일이 있어요.",
+        "options": [
+          "어르신께 신문을 읽어 드렸어요.",
+          "봉사",
+          "어르신"
+        ],
+        "explanation": "Mẫu -아/어도. Nối điều kiện nhượng bộ, dù việc đó xảy ra."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đọc báo cho cụ nghe. »",
+        "answer": "어르신께 신문을 읽어 드렸어요.",
+        "options": [
+          "시간이 짧아도 할 수 있는 일이 있어요.",
+          "봉사",
+          "어르신"
+        ],
+        "explanation": "Mẫu -아/어 드리다. Làm một việc giúp người cần được kính trọng."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "어르신께 신문을 읽어 드렸어요.",
+        "answer": "Tôi đọc báo cho cụ nghe.",
+        "options": [
+          "Dù thời gian ngắn vẫn có việc làm được.",
+          "tình nguyện",
+          "cụ cao tuổi"
+        ],
+        "explanation": "어르신께 신문을 읽어 드렸어요. nghĩa là Tôi đọc báo cho cụ nghe."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Dù thời gian ngắn vẫn có việc làm được. »",
+        "answer": "시간이 짧아도 할 수 있는 일이 있어요.",
+        "options": [
+          "시간이 짧아도 할",
+          "수 있는 일이 있어요."
+        ],
+        "explanation": "Mẫu -아/어도. Nối điều kiện nhượng bộ, dù việc đó xảy ra."
+      }
+    ]
+  },
+  {
+    "id": "s3b-2",
+    "title": "Lo lắng trước một sự kiện",
+    "page": 21,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "표",
+        "",
+        "vé"
+      ],
+      [
+        "자리",
+        "",
+        "chỗ ngồi"
+      ],
+      [
+        "구하다",
+        "",
+        "tìm được"
+      ],
+      [
+        "매진",
+        "",
+        "hết vé"
+      ]
+    ],
+    "grammar": [
+      [
+        "-(으)ㄹ까 봐",
+        "Nói lo xảy ra một việc nên có phản ứng hoặc chuẩn bị."
+      ],
+      [
+        "-(으)ㄹ 텐데",
+        "Nêu dự đoán hoặc điều tưởng sẽ xảy ra làm bối cảnh cho vế sau."
+      ]
+    ],
+    "examples": [
+      [
+        "자리가 없을까 봐 일찍 왔어요.",
+        "",
+        "Tôi sợ hết chỗ nên đến sớm."
+      ],
+      [
+        "표를 구하기 어려웠을 텐데 잘 구했네요.",
+        "",
+        "Chắc khó kiếm vé mà bạn đã kiếm được nhỉ."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "표 có nghĩa gì?",
+        "answer": "vé",
+        "options": [
+          "chỗ ngồi",
+          "tìm được",
+          "hết vé"
+        ],
+        "explanation": "표 nghĩa là vé."
+      },
+      {
+        "type": "choice",
+        "prompt": "자리 có nghĩa gì?",
+        "answer": "chỗ ngồi",
+        "options": [
+          "vé",
+          "tìm được",
+          "hết vé"
+        ],
+        "explanation": "자리 nghĩa là chỗ ngồi."
+      },
+      {
+        "type": "choice",
+        "prompt": "구하다 có nghĩa gì?",
+        "answer": "tìm được",
+        "options": [
+          "vé",
+          "chỗ ngồi",
+          "hết vé"
+        ],
+        "explanation": "구하다 nghĩa là tìm được."
+      },
+      {
+        "type": "choice",
+        "prompt": "매진 có nghĩa gì?",
+        "answer": "hết vé",
+        "options": [
+          "vé",
+          "chỗ ngồi",
+          "tìm được"
+        ],
+        "explanation": "매진 nghĩa là hết vé."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi sợ hết chỗ nên đến sớm. »",
+        "answer": "자리가 없을까 봐 일찍 왔어요.",
+        "options": [
+          "표를 구하기 어려웠을 텐데 잘 구했네요.",
+          "표",
+          "자리"
+        ],
+        "explanation": "Mẫu -(으)ㄹ까 봐. Nói lo xảy ra một việc nên có phản ứng hoặc chuẩn bị."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Chắc khó kiếm vé mà bạn đã kiếm được nhỉ. »",
+        "answer": "표를 구하기 어려웠을 텐데 잘 구했네요.",
+        "options": [
+          "자리가 없을까 봐 일찍 왔어요.",
+          "표",
+          "자리"
+        ],
+        "explanation": "Mẫu -(으)ㄹ 텐데. Nêu dự đoán hoặc điều tưởng sẽ xảy ra làm bối cảnh cho vế sau."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "표를 구하기 어려웠을 텐데 잘 구했네요.",
+        "answer": "Chắc khó kiếm vé mà bạn đã kiếm được nhỉ.",
+        "options": [
+          "Tôi sợ hết chỗ nên đến sớm.",
+          "vé",
+          "chỗ ngồi"
+        ],
+        "explanation": "표를 구하기 어려웠을 텐데 잘 구했네요. nghĩa là Chắc khó kiếm vé mà bạn đã kiếm được nhỉ."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi sợ hết chỗ nên đến sớm. »",
+        "answer": "자리가 없을까 봐 일찍 왔어요.",
+        "options": [
+          "자리가 없을까",
+          "봐 일찍 왔어요."
+        ],
+        "explanation": "Mẫu -(으)ㄹ까 봐. Nói lo xảy ra một việc nên có phản ứng hoặc chuẩn bị."
+      }
+    ]
+  },
+  {
+    "id": "s3b-3",
+    "title": "Nhận xét về khẩu vị",
+    "page": 29,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "맛",
+        "",
+        "vị"
+      ],
+      [
+        "맵다",
+        "",
+        "cay"
+      ],
+      [
+        "싱겁다",
+        "",
+        "nhạt"
+      ],
+      [
+        "반찬",
+        "",
+        "món ăn kèm"
+      ]
+    ],
+    "grammar": [
+      [
+        "-거든요",
+        "Giải thích hoặc bổ sung lý do mà người nghe có thể chưa biết."
+      ],
+      [
+        "-는구나 / -구나",
+        "Đuôi cảm thán khi nhận ra điều mới. Động từ hiện tại dùng -는구나, tính từ dùng -구나."
+      ]
+    ],
+    "examples": [
+      [
+        "저는 매운 음식을 잘 못 먹거든요.",
+        "",
+        "Vì tôi không ăn cay giỏi ấy."
+      ],
+      [
+        "생각보다 맵지 않구나.",
+        "",
+        "Hóa ra không cay như mình nghĩ."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "맛 có nghĩa gì?",
+        "answer": "vị",
+        "options": [
+          "cay",
+          "nhạt",
+          "món ăn kèm"
+        ],
+        "explanation": "맛 nghĩa là vị."
+      },
+      {
+        "type": "choice",
+        "prompt": "맵다 có nghĩa gì?",
+        "answer": "cay",
+        "options": [
+          "vị",
+          "nhạt",
+          "món ăn kèm"
+        ],
+        "explanation": "맵다 nghĩa là cay."
+      },
+      {
+        "type": "choice",
+        "prompt": "싱겁다 có nghĩa gì?",
+        "answer": "nhạt",
+        "options": [
+          "vị",
+          "cay",
+          "món ăn kèm"
+        ],
+        "explanation": "싱겁다 nghĩa là nhạt."
+      },
+      {
+        "type": "choice",
+        "prompt": "반찬 có nghĩa gì?",
+        "answer": "món ăn kèm",
+        "options": [
+          "vị",
+          "cay",
+          "nhạt"
+        ],
+        "explanation": "반찬 nghĩa là món ăn kèm."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Vì tôi không ăn cay giỏi ấy. »",
+        "answer": "저는 매운 음식을 잘 못 먹거든요.",
+        "options": [
+          "생각보다 맵지 않구나.",
+          "맛",
+          "맵다"
+        ],
+        "explanation": "Mẫu -거든요. Giải thích hoặc bổ sung lý do mà người nghe có thể chưa biết."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Hóa ra không cay như mình nghĩ. »",
+        "answer": "생각보다 맵지 않구나.",
+        "options": [
+          "저는 매운 음식을 잘 못 먹거든요.",
+          "맛",
+          "맵다"
+        ],
+        "explanation": "Mẫu -는구나 / -구나. Đuôi cảm thán khi nhận ra điều mới. Động từ hiện tại dùng -는구나, tính từ dùng -구나."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "생각보다 맵지 않구나.",
+        "answer": "Hóa ra không cay như mình nghĩ.",
+        "options": [
+          "Vì tôi không ăn cay giỏi ấy.",
+          "vị",
+          "cay"
+        ],
+        "explanation": "생각보다 맵지 않구나. nghĩa là Hóa ra không cay như mình nghĩ."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Vì tôi không ăn cay giỏi ấy. »",
+        "answer": "저는 매운 음식을 잘 못 먹거든요.",
+        "options": [
+          "저는 매운 음식을",
+          "잘 못 먹거든요."
+        ],
+        "explanation": "Mẫu -거든요. Giải thích hoặc bổ sung lý do mà người nghe có thể chưa biết."
+      }
+    ]
+  },
+  {
+    "id": "s3b-4",
+    "title": "Chuẩn bị nguyên liệu",
+    "page": 37,
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "양파",
+        "",
+        "hành tây"
+      ],
+      [
+        "채소",
+        "",
+        "rau"
+      ],
+      [
+        "썰다",
+        "",
+        "thái"
+      ],
+      [
+        "씻다",
+        "",
+        "rửa"
+      ]
+    ],
+    "grammar": [
+      [
+        "-아/어 놓다",
+        "Làm trước và để kết quả còn nguyên để dùng sau."
+      ],
+      [
+        "-(으)ㄴ 다음에",
+        "Nêu trình tự sau khi hành động đầu hoàn tất."
+      ]
+    ],
+    "examples": [
+      [
+        "양파를 미리 썰어 놓았어요.",
+        "",
+        "Tôi đã thái sẵn hành tây."
+      ],
+      [
+        "채소를 씻은 다음에 썰어요.",
+        "",
+        "Rửa rau xong rồi thái."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "양파 có nghĩa gì?",
+        "answer": "hành tây",
+        "options": [
+          "rau",
+          "thái",
+          "rửa"
+        ],
+        "explanation": "양파 nghĩa là hành tây."
+      },
+      {
+        "type": "choice",
+        "prompt": "채소 có nghĩa gì?",
+        "answer": "rau",
+        "options": [
+          "hành tây",
+          "thái",
+          "rửa"
+        ],
+        "explanation": "채소 nghĩa là rau."
+      },
+      {
+        "type": "choice",
+        "prompt": "썰다 có nghĩa gì?",
+        "answer": "thái",
+        "options": [
+          "hành tây",
+          "rau",
+          "rửa"
+        ],
+        "explanation": "썰다 nghĩa là thái."
+      },
+      {
+        "type": "choice",
+        "prompt": "씻다 có nghĩa gì?",
+        "answer": "rửa",
+        "options": [
+          "hành tây",
+          "rau",
+          "thái"
+        ],
+        "explanation": "씻다 nghĩa là rửa."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đã thái sẵn hành tây. »",
+        "answer": "양파를 미리 썰어 놓았어요.",
+        "options": [
+          "채소를 씻은 다음에 썰어요.",
+          "양파",
+          "채소"
+        ],
+        "explanation": "Mẫu -아/어 놓다. Làm trước và để kết quả còn nguyên để dùng sau."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Rửa rau xong rồi thái. »",
+        "answer": "채소를 씻은 다음에 썰어요.",
+        "options": [
+          "양파를 미리 썰어 놓았어요.",
+          "양파",
+          "채소"
+        ],
+        "explanation": "Mẫu -(으)ㄴ 다음에. Nêu trình tự sau khi hành động đầu hoàn tất."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "채소를 씻은 다음에 썰어요.",
+        "answer": "Rửa rau xong rồi thái.",
+        "options": [
+          "Tôi đã thái sẵn hành tây.",
+          "hành tây",
+          "rau"
+        ],
+        "explanation": "채소를 씻은 다음에 썰어요. nghĩa là Rửa rau xong rồi thái."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi đã thái sẵn hành tây. »",
+        "answer": "양파를 미리 썰어 놓았어요.",
+        "options": [
+          "양파를 미리",
+          "썰어 놓았어요."
+        ],
+        "explanation": "Mẫu -아/어 놓다. Làm trước và để kết quả còn nguyên để dùng sau."
+      }
+    ]
+  },
+  {
+    "id": "s3b-5",
+    "title": "Kể một việc lỡ xảy ra",
+    "page": 45,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "놓치다",
+        "",
+        "bỏ lỡ"
+      ],
+      [
+        "실수",
+        "",
+        "sai sót"
+      ],
+      [
+        "깜빡하다",
+        "",
+        "quên mất"
+      ],
+      [
+        "버스",
+        "",
+        "xe buýt"
+      ]
+    ],
+    "grammar": [
+      [
+        "-자마자",
+        "Việc thứ hai xảy ra ngay khi việc đầu kết thúc."
+      ],
+      [
+        "-아/어 버리다",
+        "Nhấn mạnh việc đã hoàn tất, có thể kèm tiếc nuối hoặc nhẹ nhõm tùy ngữ cảnh."
+      ]
+    ],
+    "examples": [
+      [
+        "문을 열자마자 바람이 들어왔어요.",
+        "",
+        "Vừa mở cửa thì gió ùa vào."
+      ],
+      [
+        "버스를 놓쳐 버렸어요.",
+        "",
+        "Tôi lỡ mất xe buýt rồi."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "놓치다 có nghĩa gì?",
+        "answer": "bỏ lỡ",
+        "options": [
+          "sai sót",
+          "quên mất",
+          "xe buýt"
+        ],
+        "explanation": "놓치다 nghĩa là bỏ lỡ."
+      },
+      {
+        "type": "choice",
+        "prompt": "실수 có nghĩa gì?",
+        "answer": "sai sót",
+        "options": [
+          "bỏ lỡ",
+          "quên mất",
+          "xe buýt"
+        ],
+        "explanation": "실수 nghĩa là sai sót."
+      },
+      {
+        "type": "choice",
+        "prompt": "깜빡하다 có nghĩa gì?",
+        "answer": "quên mất",
+        "options": [
+          "bỏ lỡ",
+          "sai sót",
+          "xe buýt"
+        ],
+        "explanation": "깜빡하다 nghĩa là quên mất."
+      },
+      {
+        "type": "choice",
+        "prompt": "버스 có nghĩa gì?",
+        "answer": "xe buýt",
+        "options": [
+          "bỏ lỡ",
+          "sai sót",
+          "quên mất"
+        ],
+        "explanation": "버스 nghĩa là xe buýt."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Vừa mở cửa thì gió ùa vào. »",
+        "answer": "문을 열자마자 바람이 들어왔어요.",
+        "options": [
+          "버스를 놓쳐 버렸어요.",
+          "놓치다",
+          "실수"
+        ],
+        "explanation": "Mẫu -자마자. Việc thứ hai xảy ra ngay khi việc đầu kết thúc."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi lỡ mất xe buýt rồi. »",
+        "answer": "버스를 놓쳐 버렸어요.",
+        "options": [
+          "문을 열자마자 바람이 들어왔어요.",
+          "놓치다",
+          "실수"
+        ],
+        "explanation": "Mẫu -아/어 버리다. Nhấn mạnh việc đã hoàn tất, có thể kèm tiếc nuối hoặc nhẹ nhõm tùy ngữ cảnh."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "버스를 놓쳐 버렸어요.",
+        "answer": "Tôi lỡ mất xe buýt rồi.",
+        "options": [
+          "Vừa mở cửa thì gió ùa vào.",
+          "bỏ lỡ",
+          "sai sót"
+        ],
+        "explanation": "버스를 놓쳐 버렸어요. nghĩa là Tôi lỡ mất xe buýt rồi."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Vừa mở cửa thì gió ùa vào. »",
+        "answer": "문을 열자마자 바람이 들어왔어요.",
+        "options": [
+          "문을 열자마자",
+          "바람이 들어왔어요."
+        ],
+        "explanation": "Mẫu -자마자. Việc thứ hai xảy ra ngay khi việc đầu kết thúc."
+      }
+    ]
+  },
+  {
+    "id": "s3b-6",
+    "title": "Nói về điều đã qua và tiếc nuối",
+    "page": 53,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "예전",
+        "",
+        "trước kia"
+      ],
+      [
+        "후회",
+        "",
+        "tiếc nuối"
+      ],
+      [
+        "참다",
+        "",
+        "kiềm chế"
+      ],
+      [
+        "늦다",
+        "",
+        "muộn"
+      ]
+    ],
+    "grammar": [
+      [
+        "-았었/었었-",
+        "Nhìn lại một trạng thái hay sự việc quá khứ, thường có khoảng cách với hiện tại."
+      ],
+      [
+        "-(으)ㄹ걸 그랬다",
+        "Nói tiếc vì trước đó đã không chọn hành động được nêu."
+      ]
+    ],
+    "examples": [
+      [
+        "예전에는 이 동네에 살았었어요.",
+        "",
+        "Trước kia tôi từng sống ở khu này."
+      ],
+      [
+        "좀 더 일찍 나올걸 그랬어요.",
+        "",
+        "Biết vậy tôi đã ra sớm hơn."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "예전 có nghĩa gì?",
+        "answer": "trước kia",
+        "options": [
+          "tiếc nuối",
+          "kiềm chế",
+          "muộn"
+        ],
+        "explanation": "예전 nghĩa là trước kia."
+      },
+      {
+        "type": "choice",
+        "prompt": "후회 có nghĩa gì?",
+        "answer": "tiếc nuối",
+        "options": [
+          "trước kia",
+          "kiềm chế",
+          "muộn"
+        ],
+        "explanation": "후회 nghĩa là tiếc nuối."
+      },
+      {
+        "type": "choice",
+        "prompt": "참다 có nghĩa gì?",
+        "answer": "kiềm chế",
+        "options": [
+          "trước kia",
+          "tiếc nuối",
+          "muộn"
+        ],
+        "explanation": "참다 nghĩa là kiềm chế."
+      },
+      {
+        "type": "choice",
+        "prompt": "늦다 có nghĩa gì?",
+        "answer": "muộn",
+        "options": [
+          "trước kia",
+          "tiếc nuối",
+          "kiềm chế"
+        ],
+        "explanation": "늦다 nghĩa là muộn."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Trước kia tôi từng sống ở khu này. »",
+        "answer": "예전에는 이 동네에 살았었어요.",
+        "options": [
+          "좀 더 일찍 나올걸 그랬어요.",
+          "예전",
+          "후회"
+        ],
+        "explanation": "Mẫu -았었/었었-. Nhìn lại một trạng thái hay sự việc quá khứ, thường có khoảng cách với hiện tại."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Biết vậy tôi đã ra sớm hơn. »",
+        "answer": "좀 더 일찍 나올걸 그랬어요.",
+        "options": [
+          "예전에는 이 동네에 살았었어요.",
+          "예전",
+          "후회"
+        ],
+        "explanation": "Mẫu -(으)ㄹ걸 그랬다. Nói tiếc vì trước đó đã không chọn hành động được nêu."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "좀 더 일찍 나올걸 그랬어요.",
+        "answer": "Biết vậy tôi đã ra sớm hơn.",
+        "options": [
+          "Trước kia tôi từng sống ở khu này.",
+          "trước kia",
+          "tiếc nuối"
+        ],
+        "explanation": "좀 더 일찍 나올걸 그랬어요. nghĩa là Biết vậy tôi đã ra sớm hơn."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Trước kia tôi từng sống ở khu này. »",
+        "answer": "예전에는 이 동네에 살았었어요.",
+        "options": [
+          "예전에는 이",
+          "동네에 살았었어요."
+        ],
+        "explanation": "Mẫu -았었/었었-. Nhìn lại một trạng thái hay sự việc quá khứ, thường có khoảng cách với hiện tại."
+      }
+    ]
+  },
+  {
+    "id": "s3b-7",
+    "title": "Nêu một vài cách nghỉ ngơi",
+    "page": 61,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "도시락",
+        "",
+        "cơm hộp"
+      ],
+      [
+        "캠핑",
+        "",
+        "cắm trại"
+      ],
+      [
+        "휴가",
+        "",
+        "kỳ nghỉ"
+      ],
+      [
+        "자전거",
+        "",
+        "xe đạp"
+      ]
+    ],
+    "grammar": [
+      [
+        "-아/어 가지고",
+        "Cách nói thân mật nối các bước hoặc lý do trong hội thoại."
+      ],
+      [
+        "-는다거나/-ㄴ다거나",
+        "Nêu một vài hành động làm ví dụ cho những lựa chọn khác."
+      ]
+    ],
+    "examples": [
+      [
+        "도시락을 싸 가지고 공원에 갔어요.",
+        "",
+        "Tôi chuẩn bị cơm hộp rồi mang đến công viên."
+      ],
+      [
+        "산책을 한다거나 자전거를 타요.",
+        "",
+        "Chẳng hạn tôi đi dạo hoặc đạp xe."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "도시락 có nghĩa gì?",
+        "answer": "cơm hộp",
+        "options": [
+          "cắm trại",
+          "kỳ nghỉ",
+          "xe đạp"
+        ],
+        "explanation": "도시락 nghĩa là cơm hộp."
+      },
+      {
+        "type": "choice",
+        "prompt": "캠핑 có nghĩa gì?",
+        "answer": "cắm trại",
+        "options": [
+          "cơm hộp",
+          "kỳ nghỉ",
+          "xe đạp"
+        ],
+        "explanation": "캠핑 nghĩa là cắm trại."
+      },
+      {
+        "type": "choice",
+        "prompt": "휴가 có nghĩa gì?",
+        "answer": "kỳ nghỉ",
+        "options": [
+          "cơm hộp",
+          "cắm trại",
+          "xe đạp"
+        ],
+        "explanation": "휴가 nghĩa là kỳ nghỉ."
+      },
+      {
+        "type": "choice",
+        "prompt": "자전거 có nghĩa gì?",
+        "answer": "xe đạp",
+        "options": [
+          "cơm hộp",
+          "cắm trại",
+          "kỳ nghỉ"
+        ],
+        "explanation": "자전거 nghĩa là xe đạp."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi chuẩn bị cơm hộp rồi mang đến công viên. »",
+        "answer": "도시락을 싸 가지고 공원에 갔어요.",
+        "options": [
+          "산책을 한다거나 자전거를 타요.",
+          "도시락",
+          "캠핑"
+        ],
+        "explanation": "Mẫu -아/어 가지고. Cách nói thân mật nối các bước hoặc lý do trong hội thoại."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Chẳng hạn tôi đi dạo hoặc đạp xe. »",
+        "answer": "산책을 한다거나 자전거를 타요.",
+        "options": [
+          "도시락을 싸 가지고 공원에 갔어요.",
+          "도시락",
+          "캠핑"
+        ],
+        "explanation": "Mẫu -는다거나/-ㄴ다거나. Nêu một vài hành động làm ví dụ cho những lựa chọn khác."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "산책을 한다거나 자전거를 타요.",
+        "answer": "Chẳng hạn tôi đi dạo hoặc đạp xe.",
+        "options": [
+          "Tôi chuẩn bị cơm hộp rồi mang đến công viên.",
+          "cơm hộp",
+          "cắm trại"
+        ],
+        "explanation": "산책을 한다거나 자전거를 타요. nghĩa là Chẳng hạn tôi đi dạo hoặc đạp xe."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi chuẩn bị cơm hộp rồi mang đến công viên. »",
+        "answer": "도시락을 싸 가지고 공원에 갔어요.",
+        "options": [
+          "도시락을 싸",
+          "가지고 공원에 갔어요."
+        ],
+        "explanation": "Mẫu -아/어 가지고. Cách nói thân mật nối các bước hoặc lý do trong hội thoại."
+      }
+    ]
+  },
+  {
+    "id": "s3b-8",
+    "title": "Giải thích vì sao không làm được",
+    "page": 69,
+    "chapter": 2,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "바쁘다",
+        "",
+        "bận"
+      ],
+      [
+        "오랫동안",
+        "",
+        "trong thời gian dài"
+      ],
+      [
+        "연락",
+        "",
+        "liên lạc"
+      ],
+      [
+        "여유",
+        "",
+        "thời gian thảnh thơi"
+      ]
+    ],
+    "grammar": [
+      [
+        "-느라고",
+        "Việc trước chiếm công sức hoặc thời gian, gây hệ quả bất lợi. Hai vế thường cùng chủ thể."
+      ],
+      [
+        "-기는요",
+        "Đáp khiêm tốn hay bác nhẹ một lời khen hoặc nhận xét."
+      ]
+    ],
+    "examples": [
+      [
+        "일하느라고 전화를 못 받았어요.",
+        "",
+        "Vì bận làm nên tôi không nghe máy."
+      ],
+      [
+        "잘하기는요. 아직 배우는 중이에요.",
+        "",
+        "Giỏi gì đâu. Tôi vẫn đang học."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "바쁘다 có nghĩa gì?",
+        "answer": "bận",
+        "options": [
+          "trong thời gian dài",
+          "liên lạc",
+          "thời gian thảnh thơi"
+        ],
+        "explanation": "바쁘다 nghĩa là bận."
+      },
+      {
+        "type": "choice",
+        "prompt": "오랫동안 có nghĩa gì?",
+        "answer": "trong thời gian dài",
+        "options": [
+          "bận",
+          "liên lạc",
+          "thời gian thảnh thơi"
+        ],
+        "explanation": "오랫동안 nghĩa là trong thời gian dài."
+      },
+      {
+        "type": "choice",
+        "prompt": "연락 có nghĩa gì?",
+        "answer": "liên lạc",
+        "options": [
+          "bận",
+          "trong thời gian dài",
+          "thời gian thảnh thơi"
+        ],
+        "explanation": "연락 nghĩa là liên lạc."
+      },
+      {
+        "type": "choice",
+        "prompt": "여유 có nghĩa gì?",
+        "answer": "thời gian thảnh thơi",
+        "options": [
+          "bận",
+          "trong thời gian dài",
+          "liên lạc"
+        ],
+        "explanation": "여유 nghĩa là thời gian thảnh thơi."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Vì bận làm nên tôi không nghe máy. »",
+        "answer": "일하느라고 전화를 못 받았어요.",
+        "options": [
+          "잘하기는요. 아직 배우는 중이에요.",
+          "바쁘다",
+          "오랫동안"
+        ],
+        "explanation": "Mẫu -느라고. Việc trước chiếm công sức hoặc thời gian, gây hệ quả bất lợi. Hai vế thường cùng chủ thể."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Giỏi gì đâu. Tôi vẫn đang học. »",
+        "answer": "잘하기는요. 아직 배우는 중이에요.",
+        "options": [
+          "일하느라고 전화를 못 받았어요.",
+          "바쁘다",
+          "오랫동안"
+        ],
+        "explanation": "Mẫu -기는요. Đáp khiêm tốn hay bác nhẹ một lời khen hoặc nhận xét."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "잘하기는요. 아직 배우는 중이에요.",
+        "answer": "Giỏi gì đâu. Tôi vẫn đang học.",
+        "options": [
+          "Vì bận làm nên tôi không nghe máy.",
+          "bận",
+          "trong thời gian dài"
+        ],
+        "explanation": "잘하기는요. 아직 배우는 중이에요. nghĩa là Giỏi gì đâu. Tôi vẫn đang học."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Vì bận làm nên tôi không nghe máy. »",
+        "answer": "일하느라고 전화를 못 받았어요.",
+        "options": [
+          "일하느라고 전화를",
+          "못 받았어요."
+        ],
+        "explanation": "Mẫu -느라고. Việc trước chiếm công sức hoặc thời gian, gây hệ quả bất lợi. Hai vế thường cùng chủ thể."
+      }
+    ]
+  },
+  {
+    "id": "s3b-9",
+    "title": "Nói về dịp đặc biệt",
+    "page": 77,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "결혼식",
+        "",
+        "đám cưới"
+      ],
+      [
+        "명절",
+        "",
+        "dịp lễ truyền thống"
+      ],
+      [
+        "손님",
+        "",
+        "khách"
+      ],
+      [
+        "축하하다",
+        "",
+        "chúc mừng"
+      ]
+    ],
+    "grammar": [
+      [
+        "-는/(으)ㄴ 모양이다",
+        "Suy đoán dựa trên dấu hiệu quan sát được."
+      ],
+      [
+        "같이",
+        "Sau danh từ có thể mang nghĩa giống như. Tùy ngữ cảnh, 같이 cũng có nghĩa cùng nhau."
+      ]
+    ],
+    "examples": [
+      [
+        "사람이 많은 걸 보니 곧 시작하는 모양이에요.",
+        "",
+        "Thấy đông người, có vẻ sắp bắt đầu."
+      ],
+      [
+        "가족같이 편하게 지내요.",
+        "",
+        "Chúng tôi sống thoải mái như người nhà."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "결혼식 có nghĩa gì?",
+        "answer": "đám cưới",
+        "options": [
+          "dịp lễ truyền thống",
+          "khách",
+          "chúc mừng"
+        ],
+        "explanation": "결혼식 nghĩa là đám cưới."
+      },
+      {
+        "type": "choice",
+        "prompt": "명절 có nghĩa gì?",
+        "answer": "dịp lễ truyền thống",
+        "options": [
+          "đám cưới",
+          "khách",
+          "chúc mừng"
+        ],
+        "explanation": "명절 nghĩa là dịp lễ truyền thống."
+      },
+      {
+        "type": "choice",
+        "prompt": "손님 có nghĩa gì?",
+        "answer": "khách",
+        "options": [
+          "đám cưới",
+          "dịp lễ truyền thống",
+          "chúc mừng"
+        ],
+        "explanation": "손님 nghĩa là khách."
+      },
+      {
+        "type": "choice",
+        "prompt": "축하하다 có nghĩa gì?",
+        "answer": "chúc mừng",
+        "options": [
+          "đám cưới",
+          "dịp lễ truyền thống",
+          "khách"
+        ],
+        "explanation": "축하하다 nghĩa là chúc mừng."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Thấy đông người, có vẻ sắp bắt đầu. »",
+        "answer": "사람이 많은 걸 보니 곧 시작하는 모양이에요.",
+        "options": [
+          "가족같이 편하게 지내요.",
+          "결혼식",
+          "명절"
+        ],
+        "explanation": "Mẫu -는/(으)ㄴ 모양이다. Suy đoán dựa trên dấu hiệu quan sát được."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Chúng tôi sống thoải mái như người nhà. »",
+        "answer": "가족같이 편하게 지내요.",
+        "options": [
+          "사람이 많은 걸 보니 곧 시작하는 모양이에요.",
+          "결혼식",
+          "명절"
+        ],
+        "explanation": "Mẫu 같이. Sau danh từ có thể mang nghĩa giống như. Tùy ngữ cảnh, 같이 cũng có nghĩa cùng nhau."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "가족같이 편하게 지내요.",
+        "answer": "Chúng tôi sống thoải mái như người nhà.",
+        "options": [
+          "Thấy đông người, có vẻ sắp bắt đầu.",
+          "đám cưới",
+          "dịp lễ truyền thống"
+        ],
+        "explanation": "가족같이 편하게 지내요. nghĩa là Chúng tôi sống thoải mái như người nhà."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Thấy đông người, có vẻ sắp bắt đầu. »",
+        "answer": "사람이 많은 걸 보니 곧 시작하는 모양이에요.",
+        "options": [
+          "사람이 많은 걸",
+          "보니 곧 시작하는 모양이에요."
+        ],
+        "explanation": "Mẫu -는/(으)ㄴ 모양이다. Suy đoán dựa trên dấu hiệu quan sát được."
+      }
+    ]
+  },
+  {
+    "id": "s3b-10",
+    "title": "Kể điều nhận thấy trong ngày lễ",
+    "page": 85,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "떡국",
+        "",
+        "canh bánh gạo"
+      ],
+      [
+        "설날",
+        "",
+        "Tết âm lịch"
+      ],
+      [
+        "그릇",
+        "",
+        "bát"
+      ],
+      [
+        "따뜻하다",
+        "",
+        "ấm"
+      ]
+    ],
+    "grammar": [
+      [
+        "-던데요",
+        "Đưa nhận xét dựa trên điều đã trực tiếp thấy hoặc trải nghiệm."
+      ],
+      [
+        "-았더니/었더니",
+        "Kể điều phát hiện hoặc kết quả sau việc đã làm."
+      ]
+    ],
+    "examples": [
+      [
+        "시장에 손님이 많던데요.",
+        "",
+        "Tôi thấy ở chợ đông khách đấy."
+      ],
+      [
+        "떡국을 먹었더니 몸이 따뜻해졌어요.",
+        "",
+        "Ăn canh bánh gạo xong tôi thấy ấm người."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "떡국 có nghĩa gì?",
+        "answer": "canh bánh gạo",
+        "options": [
+          "Tết âm lịch",
+          "bát",
+          "ấm"
+        ],
+        "explanation": "떡국 nghĩa là canh bánh gạo."
+      },
+      {
+        "type": "choice",
+        "prompt": "설날 có nghĩa gì?",
+        "answer": "Tết âm lịch",
+        "options": [
+          "canh bánh gạo",
+          "bát",
+          "ấm"
+        ],
+        "explanation": "설날 nghĩa là Tết âm lịch."
+      },
+      {
+        "type": "choice",
+        "prompt": "그릇 có nghĩa gì?",
+        "answer": "bát",
+        "options": [
+          "canh bánh gạo",
+          "Tết âm lịch",
+          "ấm"
+        ],
+        "explanation": "그릇 nghĩa là bát."
+      },
+      {
+        "type": "choice",
+        "prompt": "따뜻하다 có nghĩa gì?",
+        "answer": "ấm",
+        "options": [
+          "canh bánh gạo",
+          "Tết âm lịch",
+          "bát"
+        ],
+        "explanation": "따뜻하다 nghĩa là ấm."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi thấy ở chợ đông khách đấy. »",
+        "answer": "시장에 손님이 많던데요.",
+        "options": [
+          "떡국을 먹었더니 몸이 따뜻해졌어요.",
+          "떡국",
+          "설날"
+        ],
+        "explanation": "Mẫu -던데요. Đưa nhận xét dựa trên điều đã trực tiếp thấy hoặc trải nghiệm."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Ăn canh bánh gạo xong tôi thấy ấm người. »",
+        "answer": "떡국을 먹었더니 몸이 따뜻해졌어요.",
+        "options": [
+          "시장에 손님이 많던데요.",
+          "떡국",
+          "설날"
+        ],
+        "explanation": "Mẫu -았더니/었더니. Kể điều phát hiện hoặc kết quả sau việc đã làm."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "떡국을 먹었더니 몸이 따뜻해졌어요.",
+        "answer": "Ăn canh bánh gạo xong tôi thấy ấm người.",
+        "options": [
+          "Tôi thấy ở chợ đông khách đấy.",
+          "canh bánh gạo",
+          "Tết âm lịch"
+        ],
+        "explanation": "떡국을 먹었더니 몸이 따뜻해졌어요. nghĩa là Ăn canh bánh gạo xong tôi thấy ấm người."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi thấy ở chợ đông khách đấy. »",
+        "answer": "시장에 손님이 많던데요.",
+        "options": [
+          "시장에",
+          "손님이 많던데요."
+        ],
+        "explanation": "Mẫu -던데요. Đưa nhận xét dựa trên điều đã trực tiếp thấy hoặc trải nghiệm."
+      }
+    ]
+  },
+  {
+    "id": "s3b-11",
+    "title": "Chuẩn bị cho hướng đi tương lai",
+    "page": 93,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "진로",
+        "",
+        "hướng học tập hoặc nghề nghiệp"
+      ],
+      [
+        "자격증",
+        "",
+        "chứng chỉ"
+      ],
+      [
+        "서류",
+        "",
+        "giấy tờ"
+      ],
+      [
+        "미리",
+        "",
+        "trước"
+      ]
+    ],
+    "grammar": [
+      [
+        "-아/어 가다",
+        "Mô tả quá trình đang tiến triển theo thời gian."
+      ],
+      [
+        "-아/어 두다",
+        "Làm trước để kết quả sẵn dùng sau này."
+      ]
+    ],
+    "examples": [
+      [
+        "진로를 차근차근 정해 가고 있어요.",
+        "",
+        "Tôi đang từng bước xác định hướng đi."
+      ],
+      [
+        "필요한 서류를 준비해 두었어요.",
+        "",
+        "Tôi đã chuẩn bị sẵn giấy tờ cần thiết."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "진로 có nghĩa gì?",
+        "answer": "hướng học tập hoặc nghề nghiệp",
+        "options": [
+          "chứng chỉ",
+          "giấy tờ",
+          "trước"
+        ],
+        "explanation": "진로 nghĩa là hướng học tập hoặc nghề nghiệp."
+      },
+      {
+        "type": "choice",
+        "prompt": "자격증 có nghĩa gì?",
+        "answer": "chứng chỉ",
+        "options": [
+          "hướng học tập hoặc nghề nghiệp",
+          "giấy tờ",
+          "trước"
+        ],
+        "explanation": "자격증 nghĩa là chứng chỉ."
+      },
+      {
+        "type": "choice",
+        "prompt": "서류 có nghĩa gì?",
+        "answer": "giấy tờ",
+        "options": [
+          "hướng học tập hoặc nghề nghiệp",
+          "chứng chỉ",
+          "trước"
+        ],
+        "explanation": "서류 nghĩa là giấy tờ."
+      },
+      {
+        "type": "choice",
+        "prompt": "미리 có nghĩa gì?",
+        "answer": "trước",
+        "options": [
+          "hướng học tập hoặc nghề nghiệp",
+          "chứng chỉ",
+          "giấy tờ"
+        ],
+        "explanation": "미리 nghĩa là trước."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đang từng bước xác định hướng đi. »",
+        "answer": "진로를 차근차근 정해 가고 있어요.",
+        "options": [
+          "필요한 서류를 준비해 두었어요.",
+          "진로",
+          "자격증"
+        ],
+        "explanation": "Mẫu -아/어 가다. Mô tả quá trình đang tiến triển theo thời gian."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đã chuẩn bị sẵn giấy tờ cần thiết. »",
+        "answer": "필요한 서류를 준비해 두었어요.",
+        "options": [
+          "진로를 차근차근 정해 가고 있어요.",
+          "진로",
+          "자격증"
+        ],
+        "explanation": "Mẫu -아/어 두다. Làm trước để kết quả sẵn dùng sau này."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "필요한 서류를 준비해 두었어요.",
+        "answer": "Tôi đã chuẩn bị sẵn giấy tờ cần thiết.",
+        "options": [
+          "Tôi đang từng bước xác định hướng đi.",
+          "hướng học tập hoặc nghề nghiệp",
+          "chứng chỉ"
+        ],
+        "explanation": "필요한 서류를 준비해 두었어요. nghĩa là Tôi đã chuẩn bị sẵn giấy tờ cần thiết."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi đang từng bước xác định hướng đi. »",
+        "answer": "진로를 차근차근 정해 가고 있어요.",
+        "options": [
+          "진로를 차근차근",
+          "정해 가고 있어요."
+        ],
+        "explanation": "Mẫu -아/어 가다. Mô tả quá trình đang tiến triển theo thời gian."
+      }
+    ]
+  },
+  {
+    "id": "s3b-12",
+    "title": "Kể tiến độ chuẩn bị du học",
+    "page": 101,
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "medium",
+    "cards": [
+      [
+        "유학",
+        "",
+        "du học"
+      ],
+      [
+        "지원하다",
+        "",
+        "nộp đơn"
+      ],
+      [
+        "계획",
+        "",
+        "kế hoạch"
+      ],
+      [
+        "결정하다",
+        "",
+        "quyết định"
+      ]
+    ],
+    "grammar": [
+      [
+        "-기는 하다",
+        "Công nhận ý đã nói, thường mở đường cho một điều bổ sung hoặc tương phản."
+      ],
+      [
+        "-는 중이다",
+        "Nói việc đang thực hiện tại thời điểm này."
+      ]
+    ],
+    "examples": [
+      [
+        "어렵기는 하지만 계속 공부하고 싶어요.",
+        "",
+        "Khó thì có khó nhưng tôi vẫn muốn học tiếp."
+      ],
+      [
+        "지금 한국 유학을 준비하는 중이에요.",
+        "",
+        "Tôi đang chuẩn bị đi du học Hàn Quốc."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "유학 có nghĩa gì?",
+        "answer": "du học",
+        "options": [
+          "nộp đơn",
+          "kế hoạch",
+          "quyết định"
+        ],
+        "explanation": "유학 nghĩa là du học."
+      },
+      {
+        "type": "choice",
+        "prompt": "지원하다 có nghĩa gì?",
+        "answer": "nộp đơn",
+        "options": [
+          "du học",
+          "kế hoạch",
+          "quyết định"
+        ],
+        "explanation": "지원하다 nghĩa là nộp đơn."
+      },
+      {
+        "type": "choice",
+        "prompt": "계획 có nghĩa gì?",
+        "answer": "kế hoạch",
+        "options": [
+          "du học",
+          "nộp đơn",
+          "quyết định"
+        ],
+        "explanation": "계획 nghĩa là kế hoạch."
+      },
+      {
+        "type": "choice",
+        "prompt": "결정하다 có nghĩa gì?",
+        "answer": "quyết định",
+        "options": [
+          "du học",
+          "nộp đơn",
+          "kế hoạch"
+        ],
+        "explanation": "결정하다 nghĩa là quyết định."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Khó thì có khó nhưng tôi vẫn muốn học tiếp. »",
+        "answer": "어렵기는 하지만 계속 공부하고 싶어요.",
+        "options": [
+          "지금 한국 유학을 준비하는 중이에요.",
+          "유학",
+          "지원하다"
+        ],
+        "explanation": "Mẫu -기는 하다. Công nhận ý đã nói, thường mở đường cho một điều bổ sung hoặc tương phản."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu tiếng Hàn cho « Tôi đang chuẩn bị đi du học Hàn Quốc. »",
+        "answer": "지금 한국 유학을 준비하는 중이에요.",
+        "options": [
+          "어렵기는 하지만 계속 공부하고 싶어요.",
+          "유학",
+          "지원하다"
+        ],
+        "explanation": "Mẫu -는 중이다. Nói việc đang thực hiện tại thời điểm này."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghĩa của câu.",
+        "script": "지금 한국 유학을 준비하는 중이에요.",
+        "answer": "Tôi đang chuẩn bị đi du học Hàn Quốc.",
+        "options": [
+          "Khó thì có khó nhưng tôi vẫn muốn học tiếp.",
+          "du học",
+          "nộp đơn"
+        ],
+        "explanation": "지금 한국 유학을 준비하는 중이에요. nghĩa là Tôi đang chuẩn bị đi du học Hàn Quốc."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Khó thì có khó nhưng tôi vẫn muốn học tiếp. »",
+        "answer": "어렵기는 하지만 계속 공부하고 싶어요.",
+        "options": [
+          "어렵기는 하지만",
+          "계속 공부하고 싶어요."
+        ],
+        "explanation": "Mẫu -기는 하다. Công nhận ý đã nói, thường mở đường cho một điều bổ sung hoặc tương phản."
+      }
+    ]
+  }
+]

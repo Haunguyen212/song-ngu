@@ -3,8 +3,8 @@ import { markStudied } from "./plan.js";
 
 const DAY = 86400000;
 
-export async function mountReview(root, read, write) {
-  const files = ["./hangul.json", "./sejong-1a-ch1.json", "./sejong-1a-ch2.json", "./sejong-1a-ch3.json"];
+export async function mountReview(root, read, write, otherBooks = []) {
+  const files = ["./hangul.json", "./sejong-1a-ch1.json", "./sejong-1a-ch2.json", "./sejong-1a-ch3.json", ...otherBooks];
   const sets = await Promise.all(files.map(async path => {
     const response = await fetch(path);
     if (!response.ok) throw new Error("Chưa tải được bộ thẻ bài học.");
@@ -22,7 +22,7 @@ export async function mountReview(root, read, write) {
     return [
       ...lessons.filter(lesson => read().attempts?.[lesson.id]?.length).flatMap(lesson =>
         lesson.cards.map(([front, reading, meaning], index) => ({
-          id: `${lesson.id}-${index}`, front, back: `${reading} · ${meaning}`,
+          id: `${lesson.id}-${index}`, front, back: [reading, meaning].filter(Boolean).join(" · "),
           audio: ["pronunciation", "sejong"].includes(lesson.reference) || lesson.id === "h12" ? front : reading
         }))),
       ...Object.entries(notes()).map(([id, note]) => ({ id, front: note.front, back: note.back }))

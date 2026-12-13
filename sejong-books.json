@@ -1,0 +1,82 @@
+[
+  {
+    "book": "1b",
+    "prefix": "s1b-",
+    "title": "Sơ cấp 2 · Sejong Korean 1B",
+    "files": [
+      "./sejong-1b.json"
+    ],
+    "chapters": [
+      "Món yêu thích và mua sắm",
+      "Di chuyển và du lịch",
+      "Sức khỏe, gặp gỡ và quà tặng"
+    ],
+    "finalTitle": "Kiểm tra cuối quyển 1B",
+    "prerequisite": "s1a-final",
+    "source": "https://nuri.iksi.or.kr/front/cms/contents/layout2/learningsejong/detail.do?csCmsMastrSeq=15205&menuSn=649"
+  },
+  {
+    "book": "2a",
+    "prefix": "s2a-",
+    "title": "Sơ cấp 3 · Sejong Korean 2A",
+    "files": [
+      "./sejong-2a.json"
+    ],
+    "chapters": [
+      "Gặp gỡ và sinh hoạt",
+      "Không gian sống và sức khỏe",
+      "Sở thích và du lịch"
+    ],
+    "finalTitle": "Kiểm tra cuối quyển 2A",
+    "prerequisite": "s1b-final",
+    "source": "https://nuri.iksi.or.kr/front/cms/contents/layout2/learningsejong/detail.do?csCmsMastrSeq=15207&menuSn=649"
+  },
+  {
+    "book": "2b",
+    "prefix": "s2b-",
+    "title": "Sơ cấp 4 · Sejong Korean 2B",
+    "files": [
+      "./sejong-2b.json"
+    ],
+    "chapters": [
+      "Bạn bè và đồ vật đáng nhớ",
+      "Phép lịch sự và đặc điểm",
+      "Mong muốn và thay đổi"
+    ],
+    "finalTitle": "Kiểm tra cuối quyển 2B",
+    "prerequisite": "s2a-final",
+    "source": "https://nuri.iksi.or.kr/front/cms/contents/layout2/learningsejong/detail.do?csCmsMastrSeq=15209&menuSn=649"
+  },
+  {
+    "book": "3a",
+    "prefix": "s3a-",
+    "title": "Trung cấp 1 · Sejong Korean 3A",
+    "files": [
+      "./sejong-3a.json"
+    ],
+    "chapters": [
+      "Hỏi thăm và việc nhà",
+      "Đổi trả, sửa đồ và kỷ niệm",
+      "Cảm xúc, sức khỏe và giải trí"
+    ],
+    "finalTitle": "Kiểm tra cuối quyển 3A",
+    "prerequisite": "s2b-final",
+    "source": "https://nuri.iksi.or.kr/front/cms/contents/layout2/learningsejong/detail.do?csCmsMastrSeq=15211&menuSn=649"
+  },
+  {
+    "book": "3b",
+    "prefix": "s3b-",
+    "title": "Trung cấp 2 · Sejong Korean 3B",
+    "files": [
+      "./sejong-3b.json"
+    ],
+    "chapters": [
+      "Trải nghiệm và nấu ăn",
+      "Sai sót và kỳ nghỉ",
+      "Dịp đặc biệt và hướng đi"
+    ],
+    "finalTitle": "Kiểm tra cuối quyển 3B",
+    "prerequisite": "s3a-final",
+    "source": "https://nuri.iksi.or.kr/front/cms/contents/layout2/learningsejong/detail.do?csCmsMastrSeq=15212&menuSn=649"
+  }
+]

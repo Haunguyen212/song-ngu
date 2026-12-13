@@ -41,7 +41,8 @@ export async function mountHangul(root, read, write, course = {}) {
 
   const best = id => Math.max(0, ...(read()?.attempts?.[id] ?? []).map(attempt => attempt.score));
   const passed = id => Boolean(read()?.attempts?.[id]?.length) && best(id) >= (read()?.passMark ?? 70);
-  const unlocked = index => index === 0 || read()?.unlocked?.includes(lessons[index].id) || passed(lessons[index - 1].id);
+  const unlocked = index => read()?.unlocked?.includes(lessons[index].id) ||
+    (index === 0 ? !course.prerequisite || passed(course.prerequisite) : passed(lessons[index - 1].id));
 
   function focus(node) {
     node.tabIndex = -1;
@@ -107,12 +108,14 @@ export async function mountHangul(root, read, write, course = {}) {
     const heading = element("h2", lesson.title);
     const pronunciation = lesson.reference === "pronunciation";
     const sejong = lesson.reference === "sejong";
-    const source = element("a", sejong ? `Sejong Korean 1A · Bài ${lessons.indexOf(lesson) + 1}, trang ${lesson.page}` : "Viện Quốc ngữ Quốc gia Hàn Quốc");
-    source.href = sources[lesson.reference];
+    const source = element("a", sejong
+      ? `Sejong Korean ${course.book?.toUpperCase() ?? "1A"} · Bài ${lessons.indexOf(lesson) + 1}, trang ${lesson.page}`
+      : "Viện Quốc ngữ Quốc gia Hàn Quốc");
+    source.href = course.source ?? sources[lesson.reference];
     source.target = "_blank";
     source.rel = "noopener noreferrer";
     const references = element("p", "Tham chiếu ");
-    references.append(source, " · Độ tin cậy cao");
+    references.append(source, lesson.confidence === "medium" ? " · Độ tin cậy trung bình" : " · Độ tin cậy cao");
     const status = element("p", "", "muted");
     status.setAttribute("role", "status");
     root.replaceChildren(button("← Danh sách bài", () => { map(); focus(headingForMap()); }), heading,
@@ -121,7 +124,7 @@ export async function mountHangul(root, read, write, course = {}) {
       const card = element("article", "", "card hangul-card");
       const term = element("strong", written, "hangul-letter");
       term.lang = "ko";
-      const info = element("span", pronunciation ? `[${reading}] · ${meaning}` : `${reading} · ${meaning}`);
+      const info = element("span", pronunciation ? `[${reading}] · ${meaning}` : [reading, meaning].filter(Boolean).join(" · "));
       const sample = pronunciation || sejong || lesson.id === "h12" ? written : reading;
       const listen = button("Nghe", async () => {
         status.textContent = "";
@@ -194,7 +197,7 @@ export async function mountHangul(root, read, write, course = {}) {
   function questionBank(subset) {
     return subset.flatMap(lesson => {
       if (lesson.questions) {
-        const [first, second] = shuffled(lesson.cards).slice(0, 2);
+      const [first, second] = shuffled(lesson.cards).slice(0, 2);
         return [...lesson.questions.map(q => ({ ...q, lesson: lesson.title,
           choices: q.type === "order" ? [] : shuffled([q.answer, ...q.options])
         })), {

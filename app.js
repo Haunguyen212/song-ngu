@@ -20,6 +20,7 @@ let db;
 let settings;
 let refreshHangul;
 let refreshSejong;
+const refreshBooks = [];
 let refreshReview;
 let refreshPlan;
 let refreshTopik;
@@ -59,7 +60,7 @@ async function loadRoadmap() {
     const response = await fetch("./roadmap.json");
     if (!response.ok) throw new Error("Không tải được lộ trình.");
     const { levels } = await response.json();
-    list.replaceChildren(...levels.filter(level => !["hangul", "beginner"].includes(level.id)).map(level => {
+    list.replaceChildren(...levels.filter(level => level.id === "advanced").map(level => {
       const article = document.createElement("article");
       article.className = "card level";
       const number = document.createElement("span");
@@ -112,6 +113,7 @@ function updateSettings(changes) {
     renderSettings();
     refreshHangul?.();
     refreshSejong?.();
+    refreshBooks.forEach(refresh => refresh());
     if (location.hash !== "#review") refreshReview?.();
     refreshPlan?.(true);
   });
@@ -333,8 +335,32 @@ async function initializeStorage() {
     } catch {
       get("sejong").textContent = "Chưa mở được bài Sơ cấp 1. Hãy kết nối mạng và mở lại ứng dụng.";
     }
+    let books = [];
     try {
-      const review = await mountReview(get("review"), () => settings, updateSettings);
+      const response = await fetch("./sejong-books.json");
+      if (!response.ok) throw new Error("Thiếu danh mục quyển");
+      books = await response.json();
+      const shelf = get("sejong-books");
+      for (const course of books) {
+        const panel = document.createElement("details");
+        panel.className = "card course-book";
+        const summary = document.createElement("summary");
+        summary.textContent = course.title;
+        const content = document.createElement("div");
+        content.className = "stack";
+        panel.append(summary, content);
+        shelf.append(panel);
+        try {
+          refreshBooks.push(await mountHangul(content, () => settings, updateSettings, course));
+        } catch {
+          content.textContent = "Chưa mở được quyển này. Hãy mở lại khi có mạng.";
+        }
+      }
+    } catch {
+      get("sejong-books").textContent = "Chưa mở được các quyển 1B–3B. Hãy mở lại khi có mạng.";
+    }
+    try {
+      const review = await mountReview(get("review"), () => settings, updateSettings, books.flatMap(course => course.files));
       refreshReview = review.refresh;
       countDue = review.countDue;
       get("note-save").disabled = false;
