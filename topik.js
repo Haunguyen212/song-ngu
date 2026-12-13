@@ -1,0 +1,401 @@
+import { playKorean } from "./speech.js";
+
+const skills = { listen: "Nghe", read: "Đọc", write: "Viết" };
+
+export function validatePaper(paper) {
+  const text = (value, max = 4000) => typeof value === "string" && value.trim() && value.length <= max;
+  if (paper?.format !== "song-ngu-topik" || paper.version !== 1 || !["I", "II"].includes(paper.level)
+      || !text(paper.title, 120) || !Array.isArray(paper.sections) || !paper.sections.length
+      || paper.sections.length > 3) throw new Error("Tệp không đúng mẫu đề TOPIK phiên bản 1.");
+  const seen = new Set();
+  for (const section of paper.sections) {
+    if (!Object.hasOwn(skills, section?.skill) || seen.has(section.skill) || (paper.level === "I" && section.skill === "write")
+        || !Number.isInteger(section.minutes) || section.minutes < 1 || section.minutes > 180
+        || !Array.isArray(section.questions) || !section.questions.length || section.questions.length > 50) {
+      throw new Error("Phần thi có kỹ năng, thời lượng hoặc số câu không hợp lệ.");
+    }
+    seen.add(section.skill);
+    for (const [i, q] of section.questions.entries()) {
+      const where = `${skills[section.skill]}, câu ${i + 1}`;
+      if (!text(q?.prompt) || !text(q.topic, 100) || !text(q.explanation)
+          || (q.passage !== undefined && !text(q.passage))
+          || (q.audio !== undefined && q.audio !== null
+            && (!text(q.audio, 500) || !/^\.\/audio\/[a-z0-9_-]+\.(mp3|m4a|wav)$/i.test(q.audio)))
+          || (section.skill === "listen" && !text(q.script))) throw new Error(`Thiếu nội dung hợp lệ ở phần ${where}.`);
+      if (section.skill === "write") {
+        if (!text(q.sample) || !Array.isArray(q.rubric) || !q.rubric.length || q.rubric.length > 8
+            || !q.rubric.every(item => text(item, 400))) throw new Error(`Thiếu bài mẫu hoặc tiêu chí ở phần ${where}.`);
+      } else if (!Array.isArray(q.choices) || q.choices.length !== 4 || new Set(q.choices).size !== 4
+          || !q.choices.every(item => text(item, 500)) || !q.choices.includes(q.answer)) {
+        throw new Error(`Đáp án không hợp lệ ở phần ${where}.`);
+      }
+      if (q.points !== undefined && (!Number.isInteger(q.points) || q.points < 1 || q.points > 100)) {
+        throw new Error(`Điểm câu hỏi không hợp lệ ở phần ${where}.`);
+      }
+    }
+  }
+  return paper;
+}
+
+const el = (tag, text, css) => {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (css) node.className = css;
+  return node;
+};
+
+function button(label, action) {
+  const node = el("button", label, "secondary");
+  node.type = "button";
+  node.onclick = action;
+  return node;
+}
+
+export async function mountTopik(root, read, write) {
+  const response = await fetch("./topik-sample.json");
+  if (!response.ok) throw new Error("Chưa tải được đề mẫu.");
+  const sample = validatePaper(await response.json());
+  const area = root.querySelector("#topik-area");
+  const status = root.querySelector("#topik-status");
+  const imported = () => read().topikPapers ?? [];
+  const draft = () => read().topikDraft;
+  const history = () => read().topikHistory ?? [];
+  const paperById = id => id === "sample" ? sample : imported().find(paper => paper.id === id)?.data;
+  let screen = "menu";
+  let busy = false;
+  let timer;
+  let visitedAt = Date.now();
+  let selectedPaper = "sample";
+
+  function stopTimer() { clearInterval(timer); }
+
+  function switchTo(name) {
+    stopTimer();
+    screen = name;
+    area.replaceChildren();
+  }
+
+  async function change(control, action) {
+    if (busy) return;
+    busy = true;
+    if (control) control.disabled = true;
+    try {
+      await action();
+      status.textContent = "";
+    } catch (error) {
+      status.textContent = error.message || "Chưa lưu được. Hãy thử lại.";
+    } finally {
+      if (control) control.disabled = false;
+      busy = false;
+    }
+  }
+
+  function menu() {
+    switchTo("menu");
+    const active = draft();
+    if (active && paperById(active.paperId)) {
+      area.append(button("Làm tiếp bài đang lưu", () => { visitedAt = Date.now(); take(); }),
+        button("Bỏ bài đang làm", event => {
+          if (window.confirm("Bỏ lượt làm đang lưu?")) change(event.currentTarget, async () => {
+            await write({ topikDraft: null });
+            menu();
+          });
+        }));
+    }
+    const select = el("select");
+    select.id = "topik-paper";
+    const label = el("label", "Chọn đề");
+    label.htmlFor = select.id;
+    for (const { id, data } of [{ id: "sample", data: sample }, ...imported()]) {
+      const option = el("option", data.title);
+      option.value = id;
+      select.append(option);
+    }
+    select.value = selectedPaper;
+    const filters = el("div", "", "card sources");
+    select.onchange = () => { selectedPaper = select.value; renderFilters(); };
+    area.append(label, select, filters);
+    renderFilters();
+
+    const records = el("article", "", "card sources");
+    records.append(el("h2", "Tiến bộ qua các lần luyện"));
+    for (const item of [...history()].reverse().slice(0, 10)) {
+      const row = el("div");
+      row.append(el("p", `${item.title} · ${new Date(item.ended).toLocaleDateString("vi-VN")} · ${item.summary}`));
+      if (item.percent !== null) {
+        const progress = el("progress");
+        progress.max = 100;
+        progress.value = item.percent;
+        progress.setAttribute("aria-label", `Tỷ lệ điểm trắc nghiệm ${item.percent}%`);
+        row.append(progress);
+      }
+      records.append(row);
+    }
+    if (!history().length) records.append(el("p", "Kết quả sẽ hiện sau khi bạn nộp bài."));
+    area.append(records);
+
+    function renderFilters() {
+      const paper = paperById(selectedPaper);
+      const skill = el("select");
+      const topic = el("select");
+      function option(selectNode, value, title) {
+        const node = el("option", title);
+        node.value = value;
+        selectNode.append(node);
+      }
+      option(skill, "", "Toàn bộ đề");
+      for (const section of paper.sections) option(skill, section.skill, skills[section.skill]);
+      function topics() {
+        topic.replaceChildren();
+        option(topic, "", "Mọi chủ đề");
+        const options = paper.sections.filter(section => !skill.value || section.skill === skill.value)
+          .flatMap(section => section.questions.map(question => question.topic));
+        for (const name of new Set(options)) option(topic, name, name);
+      }
+      skill.onchange = topics;
+      topics();
+      skill.setAttribute("aria-label", "Kỹ năng");
+      topic.setAttribute("aria-label", "Chủ đề");
+      const timed = el("input");
+      timed.type = "checkbox";
+      const timeLabel = el("label");
+      timeLabel.append(timed, " Tính giờ");
+      const start = button("Bắt đầu", event => change(event.currentTarget, async () => {
+        if (draft()) throw new Error("Hãy làm tiếp hoặc bỏ bài đang lưu trước.");
+        const started = Date.now();
+        const sections = paper.sections.filter(section => !skill.value || section.skill === skill.value);
+        const timedMinutes = sections.reduce((total, section) => {
+          const match = section.questions.filter(q => !topic.value || q.topic === topic.value).length;
+          return total + (match ? Math.ceil(section.minutes * match / section.questions.length) : 0);
+        }, 0);
+        await write({ topikDraft: {
+          paperId: selectedPaper, skill: skill.value, topic: topic.value, index: 0,
+          deadline: timed.checked ? started + timedMinutes * 60000 : null,
+          answers: {}, times: {}, flags: []
+        } });
+        visitedAt = Date.now();
+        take();
+      }));
+      start.disabled = Boolean(active);
+      filters.replaceChildren(el("p", "Chọn toàn bộ đề hoặc luyện theo kỹ năng và chủ đề."), skill, topic, timeLabel, start);
+    }
+  }
+
+  function entries(run) {
+    return paperById(run.paperId).sections.flatMap(section =>
+      (!run.skill || section.skill === run.skill) ? section.questions.flatMap((question, i) =>
+        (!run.topic || question.topic === run.topic) ? [{ ...question, skill: section.skill, key: `${section.skill}-${i}` }] : []
+      ) : []);
+  }
+
+  function take(scroll = true) {
+    const run = draft();
+    if (!run) { menu(); return; }
+    const questions = entries(run);
+    const q = questions[run.index];
+    if (!q) { menu(); return; }
+    switchTo("take");
+    const clock = el("p", "", "muted");
+    const head = el("h2", `${skills[q.skill]} · Câu ${run.index + 1}/${questions.length}`);
+    const card = el("article", "", "card sources");
+    card.append(el("h3", q.prompt));
+    if (q.passage) card.append(el("p", q.passage, "exam-passage"));
+    if (q.skill === "listen") {
+      card.append(button("Nghe câu hỏi", async event => {
+        const control = event.currentTarget;
+        control.disabled = true;
+        try {
+          if (q.audio) {
+            try { await playKorean({ text: q.script, audio: q.audio }); return; }
+            catch { /* Thử giọng máy khi thiếu tệp âm thanh. */ }
+          }
+          await playKorean({ text: q.script });
+        }
+        catch { status.textContent = "Chưa có giọng đọc phù hợp. Bạn có thể mở lời thoại để luyện."; }
+        finally { control.disabled = false; }
+      }));
+      const transcript = el("details");
+      transcript.append(el("summary", "Xem lời thoại để luyện"), el("p", q.script));
+      card.append(transcript);
+    }
+
+    let field;
+    if (q.skill === "write") {
+      field = el("textarea");
+      field.rows = 7;
+      field.maxLength = 3000;
+      field.setAttribute("aria-label", "Bài viết của bạn");
+      field.value = run.answers[q.key] ?? "";
+      field.onchange = () => {
+        const value = field.value;
+        write(state => state.topikDraft ? {
+          topikDraft: { ...state.topikDraft, answers: { ...state.topikDraft.answers, [q.key]: value } }
+        } : {}).catch(() => { status.textContent = "Chưa lưu được bài viết."; });
+      };
+      card.append(field);
+    } else {
+      const list = el("div", "", "exam-options");
+      for (const choice of q.choices) {
+        const control = button(choice, event => change(event.currentTarget, async () => {
+          if (expired(draft())) { await submit(true); return; }
+          await saveCurrent({ [q.key]: choice });
+          take(false);
+        }));
+        control.setAttribute("aria-pressed", String(run.answers[q.key] === choice));
+        list.append(control);
+      }
+      card.append(list);
+    }
+
+    function expired(current) { return current?.deadline !== null && Date.now() >= current?.deadline; }
+
+    function patchCurrent(current, changes = {}) {
+      const now = Math.min(Date.now(), current.deadline ?? Infinity);
+      const spent = Math.max(0, now - visitedAt);
+      return {
+        ...current,
+        answers: { ...current.answers, ...(field ? { [q.key]: field.value } : {}), ...changes },
+        times: { ...current.times, [q.key]: (current.times[q.key] ?? 0) + spent }
+      };
+    }
+
+    async function saveCurrent(changes = {}, next = run.index) {
+      await write(state => ({ topikDraft: { ...patchCurrent(state.topikDraft, changes), index: next } }));
+      visitedAt = Date.now();
+    }
+
+    async function submit(auto = false) {
+      const done = patchCurrent(draft());
+      const paper = paperById(done.paperId);
+      const result = score(paper, questions, done);
+      await write(state => ({ topikDraft: null, topikHistory: [...(state.topikHistory ?? []).slice(-19), {
+        title: paper.title, ended: Date.now(), summary: result.summary, percent: result.percent
+      }] }));
+      showResult(result, questions, done, auto);
+    }
+
+    function move(index) {
+      return async event => change(event.currentTarget, async () => {
+        if (expired(draft())) { await submit(true); return; }
+        await saveCurrent({}, index);
+        take();
+      });
+    }
+
+    const actions = el("div", "", "actions");
+    const flag = button(run.flags.includes(q.key) ? "Bỏ đánh dấu" : "Đánh dấu xem lại", event =>
+      change(event.currentTarget, async () => {
+        if (expired(draft())) { await submit(true); return; }
+        const flags = run.flags.includes(q.key) ? run.flags.filter(key => key !== q.key) : [...run.flags, q.key];
+        await write(state => ({ topikDraft: { ...patchCurrent(state.topikDraft), flags } }));
+        visitedAt = Date.now();
+        take(false);
+      }));
+    const prev = button("Câu trước", move(run.index - 1));
+    const next = button("Câu sau", move(run.index + 1));
+    prev.disabled = run.index === 0;
+    next.disabled = run.index === questions.length - 1;
+    const grid = el("div", "", "exam-grid");
+    for (const [i, item] of questions.entries()) {
+      const jump = button(String(i + 1) + (run.flags.includes(item.key) ? " ⚑" : ""), move(i));
+      jump.setAttribute("aria-label", `Câu ${i + 1}${run.flags.includes(item.key) ? " đã đánh dấu" : ""}${run.answers[item.key] ? " đã trả lời" : ""}`);
+      if (i === run.index) jump.setAttribute("aria-current", "step");
+      grid.append(jump);
+    }
+    actions.append(prev, next, flag, button("Nộp bài", event => {
+      if (window.confirm("Nộp bài và xem kết quả?")) change(event.currentTarget, () => submit(expired(draft())));
+    }), button("Tạm rời", event => change(event.currentTarget, async () => {
+      if (expired(draft())) { await submit(true); return; }
+      await saveCurrent();
+      menu();
+    })));
+    const navigation = el("details", "", "card sources");
+    navigation.append(el("summary", "Danh sách câu"), grid);
+    area.append(head, clock, card, actions, navigation);
+    if (scroll) { head.tabIndex = -1; head.focus(); }
+
+    function tick() {
+      if (run.deadline === null) { clock.textContent = "Không giới hạn giờ"; return; }
+      const seconds = Math.max(0, Math.ceil((run.deadline - Date.now()) / 1000));
+      clock.textContent = `Còn ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+      if (!seconds && !busy) change(null, () => submit(true));
+    }
+
+    timer = setInterval(tick, 1000);
+    tick();
+  }
+
+  function score(paper, questions, run) {
+    const results = [];
+    for (const [skill, name] of Object.entries(skills)) {
+      const subset = questions.filter(q => q.skill === skill);
+      if (!subset.length) continue;
+      if (skill === "write") { results.push({ name, writing: true }); continue; }
+      const total = subset.reduce((sum, q) => sum + (q.points ?? 1), 0);
+      const points = subset.reduce((sum, q) => sum + (run.answers[q.key] === q.answer ? (q.points ?? 1) : 0), 0);
+      results.push({ name, percent: Math.round(points * 100 / total) });
+    }
+    const numeric = results.filter(item => !item.writing);
+    const points = numeric.reduce((sum, item) => sum + item.percent, 0);
+    const percent = numeric.length ? Math.round(points / numeric.length) : null;
+    const summary = numeric.length ? `${points}/${numeric.length * 100} điểm quy đổi` : "Viết · tự đối chiếu";
+    const fullFirst = paper.level === "I" && numeric.length === 2 && !run.topic && !run.skill;
+    const estimate = fullFirst ? (points >= 140 ? "Cấp 2" : points >= 80 ? "Cấp 1" : "Dưới ngưỡng cấp 1") : null;
+    return { results, summary, percent, estimate };
+  }
+
+  function showResult(result, questions, run, auto) {
+    switchTo("result");
+    const heading = el("h2", auto ? "Hết giờ · Đã nộp bài" : "Kết quả");
+    area.append(heading, el("p", result.summary));
+    if (result.estimate) area.append(el("p", `Mốc tham khảo theo thang TOPIK I · ${result.estimate}. Điểm đề luyện ngắn có thể chênh lệch với kỳ thi thật.`));
+    for (const item of result.results) area.append(el("p", `${item.name} · ${item.writing ? "Tự đối chiếu bài viết" : item.percent + "/100 điểm quy đổi"}`));
+    questions.forEach((q, i) => {
+      const details = el("details", "", "card sources");
+      const picked = run.answers[q.key];
+      const outcome = q.skill === "write" ? "Tự đối chiếu" : picked === q.answer ? "Đúng" : picked ? "Sai" : "Bỏ trống";
+      details.append(el("summary", `Câu ${i + 1} · ${outcome} · ${Math.round((run.times[q.key] ?? 0) / 1000)} giây`), el("p", q.prompt));
+      if (q.passage || q.script) details.append(el("p", q.passage ?? q.script, "exam-passage"));
+      details.append(el("p", `Bài làm của bạn · ${picked || "Bỏ trống"}`, "exam-passage"));
+      if (q.skill === "write") {
+        details.append(el("p", `Bài mẫu · ${q.sample}`, "exam-passage"));
+        const rubric = el("ul");
+        for (const criterion of q.rubric) rubric.append(el("li", criterion));
+        details.append(rubric);
+      } else {
+        details.append(el("p", `Đáp án · ${q.answer}`));
+      }
+      details.append(el("p", q.explanation));
+      area.append(details);
+    });
+    area.append(button("Về khu luyện TOPIK", menu));
+    heading.tabIndex = -1;
+    if (!root.hidden) heading.focus();
+  }
+
+  const picker = root.querySelector("#topik-file");
+  picker.onchange = async () => {
+    const [file] = picker.files;
+    picker.value = "";
+    if (!file) return;
+    if (file.size > 256 * 1024) { status.textContent = "Đề JSON giới hạn 256 KB."; return; }
+    let saved = false;
+    await change(null, async () => {
+      const data = validatePaper(JSON.parse(await file.text()));
+      const id = crypto.randomUUID();
+      await write(state => {
+        if ((state.topikPapers ?? []).length >= 10) throw new Error("Bộ đề đã đạt giới hạn 10 tệp nhập.");
+        return { topikPapers: [...(state.topikPapers ?? []), { id, data }] };
+      });
+      selectedPaper = id;
+      saved = true;
+      if (screen === "menu") menu();
+    });
+    if (saved) status.textContent = "Đã nhập đề vào máy.";
+  };
+  menu();
+  return () => {
+    if (screen === "menu") menu();
+    if (screen === "take" && !busy) take(false);
+  };
+}

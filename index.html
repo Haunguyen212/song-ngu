@@ -34,6 +34,10 @@
       </div>
       <div class="overview">
         <article class="card">
+          <h2>Luyện TOPIK</h2>
+          <a href="#topik" class="text-link">Mở khu luyện thi →</a>
+        </article>
+        <article class="card">
           <h2>Lịch học</h2>
           <p id="home-reminder" role="status" hidden></p>
           <a href="#plan" class="text-link">Xem lịch học →</a>
@@ -141,6 +145,22 @@
         <a class="text-link" href="./widget-guide.html#shortcut">Tạo thông báo trong Phím tắt →</a>
       </article>
     </section>
+    <section id="topik" data-page hidden>
+      <h1 tabindex="-1">Luyện TOPIK</h1>
+      <p>Chọn đề mẫu tự soạn hoặc nhập tệp JSON để luyện. Với đề mẫu, Nghe có 10 câu trong 8 phút và Đọc có 10 câu trong 12 phút. Khi chọn toàn bộ đề, đồng hồ đếm tổng thời gian.</p>
+      <details class="card sources">
+        <summary>Cấu trúc TOPIK trên giấy và nhập đề</summary>
+        <p><strong>TOPIK I · 200 điểm</strong><br>Nghe 30 câu / 40 phút. Đọc 40 câu / 60 phút. Cấp 1 từ 80 điểm, cấp 2 từ 140 điểm.</p>
+        <p><strong>TOPIK II · 300 điểm</strong><br>Nghe 50 câu / 60 phút. Viết 4 câu / 50 phút. Đọc 50 câu / 70 phút. Cấp 3, 4, 5, 6 lần lượt từ 120, 150, 190, 230 điểm.</p>
+        <p>Phần Nghe dùng giọng máy nếu không có tệp ghi âm. Phần Viết dùng bài mẫu và tiêu chí để tự đối chiếu.</p>
+        <p><a href="https://www.topik.go.kr/TWSTDY/TWSTDY0090.do?sGrade=1&amp;sNo=91&amp;sType=h" target="_blank" rel="noopener noreferrer">Tài liệu TOPIK chính thức ↗</a></p>
+        <p><a href="./topik-template.json" download>Tải JSON mẫu có câu Viết</a></p>
+        <label for="topik-file">Nhập đề TOPIK từ tệp</label>
+        <input id="topik-file" type="file" accept=".json,application/json">
+      </details>
+      <p id="topik-status" class="muted" role="status"></p>
+      <div id="topik-area" class="stack"></div>
+    </section>
     <section id="settings" data-page hidden>
       <h1 tabindex="-1">Cài đặt</h1>
       <div class="stack">
@@ -185,7 +205,7 @@
         </article>
         <article class="card">
           <h2>Kiểm tra phiên bản</h2>
-          <p class="muted" id="version">Lịch học và widget · 1.3.0</p>
+          <p class="muted" id="version">Luyện TOPIK · 1.4.0</p>
           <button id="update" class="secondary" type="button">Kiểm tra cập nhật</button>
         </article>
         <article class="card">

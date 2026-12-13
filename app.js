@@ -4,6 +4,7 @@ import { playKorean } from "./speech.js";
 import { mountHangul } from "./hangul.js";
 import { mountReview } from "./review.js";
 import { mountPlan } from "./plan.js";
+import { mountTopik } from "./topik.js";
 
 const get = id => document.getElementById(id);
 const pages = [...document.querySelectorAll("[data-page]")];
@@ -14,6 +15,7 @@ let settings;
 let refreshHangul;
 let refreshReview;
 let refreshPlan;
+let refreshTopik;
 let countDue;
 let pendingSave = Promise.resolve();
 let pendingImport;
@@ -24,6 +26,7 @@ function showPage(moveFocus = false) {
   const id = location.hash.slice(1);
   const current = pages.find(page => page.id === id) ?? pages[0];
   if (current.id === "review") refreshReview?.();
+  if (current.id === "topik") refreshTopik?.();
   refreshPlan?.();
   for (const page of pages) page.hidden = page !== current;
   for (const tab of tabs) {
@@ -306,6 +309,11 @@ async function initializeStorage() {
     refreshPlan = mountPlan(get("plan"), () => settings, updateSettings, countDue);
     get("plan-save").disabled = false;
     setInterval(() => refreshPlan?.(), 60000);
+    try {
+      refreshTopik = await mountTopik(get("topik"), () => settings, updateSettings);
+    } catch {
+      get("topik-status").textContent = "Chưa mở được khu TOPIK. Hãy kết nối mạng và mở lại ứng dụng.";
+    }
   } catch {
     get("backup-summary").textContent = "Chưa mở được bộ nhớ trên thiết bị. Hãy đóng rồi mở lại Song Ngữ.";
   }

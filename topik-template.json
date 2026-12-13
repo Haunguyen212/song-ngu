@@ -1,0 +1,65 @@
+{
+  "format": "song-ngu-topik",
+  "version": 1,
+  "title": "TOPIK II · Tệp mẫu tự soạn",
+  "level": "II",
+  "sections": [
+    {
+      "skill": "listen",
+      "minutes": 1,
+      "questions": [
+        {
+          "topic": "일정",
+          "prompt": "회의는 언제 시작합니까?",
+          "script": "오늘 회의는 오후 세 시에 시작합니다. 회의실은 이 층에 있습니다.",
+          "audio": null,
+          "choices": [
+            "오후 세 시",
+            "오전 세 시",
+            "오후 두 시",
+            "오후 네 시"
+          ],
+          "answer": "오후 세 시",
+          "points": 2,
+          "explanation": "오후 세 시에 시작합니다 cho biết cuộc họp bắt đầu lúc 3 giờ chiều."
+        }
+      ]
+    },
+    {
+      "skill": "read",
+      "minutes": 1,
+      "questions": [
+        {
+          "topic": "안내",
+          "prompt": "안내와 같은 내용을 고르십시오.",
+          "passage": "비가 오면 야외 행사는 체육관에서 열립니다. 시작 시간은 오후 한 시로 같습니다.",
+          "choices": [
+            "비가 오면 체육관에서 행사를 합니다.",
+            "비가 오면 행사가 취소됩니다.",
+            "행사는 오전 한 시에 시작합니다.",
+            "비가 오면 시작 시간이 바뀝니다."
+          ],
+          "answer": "비가 오면 체육관에서 행사를 합니다.",
+          "explanation": "Khi mưa, sự kiện chuyển vào nhà thể chất và vẫn bắt đầu lúc 1 giờ chiều."
+        }
+      ]
+    },
+    {
+      "skill": "write",
+      "minutes": 5,
+      "questions": [
+        {
+          "topic": "제안",
+          "prompt": "학교 도서관 이용 시간을 늘리자는 의견에 찬성하거나 반대하는 글을 쓰십시오. 이유를 두 가지 설명하십시오.",
+          "sample": "학교 도서관 이용 시간을 늘리는 데 찬성한다. 첫째, 오후에 수업이 있는 학생도 수업을 마치고 자료를 찾을 수 있다. 둘째, 집에서 공부하기 어려운 학생에게 조용한 공간을 제공할 수 있다.",
+          "rubric": [
+            "Nội dung có nêu rõ quan điểm và hai lý do phù hợp.",
+            "Bố cục nối ý rõ ràng giữa quan điểm và các lý do.",
+            "Ngôn ngữ dùng từ và đuôi câu nhất quán, đúng chính tả."
+          ],
+          "explanation": "Bài mẫu chọn ủng hộ. Bạn có thể phản đối nếu nêu hai lý do có liên quan và trình bày mạch lạc."
+        }
+      ]
+    }
+  ]
+}

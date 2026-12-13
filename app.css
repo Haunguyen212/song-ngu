@@ -74,6 +74,13 @@ select { border: 1px solid var(--line); background: var(--paper); color: var(--i
 #plan-time { font: inherit; min-height: 44px; }
 #plan-days label { min-width: 44px; min-height: 44px; display: flex; align-items: center; gap: 4px; }
 fieldset { border: 1px solid var(--line); border-radius: 9px; }
+.exam-options, .exam-grid { display: grid; gap: .45rem; }
+.exam-grid { grid-template-columns: repeat(auto-fit, minmax(3.25rem, 1fr)); }
+.exam-options button, .exam-grid button { margin-top: .25rem; }
+#topik button[aria-pressed="true"], #topik button[aria-current="step"] { outline: 2px solid currentColor; outline-offset: -3px; }
+.exam-passage { white-space: pre-wrap; }
+#topik textarea { width: 100%; font: inherit; color: var(--ink); background: var(--paper); }
+#topik progress { accent-color: var(--button); }
 .tabs a { display: grid; place-items: center; text-decoration: none; color: var(--muted); min-height: 50px; border-radius: 10px; font-size: .8rem; font-weight: 650; text-align: center; }
 .tabs a span { font-size: 1.12rem; line-height: 1.15; }
 .tabs a[aria-current] { background: var(--wash); color: var(--ink); }
