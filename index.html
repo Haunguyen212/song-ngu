@@ -27,7 +27,7 @@
         <div class="hero-copy">
           <p class="eyebrow">TIẾNG HÀN TỪ CON SỐ 0</p>
           <h1 id="home-title" tabindex="-1">Học tiếng Hàn</h1>
-          <p>Một lộ trình từ bảng chữ cái Hangul đến luyện thi TOPIK 6.</p>
+          <p>Từ bảng chữ cái Hangul đến chặng Trung cấp 3B và luyện TOPIK II.</p>
           <a class="button light" href="#roadmap">Xem lộ trình <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hangul" lang="ko" aria-hidden="true">한<br>글</div>
@@ -149,13 +149,15 @@
     </section>
     <section id="topik" data-page hidden>
       <h1 tabindex="-1">Luyện TOPIK</h1>
-      <p>Chọn đề mẫu tự soạn hoặc nhập tệp JSON để luyện. Với đề mẫu, Nghe có 10 câu trong 8 phút và Đọc có 10 câu trong 12 phút. Khi chọn toàn bộ đề, đồng hồ đếm tổng thời gian.</p>
+      <p>Chọn bộ câu luyện tự soạn hoặc nhập tệp JSON. Khi luyện toàn bộ, đồng hồ đếm tổng thời gian. Kết quả hiển thị điểm của bài luyện.</p>
       <details class="card sources">
         <summary>Cấu trúc TOPIK trên giấy và nhập đề</summary>
         <p><strong>TOPIK I · 200 điểm</strong><br>Nghe 30 câu / 40 phút. Đọc 40 câu / 60 phút. Cấp 1 từ 80 điểm, cấp 2 từ 140 điểm.</p>
         <p><strong>TOPIK II · 300 điểm</strong><br>Nghe 50 câu / 60 phút. Viết 4 câu / 50 phút. Đọc 50 câu / 70 phút. Cấp 3, 4, 5, 6 lần lượt từ 120, 150, 190, 230 điểm.</p>
         <p>Phần Nghe dùng giọng máy nếu không có tệp ghi âm. Phần Viết dùng bài mẫu và tiêu chí để tự đối chiếu.</p>
-        <p><a href="https://www.topik.go.kr/TWSTDY/TWSTDY0090.do?sGrade=1&amp;sNo=91&amp;sType=h" target="_blank" rel="noopener noreferrer">Tài liệu TOPIK chính thức ↗</a></p>
+        <p><a href="https://www.topik.go.kr/TWSTDY/TWSTDY0090.do?sGrade=1&amp;sNo=91&amp;sType=h" target="_blank" rel="noopener noreferrer">TOPIK I kỳ 91 · Nghe chính thức ↗</a></p>
+        <p><a href="https://www.topik.go.kr/" target="_blank" rel="noopener noreferrer">Cổng TOPIK · Vào 학습하기 để mở đề công bố ↗</a></p>
+        <p><a href="https://exam.topik.go.kr/nasdata/webnas/raonkeditordata/uploadId/2024/02/20240227_175504804_07236.pdf" target="_blank" rel="noopener noreferrer">TOPIK II · Hướng dẫn và tiêu chí chấm Viết chính thức ↗</a></p>
         <p><a href="./topik-template.json" download>Tải JSON mẫu có câu Viết</a></p>
         <label for="topik-file">Nhập đề TOPIK từ tệp</label>
         <input id="topik-file" type="file" accept=".json,application/json">
@@ -207,7 +209,7 @@
         </article>
         <article class="card">
           <h2>Kiểm tra phiên bản</h2>
-          <p class="muted" id="version">Lộ trình đến TOPIK 3 · 2.0.0</p>
+          <p class="muted" id="version">Rà soát nội dung · 2.1.0</p>
           <button id="update" class="secondary" type="button">Kiểm tra cập nhật</button>
         </article>
         <article class="card">

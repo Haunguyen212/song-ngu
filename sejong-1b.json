@@ -48,6 +48,11 @@
         "저는 매운 음식을 못 먹어요.",
         "",
         "Tôi không ăn được đồ cay."
+      ],
+      [
+        "저는 생선을 못 먹어요.",
+        "",
+        "Tôi không ăn được cá."
       ]
     ],
     "questions": [
@@ -138,6 +143,17 @@
           "자주 먹어요?"
         ],
         "explanation": "Mẫu 무슨. Hỏi loại hay tên của một thứ, đặt trước danh từ."
+      },
+      {
+        "type": "fill",
+        "prompt": "저는 생선을 ___ 먹어요.",
+        "answer": "못",
+        "options": [
+          "무슨",
+          "하고",
+          "까지"
+        ],
+        "explanation": "못 đứng trước động từ khi nói không thể làm."
       }
     ]
   },
@@ -190,6 +206,11 @@
         "잡지도 빌려요.",
         "",
         "Tôi cũng mượn tạp chí."
+      ],
+      [
+        "공원에 사진을 찍으러 가요.",
+        "",
+        "Tôi đến công viên để chụp ảnh."
       ]
     ],
     "questions": [
@@ -280,6 +301,17 @@
           "도서관에 가요."
         ],
         "explanation": "Mẫu -(으)러 가다. Mục đích di chuyển. Thân có phụ âm cuối khác ㄹ dùng -으러, còn lại dùng -러."
+      },
+      {
+        "type": "fill",
+        "prompt": "공원에 사진을 ___ 가요.",
+        "answer": "찍으러",
+        "options": [
+          "찍기 전에",
+          "찍을 수",
+          "찍는 동안"
+        ],
+        "explanation": "찍- có phụ âm cuối ㄱ nên dùng -으러 để chỉ mục đích."
       }
     ]
   },
@@ -332,6 +364,11 @@
         "내일 백화점에 갈 거예요.",
         "",
         "Mai tôi định đi trung tâm thương mại."
+      ],
+      [
+        "다음 토요일에 새 신발을 살 거예요.",
+        "",
+        "Thứ Bảy tới tôi định mua giày mới."
       ]
     ],
     "questions": [
@@ -422,6 +459,17 @@
           "여기에서 사요."
         ],
         "explanation": "Mẫu -아서/어서. Nối nguyên nhân với kết quả. 하다 thường thành 해서."
+      },
+      {
+        "type": "fill",
+        "prompt": "다음 토요일에 새 신발을 ___",
+        "answer": "살 거예요.",
+        "options": [
+          "산 적이 있어요.",
+          "사고 있어요.",
+          "샀어요."
+        ],
+        "explanation": "-(으)ㄹ 거예요 phù hợp với dự định vào ngày sắp tới."
       }
     ]
   },
@@ -474,6 +522,16 @@
         "이 가방은 조금 작습니다.",
         "",
         "Chiếc túi này hơi nhỏ."
+      ],
+      [
+        "저는 여행할 때 작은 가방만 써요.",
+        "",
+        "Khi đi du lịch tôi chỉ dùng túi nhỏ."
+      ],
+      [
+        "이 셔츠는 얼마입니까?",
+        "",
+        "Áo sơ mi này giá bao nhiêu?"
       ]
     ],
     "questions": [
@@ -564,6 +622,17 @@
           "찾고 있어요."
         ],
         "explanation": "Mẫu -(으)ㄴ. Đặt sau thân tính từ để bổ nghĩa danh từ. Sau phụ âm thường dùng -은, sau nguyên âm dùng -ㄴ."
+      },
+      {
+        "type": "fill",
+        "prompt": "저는 여행할 때 ___ 가방만 써요.",
+        "answer": "작은",
+        "options": [
+          "작는",
+          "작을까",
+          "작게"
+        ],
+        "explanation": "작- có 받침 ㄱ. 작은 bổ nghĩa cho 가방."
       }
     ]
   },
@@ -616,6 +685,11 @@
         "왼쪽으로 가세요.",
         "",
         "Hãy đi về bên trái."
+      ],
+      [
+        "신호등에서 오른쪽으로 가세요.",
+        "",
+        "Hãy rẽ về bên phải ở đèn giao thông."
       ]
     ],
     "questions": [
@@ -706,6 +780,17 @@
           "어디에 있어요?"
         ],
         "explanation": "Mẫu 어디. Từ để hỏi vị trí. 어디에 hỏi ở đâu hoặc đến đâu tùy động từ."
+      },
+      {
+        "type": "fill",
+        "prompt": "신호등에서 오른쪽___ 가세요.",
+        "answer": "으로",
+        "options": [
+          "로",
+          "를",
+          "까지"
+        ],
+        "explanation": "오른쪽 kết thúc bằng ㄱ nên dùng 으로 để chỉ hướng."
       }
     ]
   },
@@ -758,6 +843,11 @@
         "박물관까지 어떻게 가요?",
         "",
         "Đi đến bảo tàng bằng cách nào?"
+      ],
+      [
+        "시청에서 역까지 걸어서 십 분 걸려요.",
+        "",
+        "Từ tòa thị chính đến ga mất mười phút đi bộ."
       ]
     ],
     "questions": [
@@ -848,6 +938,17 @@
           "박물관까지 걸어요."
         ],
         "explanation": "Mẫu 에서…까지. Dùng 에서 sau điểm xuất phát, 까지 sau điểm đến."
+      },
+      {
+        "type": "fill",
+        "prompt": "시청에서 역___ 걸어서 십 분 걸려요.",
+        "answer": "까지",
+        "options": [
+          "부터",
+          "처럼",
+          "보다"
+        ],
+        "explanation": "에서 đánh dấu điểm đầu. 까지 đánh dấu điểm đến."
       }
     ]
   },
@@ -900,6 +1001,11 @@
         "사진을 찍고 바다를 구경해요.",
         "",
         "Tôi chụp ảnh rồi ngắm biển."
+      ],
+      [
+        "이번 방학에는 한국에서 지내려고 해요.",
+        "",
+        "Kỳ nghỉ này tôi định ở Hàn Quốc."
       ]
     ],
     "questions": [
@@ -990,6 +1096,17 @@
           "제주도에 가려고 해요."
         ],
         "explanation": "Mẫu -(으)려고 하다. Nêu dự định. Thân có phụ âm cuối khác ㄹ dùng -으려고, còn lại dùng -려고."
+      },
+      {
+        "type": "fill",
+        "prompt": "이번 방학에는 한국에서 지내___ 해요.",
+        "answer": "려고",
+        "options": [
+          "고 나서",
+          "면",
+          "는 동안"
+        ],
+        "explanation": "지내- kết thúc bằng nguyên âm nên dùng -려고."
       }
     ]
   },
@@ -1042,6 +1159,11 @@
         "기차가 버스보다 빨라요.",
         "",
         "Tàu hỏa nhanh hơn xe buýt."
+      ],
+      [
+        "지난달보다 이번 달에 손님이 많아요.",
+        "",
+        "Tháng này đông khách hơn tháng trước."
       ]
     ],
     "questions": [
@@ -1132,6 +1254,17 @@
           "후에 출발했어요."
         ],
         "explanation": "Mẫu -(으)ㄴ 후에. Nói việc xảy ra sau một hành động. Sau phụ âm thường dùng -은, sau nguyên âm dùng -ㄴ."
+      },
+      {
+        "type": "fill",
+        "prompt": "지난달___ 이번 달에 손님이 많아요.",
+        "answer": "보다",
+        "options": [
+          "부터",
+          "에게",
+          "밖에"
+        ],
+        "explanation": "보다 gắn vào đối tượng làm mốc so sánh."
       }
     ]
   },
@@ -1184,6 +1317,11 @@
         "오늘은 집에서 쉬어야 돼요.",
         "",
         "Hôm nay tôi cần nghỉ ở nhà."
+      ],
+      [
+        "발목을 다쳐서 오늘은 쉬어야 돼요.",
+        "",
+        "Vì bị thương ở mắt cá nên hôm nay tôi phải nghỉ."
       ]
     ],
     "questions": [
@@ -1274,6 +1412,17 @@
           "열은 없어요."
         ],
         "explanation": "Mẫu -지만. Nối hai vế tương phản. Gắn sau thân vị từ."
+      },
+      {
+        "type": "fill",
+        "prompt": "발목을 다쳐서 오늘은 쉬___ 돼요.",
+        "answer": "어야",
+        "options": [
+          "는 게",
+          "을 수",
+          "지 말아"
+        ],
+        "explanation": "쉬다 thành 쉬어야 돼요 để nói việc cần làm."
       }
     ]
   },
@@ -1326,6 +1475,11 @@
         "집에 가서 쉬어요.",
         "",
         "Tôi về nhà rồi nghỉ."
+      ],
+      [
+        "수업을 듣기 전에 예습을 해요.",
+        "",
+        "Tôi chuẩn bị bài trước khi vào lớp."
       ]
     ],
     "questions": [
@@ -1416,6 +1570,17 @@
           "이를 닦아요."
         ],
         "explanation": "Mẫu -기 전에. Gắn vào thân động từ để nói trước khi làm việc đó."
+      },
+      {
+        "type": "fill",
+        "prompt": "수업을 듣___ 예습을 해요.",
+        "answer": "기 전에",
+        "options": [
+          "을까요",
+          "을 수",
+          "고 있다"
+        ],
+        "explanation": "-기 전에 gắn vào thân 듣- mà không đổi ㄷ."
       }
     ]
   },
@@ -1468,6 +1633,11 @@
         "동생이 저녁을 만들고 있어요.",
         "",
         "Em tôi đang nấu bữa tối."
+      ],
+      [
+        "아이가 지금 그림을 그리고 있어요.",
+        "",
+        "Đứa trẻ đang vẽ tranh."
       ]
     ],
     "questions": [
@@ -1558,6 +1728,17 @@
           "탈 수 있어요."
         ],
         "explanation": "Mẫu -(으)ㄹ 수 있다/없다. Nói có hoặc không có khả năng. Thân có phụ âm cuối khác ㄹ dùng -을."
+      },
+      {
+        "type": "fill",
+        "prompt": "아이가 지금 그림을 ___ 있어요.",
+        "answer": "그리고",
+        "options": [
+          "그릴 수",
+          "그리러",
+          "그린 후에"
+        ],
+        "explanation": "-고 있다 diễn tả hành động đang tiếp diễn."
       }
     ]
   },
@@ -1610,6 +1791,16 @@
         "생일이니까 같이 저녁을 먹어요.",
         "",
         "Vì là sinh nhật nên mình ăn tối cùng nhau nhé."
+      ],
+      [
+        "저는 동생에게 새 책을 줬어요.",
+        "",
+        "Tôi cho em một cuốn sách mới."
+      ],
+      [
+        "동생에게 선물을 보내요.",
+        "",
+        "Tôi gửi quà cho em."
       ]
     ],
     "questions": [
@@ -1700,6 +1891,17 @@
           "책을 선물했어요."
         ],
         "explanation": "Mẫu 에게/한테. Đánh dấu người nhận. 한테 thường gặp trong lời nói thân mật hơn."
+      },
+      {
+        "type": "fill",
+        "prompt": "저는 동생___ 새 책을 줬어요.",
+        "answer": "에게",
+        "options": [
+          "에서",
+          "로",
+          "까지"
+        ],
+        "explanation": "에게 chỉ người nhận."
       }
     ]
   }

@@ -48,6 +48,11 @@
         "어르신께 신문을 읽어 드렸어요.",
         "",
         "Tôi đọc báo cho cụ nghe."
+      ],
+      [
+        "어르신께 길을 안내해 드렸어요.",
+        "",
+        "Tôi chỉ đường cho cụ."
       ]
     ],
     "questions": [
@@ -138,6 +143,17 @@
           "수 있는 일이 있어요."
         ],
         "explanation": "Mẫu -아/어도. Nối điều kiện nhượng bộ, dù việc đó xảy ra."
+      },
+      {
+        "type": "fill",
+        "prompt": "어르신께 길을 안내해 ___",
+        "answer": "드렸어요.",
+        "options": [
+          "봤거든요.",
+          "버렸어요.",
+          "달라고 했어요."
+        ],
+        "explanation": "-아/어 드리다 diễn tả làm giúp người được kính trọng."
       }
     ]
   },
@@ -190,6 +206,11 @@
         "표를 구하기 어려웠을 텐데 잘 구했네요.",
         "",
         "Chắc khó kiếm vé mà bạn đã kiếm được nhỉ."
+      ],
+      [
+        "늦을까 봐 평소보다 일찍 출발했어요.",
+        "",
+        "Sợ muộn nên tôi xuất phát sớm hơn thường lệ."
       ]
     ],
     "questions": [
@@ -280,6 +301,17 @@
           "봐 일찍 왔어요."
         ],
         "explanation": "Mẫu -(으)ㄹ까 봐. Nói lo xảy ra một việc nên có phản ứng hoặc chuẩn bị."
+      },
+      {
+        "type": "fill",
+        "prompt": "늦을까 ___ 평소보다 일찍 출발했어요.",
+        "answer": "봐",
+        "options": [
+          "중이라",
+          "대신",
+          "방금"
+        ],
+        "explanation": "-(으)ㄹ까 봐 diễn tả nỗi lo dẫn tới hành động phòng trước."
       }
     ]
   },
@@ -332,6 +364,11 @@
         "생각보다 맵지 않구나.",
         "",
         "Hóa ra không cay như mình nghĩ."
+      ],
+      [
+        "이 반찬은 집에서 만든 거예요. 어머니가 요리를 잘하시거든요.",
+        "",
+        "Món này làm ở nhà. Mẹ tôi nấu ăn giỏi ấy."
       ]
     ],
     "questions": [
@@ -422,6 +459,17 @@
           "잘 못 먹거든요."
         ],
         "explanation": "Mẫu -거든요. Giải thích hoặc bổ sung lý do mà người nghe có thể chưa biết."
+      },
+      {
+        "type": "fill",
+        "prompt": "이 반찬은 집에서 만든 거예요. 어머니가 요리를 잘하시___",
+        "answer": "거든요.",
+        "options": [
+          "자마자",
+          "라고요",
+          "느라고"
+        ],
+        "explanation": "-거든요 bổ sung thông tin giải thích."
       }
     ]
   },
@@ -474,6 +522,11 @@
         "채소를 씻은 다음에 썰어요.",
         "",
         "Rửa rau xong rồi thái."
+      ],
+      [
+        "저녁에 바로 쓰려고 채소를 씻어 놓았어요.",
+        "",
+        "Tôi đã rửa sẵn rau để dùng ngay vào buổi tối."
       ]
     ],
     "questions": [
@@ -564,6 +617,17 @@
           "썰어 놓았어요."
         ],
         "explanation": "Mẫu -아/어 놓다. Làm trước và để kết quả còn nguyên để dùng sau."
+      },
+      {
+        "type": "fill",
+        "prompt": "저녁에 바로 쓰려고 채소를 씻어 ___",
+        "answer": "놓았어요.",
+        "options": [
+          "달랬어요.",
+          "버릴까요?",
+          "바라요."
+        ],
+        "explanation": "-아/어 놓다 giữ kết quả đã làm để dùng sau."
       }
     ]
   },
@@ -616,6 +680,11 @@
         "버스를 놓쳐 버렸어요.",
         "",
         "Tôi lỡ mất xe buýt rồi."
+      ],
+      [
+        "기차에서 내리자마자 비가 내리기 시작했어요.",
+        "",
+        "Vừa xuống tàu thì trời bắt đầu mưa."
       ]
     ],
     "questions": [
@@ -706,6 +775,17 @@
           "바람이 들어왔어요."
         ],
         "explanation": "Mẫu -자마자. Việc thứ hai xảy ra ngay khi việc đầu kết thúc."
+      },
+      {
+        "type": "fill",
+        "prompt": "기차에서 내리___ 비가 내리기 시작했어요.",
+        "answer": "자마자",
+        "options": [
+          "도록",
+          "자고",
+          "기는요"
+        ],
+        "explanation": "-자마자 nhấn mạnh hai việc nối tiếp tức thì."
       }
     ]
   },
@@ -758,6 +838,11 @@
         "좀 더 일찍 나올걸 그랬어요.",
         "",
         "Biết vậy tôi đã ra sớm hơn."
+      ],
+      [
+        "비에 다 젖었어요. 우산을 가져올걸 그랬어요.",
+        "",
+        "Tôi ướt hết rồi. Biết vậy tôi đã mang ô."
       ]
     ],
     "questions": [
@@ -848,6 +933,17 @@
           "동네에 살았었어요."
         ],
         "explanation": "Mẫu -았었/었었-. Nhìn lại một trạng thái hay sự việc quá khứ, thường có khoảng cách với hiện tại."
+      },
+      {
+        "type": "fill",
+        "prompt": "비에 다 젖었어요. 우산을 가져올___ 그랬어요.",
+        "answer": "걸",
+        "options": [
+          "까요",
+          "는 중",
+          "테니"
+        ],
+        "explanation": "-(으)ㄹ걸 그랬다 bày tỏ tiếc nuối vì đã không làm."
       }
     ]
   },
@@ -900,6 +996,11 @@
         "산책을 한다거나 자전거를 타요.",
         "",
         "Chẳng hạn tôi đi dạo hoặc đạp xe."
+      ],
+      [
+        "쉬는 날에는 친구를 만난다거나 혼자 영화를 봐요.",
+        "",
+        "Ngày nghỉ tôi gặp bạn hoặc xem phim một mình chẳng hạn."
       ]
     ],
     "questions": [
@@ -990,6 +1091,17 @@
           "가지고 공원에 갔어요."
         ],
         "explanation": "Mẫu -아/어 가지고. Cách nói thân mật nối các bước hoặc lý do trong hội thoại."
+      },
+      {
+        "type": "fill",
+        "prompt": "쉬는 날에는 친구를 만난___ 혼자 영화를 봐요.",
+        "answer": "다거나",
+        "options": [
+          "다고만",
+          "다고 해서",
+          "다니까"
+        ],
+        "explanation": "-ㄴ다거나 nêu hành động làm ví dụ trong một nhóm lựa chọn."
       }
     ]
   },
@@ -1042,6 +1154,11 @@
         "잘하기는요. 아직 배우는 중이에요.",
         "",
         "Giỏi gì đâu. Tôi vẫn đang học."
+      ],
+      [
+        "서류를 정리하느라고 점심을 못 먹었어요.",
+        "",
+        "Do bận sắp xếp hồ sơ nên tôi bỏ lỡ bữa trưa."
       ]
     ],
     "questions": [
@@ -1132,6 +1249,17 @@
           "못 받았어요."
         ],
         "explanation": "Mẫu -느라고. Việc trước chiếm công sức hoặc thời gian, gây hệ quả bất lợi. Hai vế thường cùng chủ thể."
+      },
+      {
+        "type": "fill",
+        "prompt": "서류를 정리하___ 점심을 못 먹었어요.",
+        "answer": "느라고",
+        "options": [
+          "자마자",
+          "는 대신에",
+          "기가 좋아서"
+        ],
+        "explanation": "-느라고 nói hoạt động trước chiếm thời gian và dẫn đến hệ quả bất lợi."
       }
     ]
   },
@@ -1184,6 +1312,11 @@
         "가족같이 편하게 지내요.",
         "",
         "Chúng tôi sống thoải mái như người nhà."
+      ],
+      [
+        "가게 안에 불이 꺼져 있네요. 오늘은 쉬는 모양이에요.",
+        "",
+        "Trong cửa hàng tắt đèn. Có vẻ hôm nay nghỉ."
       ]
     ],
     "questions": [
@@ -1274,6 +1407,17 @@
           "보니 곧 시작하는 모양이에요."
         ],
         "explanation": "Mẫu -는/(으)ㄴ 모양이다. Suy đoán dựa trên dấu hiệu quan sát được."
+      },
+      {
+        "type": "fill",
+        "prompt": "가게 안에 불이 꺼져 있네요. 오늘은 쉬는 ___이에요.",
+        "answer": "모양",
+        "options": [
+          "동안",
+          "대신",
+          "뒤쪽"
+        ],
+        "explanation": "-는 모양이다 suy đoán dựa vào đèn đã tắt."
       }
     ]
   },
@@ -1326,6 +1470,11 @@
         "떡국을 먹었더니 몸이 따뜻해졌어요.",
         "",
         "Ăn canh bánh gạo xong tôi thấy ấm người."
+      ],
+      [
+        "직접 가 봤어요. 안내가 생각보다 자세하던데요.",
+        "",
+        "Tôi đã đến xem. Phần hướng dẫn chi tiết hơn tôi nghĩ đấy."
       ]
     ],
     "questions": [
@@ -1416,6 +1565,17 @@
           "손님이 많던데요."
         ],
         "explanation": "Mẫu -던데요. Đưa nhận xét dựa trên điều đã trực tiếp thấy hoặc trải nghiệm."
+      },
+      {
+        "type": "fill",
+        "prompt": "직접 가 봤어요. 안내가 생각보다 자세하___",
+        "answer": "던데요.",
+        "options": [
+          "자마자요.",
+          "고 싶어요.",
+          "는 중이에요."
+        ],
+        "explanation": "-던데요 nêu nhận xét dựa vào trải nghiệm của người nói."
       }
     ]
   },
@@ -1468,6 +1628,11 @@
         "필요한 서류를 준비해 두었어요.",
         "",
         "Tôi đã chuẩn bị sẵn giấy tờ cần thiết."
+      ],
+      [
+        "다음 주에 제출하려고 신청서를 작성해 두었어요.",
+        "",
+        "Tôi điền sẵn đơn để nộp tuần tới."
       ]
     ],
     "questions": [
@@ -1558,6 +1723,17 @@
           "정해 가고 있어요."
         ],
         "explanation": "Mẫu -아/어 가다. Mô tả quá trình đang tiến triển theo thời gian."
+      },
+      {
+        "type": "fill",
+        "prompt": "Tôi đã điền sẵn đơn. 다음 주에 제출하려고 신청서를 작성해 ___",
+        "answer": "두었어요.",
+        "options": [
+          "나가요.",
+          "드릴까요?",
+          "라고 해요."
+        ],
+        "explanation": "-아/어 두다 để sẵn kết quả cho việc sau."
       }
     ]
   },
@@ -1610,6 +1786,11 @@
         "지금 한국 유학을 준비하는 중이에요.",
         "",
         "Tôi đang chuẩn bị đi du học Hàn Quốc."
+      ],
+      [
+        "지금 면접을 준비하는 중이에요.",
+        "",
+        "Tôi đang chuẩn bị phỏng vấn."
       ]
     ],
     "questions": [
@@ -1700,6 +1881,17 @@
           "계속 공부하고 싶어요."
         ],
         "explanation": "Mẫu -기는 하다. Công nhận ý đã nói, thường mở đường cho một điều bổ sung hoặc tương phản."
+      },
+      {
+        "type": "fill",
+        "prompt": "지금 면접을 준비하는 ___이에요.",
+        "answer": "중",
+        "options": [
+          "만큼",
+          "덕분",
+          "전날"
+        ],
+        "explanation": "-는 중이다 diễn tả việc đang tiến hành."
       }
     ]
   }

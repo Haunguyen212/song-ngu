@@ -1,0 +1,100 @@
+{
+  "format": "song-ngu-topik",
+  "version": 1,
+  "title": "TOPIK II · Viết theo dạng câu 51–54",
+  "level": "II",
+  "sections": [
+    {
+      "skill": "write",
+      "minutes": 50,
+      "questions": [
+        {
+          "number": 51,
+          "points": 10,
+          "blanks": 2,
+          "topic": "안내",
+          "prompt": "㉠과 ㉡에 들어갈 말을 각각 한 문장으로 쓰십시오.",
+          "passage": "자전거 수리 교실에 신청하신 분들께 안내드립니다.\n이번 수리 교실은 토요일 오전 열 시에 시작합니다. 수업에는 직접 수리할 자전거가 필요합니다. 참석하실 분은 (㉠)\n참석하기 어려우신 경우에는 다른 분이 참여하실 수 있도록 금요일까지 (㉡)\n협조해 주셔서 감사합니다.",
+          "sample": "㉠ 자전거를 가지고 오시기 바랍니다.\n㉡ 취소 사실을 알려 주시기 바랍니다.",
+          "rubric": [
+            "Ô ㉠ phải yêu cầu người tham dự mang xe đạp, dựa vào điều kiện ở câu trước.",
+            "Ô ㉡ phải yêu cầu báo hủy trước thứ Sáu, dựa vào mục đích nhường chỗ.",
+            "Mỗi ô viết một câu, dùng văn phong thông báo lịch sự và giữ chủ thể nhất quán."
+          ],
+          "explanation": "Một cách khác là 자전거를 가져오십시오 và 신청을 취소해 주십시오. Kiểm tra xem cách diễn đạt có khớp mục đích nhường chỗ hay không."
+        },
+        {
+          "number": 52,
+          "points": 10,
+          "blanks": 2,
+          "topic": "관계",
+          "prompt": "㉠과 ㉡에 들어갈 말을 각각 한 문장으로 쓰십시오.",
+          "passage": "새로운 습관을 만들고 싶다면 처음부터 어려운 목표를 세우기보다 작은 행동을 반복하는 편이 좋다. 시작하기 쉬운 행동은 부담이 적어서 (㉠) 예를 들어 운동을 시작할 때 매일 한 시간씩 운동하기로 하면 쉽게 지칠 수 있다. 반면에 하루 오 분씩 걷기부터 시작하면 (㉡) 이렇게 쌓은 작은 성공은 다음 단계에 도전할 힘이 된다.",
+          "sample": "㉠ 꾸준히 이어 가기 쉽다.\n㉡ 운동을 계속하는 데 부담이 덜하다.",
+          "rubric": [
+            "Ô ㉠ nêu hệ quả của việc ít áp lực, chẳng hạn dễ duy trì.",
+            "Ô ㉡ đối lập với dễ mệt khi đặt mục tiêu quá lớn, đồng thời nối với thành công nhỏ ở câu sau.",
+            "Dùng câu trần thuật trung tính. Tránh lặp lại nguyên văn phần đã cho."
+          ],
+          "explanation": "Vế 앞에 부담이 적어서 dẫn đến một kết quả tích cực. 반면에 báo hiệu vế sau đối lập với ví dụ đặt mục tiêu quá lớn."
+        },
+        {
+          "number": 53,
+          "points": 30,
+          "length": [
+            200,
+            300
+          ],
+          "topic": "자료",
+          "prompt": "다음 자료를 바탕으로 지역 도서관의 전자책 이용 변화에 대해 200~300자로 쓰십시오.",
+          "chart": {
+            "title": "가람시 도서관 전자책 월평균 대출",
+            "rows": [
+              [
+                "2021년",
+                "2,000건"
+              ],
+              [
+                "2024년",
+                "5,600건"
+              ],
+              [
+                "변화 요인",
+                "스마트폰 대출 절차 간소화, 전자책 종류 확대"
+              ],
+              [
+                "향후 계획",
+                "이용 안내 교육, 고령층 대상 상담"
+              ]
+            ]
+          },
+          "sample": "가람시 도서관의 자료에 따르면 전자책 월평균 대출 건수는 2021년 2,000건에서 2024년 5,600건으로 늘었다. 이는 3년 동안 대출 건수가 약 2.8배로 증가한 것이다. 스마트폰에서 전자책을 빌리는 절차가 간단해지고 선택할 수 있는 전자책의 종류도 늘어난 것이 주요 원인이다. 도서관은 앞으로 이용 방법을 알려 주는 교육을 마련하고 전자책 사용에 어려움을 겪는 고령층을 대상으로 상담도 제공할 계획이다.",
+          "rubric": [
+            "Nêu đúng hai mốc, đơn vị, xu hướng và hai yếu tố thay đổi.",
+            "Nêu kế hoạch hỗ trợ theo bảng. Tránh suy ra mức sử dụng của một nhóm khi bảng thiếu số liệu.",
+            "Viết 200–300 ký tự, trình bày theo thứ tự số liệu, nguyên nhân và kế hoạch."
+          ],
+          "explanation": "Có thể dùng tăng 3.600 lượt hoặc tăng lên 2,8 lần. Phân biệt tăng lên 2,8 lần với tăng thêm 2,8 lần."
+        },
+        {
+          "number": 54,
+          "points": 50,
+          "length": [
+            600,
+            700
+          ],
+          "topic": "사회",
+          "prompt": "디지털 기기에 익숙하지 않은 사람도 공공 서비스를 편하게 이용하려면 어떻게 해야 하는지 600~700자로 쓰십시오. 문제의 문장을 그대로 옮기지 마십시오.",
+          "passage": "• 공공 서비스가 디지털화되면 어떤 이점이 있습니까?\n• 디지털 기기에 익숙하지 않은 사람에게는 어떤 어려움이 생깁니까?\n• 누구나 공공 서비스를 이용할 수 있도록 기관과 지역 사회는 무엇을 할 수 있습니까?",
+          "sample": "공공 서비스가 온라인으로 바뀌면 주민은 관공서에 직접 가지 않아도 필요한 서류를 신청하고 처리 상황을 확인할 수 있다. 근무 시간에 자리를 비우기 어려운 사람이나 먼 곳에 사는 사람에게 특히 편리하다. 기관도 반복되는 업무를 줄이고 복잡한 상담에 더 많은 시간을 쓸 수 있다. 그러나 이러한 장점이 모든 사람에게 저절로 돌아가는 것은 아니다.\n기기 사용에 익숙하지 않은 주민은 본인 확인이나 서류 제출 단계에서 어려움을 겪는다. 화면의 글자가 작거나 오류가 났을 때 다음에 무엇을 해야 하는지 알기 힘들면 신청 자체를 포기할 수도 있다. 가족이나 지인에게 매번 부탁해야 한다면 개인 정보가 원치 않게 노출될 가능성도 생긴다.\n따라서 공공 기관은 온라인 서비스를 개선하는 동시에 전화와 방문 창구를 유지해야 한다. 신청 화면에는 쉬운 말과 큰 글자를 쓰고 오류가 나면 해결 방법을 구체적으로 알려 주어야 한다. 주민 센터나 도서관에서는 실제 화면을 보며 연습할 수 있는 교육을 제공하면 좋다. 이때 담당자는 주민 대신 모든 절차를 끝내 주기보다 다음에는 스스로 신청할 수 있도록 한 단계씩 안내할 필요가 있다. 디지털화의 목적은 기존 창구를 없애는 것이 아니라 주민이 상황에 맞는 방법을 선택할 수 있게 하는 데 있다.",
+          "rubric": [
+            "Nêu lợi ích, khó khăn và giải pháp ở cấp cơ quan lẫn cộng đồng.",
+            "Phát triển đoạn theo trình tự lợi ích, trở ngại, giải pháp. Dùng dẫn chứng cụ thể và câu kết rõ lập trường.",
+            "Viết văn phong trần thuật trung tính, rà tiểu từ và khoảng trắng. Mục tiêu 600–700 ký tự."
+          ],
+          "explanation": "Bài mẫu thừa nhận lợi ích, chỉ ra trở ngại trong từng bước, rồi nối giải pháp với đúng trở ngại. Có thể đưa giải pháp khác nếu vẫn trả lời đủ ba ý."
+        }
+      ]
+    }
+  ]
+}

@@ -302,6 +302,7 @@ get("apply-import").onclick = async event => {
   try {
     const { exportedAt, ...restored } = backup;
     await updateSettings({ ...restored, lastBackupAt: exportedAt });
+    if (Object.hasOwn(restored, "topikDraft")) refreshTopik?.(true);
     clearImport();
     get("import").focus();
     notify("Đã khôi phục dữ liệu từ bản sao.");

@@ -86,6 +86,9 @@ fieldset { border: 1px solid var(--line); border-radius: 9px; }
 .exam-options button, .exam-grid button { margin-top: .25rem; }
 #topik button[aria-pressed="true"], #topik button[aria-current="step"] { outline: 2px solid currentColor; outline-offset: -3px; }
 .exam-passage { white-space: pre-wrap; }
+.exam-data { border-collapse: collapse; width: 100%; margin-block: .75rem; }
+.exam-data caption { text-align: left; font-weight: 750; padding-bottom: .3rem; }
+.exam-data th, .exam-data td { text-align: left; vertical-align: top; padding: .45rem; border-bottom: 1px solid var(--line); }
 #topik textarea { width: 100%; font: inherit; color: var(--ink); background: var(--paper); }
 #topik progress { accent-color: var(--button); }
 .tabs a { display: grid; place-items: center; text-decoration: none; color: var(--muted); min-height: 50px; border-radius: 10px; font-size: .8rem; font-weight: 650; text-align: center; }

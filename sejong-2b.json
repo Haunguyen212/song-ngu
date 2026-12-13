@@ -48,6 +48,11 @@
         "제가 먼저 전화할게요.",
         "",
         "Tôi sẽ gọi trước."
+      ],
+      [
+        "시간이 되면 같이 점심 먹을래요?",
+        "",
+        "Nếu có thời gian thì ăn trưa cùng nhau nhé?"
       ]
     ],
     "questions": [
@@ -138,6 +143,17 @@
           "저녁 먹을래요?"
         ],
         "explanation": "Mẫu -(으)ㄹ래요?. Hỏi ý muốn của người nghe hoặc rủ họ làm một việc."
+      },
+      {
+        "type": "fill",
+        "prompt": "시간이 되면 같이 점심 먹___?",
+        "answer": "을래요",
+        "options": [
+          "을게요",
+          "는군요",
+          "었네요"
+        ],
+        "explanation": "-(으)ㄹ래요? hỏi ý người nghe hoặc rủ làm chung."
       }
     ]
   },
@@ -190,6 +206,11 @@
         "우리가 만날 장소를 정해요.",
         "",
         "Hãy chọn nơi chúng ta sẽ gặp."
+      ],
+      [
+        "내일 만날 장소를 정했어요.",
+        "",
+        "Tôi đã chọn nơi sẽ gặp ngày mai."
       ]
     ],
     "questions": [
@@ -280,6 +301,17 @@
           "천천히 걸었어요."
         ],
         "explanation": "Mẫu 에서부터. Nhấn mạnh mốc bắt đầu theo vị trí."
+      },
+      {
+        "type": "fill",
+        "prompt": "내일 ___ 장소를 정했어요.",
+        "answer": "만날",
+        "options": [
+          "만나는 중인",
+          "만났을 때",
+          "만나자고"
+        ],
+        "explanation": "-ㄹ bổ nghĩa cho 장소 với hành động dự kiến."
       }
     ]
   },
@@ -332,6 +364,16 @@
         "친구에게도 사진을 보냈어요.",
         "",
         "Tôi cũng đã gửi ảnh cho bạn."
+      ],
+      [
+        "할아버지께서 보내신 편지예요.",
+        "",
+        "Đây là lá thư ông tôi gửi."
+      ],
+      [
+        "이 사진은 가족에게만 보냈어요.",
+        "",
+        "Tôi chỉ gửi tấm ảnh này cho gia đình."
       ]
     ],
     "questions": [
@@ -422,6 +464,17 @@
           "만드신 가방이에요."
         ],
         "explanation": "Mẫu -(으)시-. Tôn kính chủ thể. 할머니께서 và 만드신 cùng thể hiện kính trọng trong ví dụ."
+      },
+      {
+        "type": "fill",
+        "prompt": "할아버지께서 보내___ 편지예요.",
+        "answer": "신",
+        "options": [
+          "는 중인",
+          "도록 한",
+          "고 나서"
+        ],
+        "explanation": "보내신 kết hợp tôn kính -시- và dạng bổ nghĩa đã hoàn thành."
       }
     ]
   },
@@ -474,6 +527,11 @@
         "친구가 길을 알려 줬어요.",
         "",
         "Bạn đã chỉ đường cho tôi."
+      ],
+      [
+        "학교에 가다가 갑자기 비가 왔어요.",
+        "",
+        "Đang đi đến trường thì trời bất chợt mưa."
       ]
     ],
     "questions": [
@@ -564,6 +622,17 @@
           "친구를 만났어요."
         ],
         "explanation": "Mẫu -다가. Hành động đầu đang diễn ra thì chuyển sang việc khác."
+      },
+      {
+        "type": "fill",
+        "prompt": "학교에 가___ 갑자기 비가 왔어요.",
+        "answer": "다가",
+        "options": [
+          "자고",
+          "기 전에만",
+          "는군요"
+        ],
+        "explanation": "-다가 nêu một việc xảy ra giữa chừng hành động trước."
       }
     ]
   },
@@ -616,6 +685,11 @@
         "공연 중에는 사진을 찍지 마세요.",
         "",
         "Xin đừng chụp ảnh trong buổi diễn."
+      ],
+      [
+        "공연장 안에서는 음식을 먹지 마세요.",
+        "",
+        "Xin đừng ăn trong phòng biểu diễn."
       ]
     ],
     "questions": [
@@ -706,6 +780,17 @@
           "관객이 많네요."
         ],
         "explanation": "Mẫu -네요. Diễn tả nhận xét vừa nhận ra."
+      },
+      {
+        "type": "fill",
+        "prompt": "공연장 안에서는 음식을 먹지 ___",
+        "answer": "마세요.",
+        "options": [
+          "못했어요.",
+          "않았어요.",
+          "않는군요."
+        ],
+        "explanation": "-지 마세요 là yêu cầu lịch sự đừng làm việc gì."
       }
     ]
   },
@@ -758,6 +843,11 @@
         "도서관에서 크게 말하면 안 돼요.",
         "",
         "Không được nói lớn trong thư viện."
+      ],
+      [
+        "여기에서는 조용히 이야기해도 돼요?",
+        "",
+        "Ở đây nói chuyện nhỏ được không?"
       ]
     ],
     "questions": [
@@ -848,6 +938,17 @@
           "써도 돼요?"
         ],
         "explanation": "Mẫu -아/어도 되다. Hỏi hoặc cho phép làm việc gì."
+      },
+      {
+        "type": "fill",
+        "prompt": "Xin phép nói nhỏ. 여기에서는 조용히 이야기해___ 돼요?",
+        "answer": "도",
+        "options": [
+          "서",
+          "야",
+          "려고"
+        ],
+        "explanation": "-아/어도 돼요? dùng để xin phép."
       }
     ]
   },
@@ -900,6 +1001,16 @@
         "밖이 추우니까 옷을 더 입으세요.",
         "",
         "Ngoài trời lạnh nên mặc thêm áo nhé."
+      ],
+      [
+        "저는 그 소식을 친구한테서 들었어요.",
+        "",
+        "Tôi nghe tin đó từ bạn."
+      ],
+      [
+        "선생님께 그 소식을 들었어요.",
+        "",
+        "Tôi nghe tin đó từ thầy cô."
       ]
     ],
     "questions": [
@@ -990,6 +1101,17 @@
           "소식을 들었어요."
         ],
         "explanation": "Mẫu 에게서 / 한테서 / 께. Chỉ người cung cấp hoặc nguồn tin. Với người cần kính trọng có thể dùng 께 khi động từ cho biết chiều nhận."
+      },
+      {
+        "type": "fill",
+        "prompt": "저는 그 소식을 친구___ 들었어요.",
+        "answer": "한테서",
+        "options": [
+          "까지",
+          "보다",
+          "하고만"
+        ],
+        "explanation": "한테서 chỉ người cung cấp thông tin."
       }
     ]
   },
@@ -1042,6 +1164,11 @@
         "사진이 한 장밖에 없어요.",
         "",
         "Tôi chỉ có một tấm ảnh."
+      ],
+      [
+        "남은 표가 두 장밖에 없어요.",
+        "",
+        "Chỉ còn lại hai tấm vé."
       ]
     ],
     "questions": [
@@ -1132,6 +1259,17 @@
           "길었는데 지금은 짧아요."
         ],
         "explanation": "Mẫu -는데 / -(으)ㄴ데. Có thể làm nền hoặc nối hai điều tương phản."
+      },
+      {
+        "type": "fill",
+        "prompt": "남은 표가 두 장___ 없어요.",
+        "answer": "밖에",
+        "options": [
+          "에다가",
+          "처럼",
+          "까지"
+        ],
+        "explanation": "밖에 kết hợp với phủ định 없어요 để nêu giới hạn."
       }
     ]
   },
@@ -1159,7 +1297,7 @@
         "tham gia"
       ],
       [
-        "한번",
+        "한 번",
         "",
         "một lần"
       ]
@@ -1184,6 +1322,11 @@
         "저도 한번 해 보고 싶은데요.",
         "",
         "Tôi cũng muốn thử một lần."
+      ],
+      [
+        "길이 막히기 때문에 늦었어요.",
+        "",
+        "Tôi đến muộn vì tắc đường."
       ]
     ],
     "questions": [
@@ -1274,6 +1417,17 @@
           "이 모임에 왔어요."
         ],
         "explanation": "Mẫu -기 때문에. Nêu nguyên nhân bằng cách danh từ hóa vị từ với -기."
+      },
+      {
+        "type": "fill",
+        "prompt": "길이 막히기 ___ 늦었어요.",
+        "answer": "때문에",
+        "options": [
+          "전에",
+          "중이라",
+          "만큼"
+        ],
+        "explanation": "-기 때문에 nối nguyên nhân với kết quả."
       }
     ]
   },
@@ -1323,9 +1477,14 @@
         "Đường này khá dốc."
       ],
       [
-        "헬멧을 안전하게 쓰세요.",
+        "안전하게 자전거를 타세요.",
         "",
-        "Hãy đội mũ bảo hiểm đúng cách để an toàn."
+        "Hãy đi xe đạp an toàn."
+      ],
+      [
+        "저는 약속 시간에 일찍 도착하는 편이에요.",
+        "",
+        "Tôi thường có xu hướng đến sớm khi có hẹn."
       ]
     ],
     "questions": [
@@ -1378,7 +1537,7 @@
         "prompt": "Chọn câu tiếng Hàn cho « Đường này khá dốc. »",
         "answer": "이 길은 가파른 편이에요.",
         "options": [
-          "헬멧을 안전하게 쓰세요.",
+          "안전하게 자전거를 타세요.",
           "위험하다",
           "가파르다"
         ],
@@ -1386,8 +1545,8 @@
       },
       {
         "type": "choice",
-        "prompt": "Chọn câu tiếng Hàn cho « Hãy đội mũ bảo hiểm đúng cách để an toàn. »",
-        "answer": "헬멧을 안전하게 쓰세요.",
+        "prompt": "Chọn câu tiếng Hàn cho « Hãy đi xe đạp an toàn. »",
+        "answer": "안전하게 자전거를 타세요.",
         "options": [
           "이 길은 가파른 편이에요.",
           "위험하다",
@@ -1398,14 +1557,14 @@
       {
         "type": "listen",
         "prompt": "Nghe rồi chọn nghĩa của câu.",
-        "script": "헬멧을 안전하게 쓰세요.",
-        "answer": "Hãy đội mũ bảo hiểm đúng cách để an toàn.",
+        "script": "안전하게 자전거를 타세요.",
+        "answer": "Hãy đi xe đạp an toàn.",
         "options": [
           "Đường này khá dốc.",
           "nguy hiểm",
           "dốc"
         ],
-        "explanation": "헬멧을 안전하게 쓰세요. nghĩa là Hãy đội mũ bảo hiểm đúng cách để an toàn."
+        "explanation": "안전하게 자전거를 타세요. nghĩa là Hãy đi xe đạp an toàn."
       },
       {
         "type": "order",
@@ -1416,6 +1575,17 @@
           "가파른 편이에요."
         ],
         "explanation": "Mẫu -는/(으)ㄴ 편이다. Nói xu hướng tương đối, như khá hoặc thuộc loại."
+      },
+      {
+        "type": "fill",
+        "prompt": "저는 약속 시간에 일찍 도착하는 ___이에요.",
+        "answer": "편",
+        "options": [
+          "동안",
+          "듯이",
+          "대신에"
+        ],
+        "explanation": "-는 편이다 diễn tả xu hướng tương đối."
       }
     ]
   },
@@ -1468,6 +1638,16 @@
         "집에서는 한국어로 말해요.",
         "",
         "Ở nhà tôi nói bằng tiếng Hàn."
+      ],
+      [
+        "기숙사에서는 밤에 조용히 해요.",
+        "",
+        "Ở ký túc xá tôi giữ yên lặng vào buổi tối."
+      ],
+      [
+        "저녁에는 집에서 쉬어.",
+        "",
+        "Buổi tối mình nghỉ ở nhà."
       ]
     ],
     "questions": [
@@ -1558,6 +1738,17 @@
           "잘 알아."
         ],
         "explanation": "Mẫu -아/어. Đuôi nói thân mật không có 요, dùng phù hợp quan hệ."
+      },
+      {
+        "type": "fill",
+        "prompt": "기숙사___ 밤에 조용히 해요.",
+        "answer": "에서는",
+        "options": [
+          "에게는",
+          "에다가",
+          "한테서"
+        ],
+        "explanation": "에서는 làm nổi bật nơi diễn ra hành động hoặc dùng để đối chiếu."
       }
     ]
   },
@@ -1610,6 +1801,11 @@
         "다음 달부터 여기에서 일하게 됐어요.",
         "",
         "Từ tháng sau tôi sẽ làm việc ở đây do hoàn cảnh sắp xếp."
+      ],
+      [
+        "새 팀으로 옮긴 뒤 외국 고객과 일하게 됐어요.",
+        "",
+        "Sau khi sang nhóm mới tôi bắt đầu làm với khách nước ngoài."
       ]
     ],
     "questions": [
@@ -1700,6 +1896,17 @@
           "카페를 운영하고 싶어요."
         ],
         "explanation": "Mẫu 처럼. Gắn sau danh từ với nghĩa giống như."
+      },
+      {
+        "type": "fill",
+        "prompt": "새 팀으로 옮긴 뒤 외국 고객과 일하게 ___",
+        "answer": "됐어요.",
+        "options": [
+          "놓았어요.",
+          "봤어요.",
+          "버렸어요."
+        ],
+        "explanation": "-게 되다 chỉ sự thay đổi dẫn đến hoàn cảnh mới."
       }
     ]
   }

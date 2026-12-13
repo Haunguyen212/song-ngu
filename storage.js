@@ -1,3 +1,5 @@
+import { validatePaper } from "./topik.js";
+
 const DATABASE = "song-ngu-web";
 const STORE = "personal";
 const SETTINGS_KEY = "settings";
@@ -38,7 +40,7 @@ export function saveSettings(db, settings) {
 export function makeBackup(settings) {
   return {
     format: "song-ngu-backup",
-    schemaVersion: 5,
+    schemaVersion: 6,
     exportedAt: new Date().toISOString(),
     data: { settings: {
       theme: settings.theme,
@@ -49,14 +51,17 @@ export function makeBackup(settings) {
       schedule: settings.schedule ?? {},
       plan: settings.plan ?? { days: [], time: "19:00", lead: 10 },
       studyDays: settings.studyDays ?? [],
-      flags: settings.flags ?? []
+      flags: settings.flags ?? [],
+      topikPapers: settings.topikPapers ?? [],
+      topikDraft: settings.topikDraft ?? null,
+      topikHistory: settings.topikHistory ?? []
     } }
   };
 }
 
 export function parseBackup(text) {
   const backup = JSON.parse(text);
-  if (backup?.format !== "song-ngu-backup" || ![1, 2, 3, 4, 5].includes(backup.schemaVersion)) {
+  if (backup?.format !== "song-ngu-backup" || ![1, 2, 3, 4, 5, 6].includes(backup.schemaVersion)) {
     throw new Error("Định dạng hoặc phiên bản bản sao lưu chưa được hỗ trợ.");
   }
 
@@ -120,5 +125,38 @@ export function parseBackup(text) {
   if (!Array.isArray(flags) || flags.length > 200 || !flags.every(flag => isRecord(flag)
       && ["item", "context", "lesson", "at"].every(key => typeof flag[key] === "string" && flag[key].length <= 500)
       && Number.isFinite(Date.parse(flag.at)))) throw new Error("Bản sao có mục nghi vấn không hợp lệ.");
-  return { ...activity, flags };
+  const personal = { ...activity, flags };
+  if (backup.schemaVersion === 5) return personal;
+  const { topikPapers, topikDraft, topikHistory } = backup.data.settings;
+  const paperId = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
+  if (!Array.isArray(topikPapers) || topikPapers.length > 10
+      || !topikPapers.every(paper => isRecord(paper) && typeof paper.id === "string" && paperId.test(paper.id))
+      || new Set(topikPapers.map(paper => paper.id)).size !== topikPapers.length) {
+    throw new Error("Danh sách đề TOPIK trong bản sao không hợp lệ.");
+  }
+  topikPapers.forEach(paper => validatePaper(paper.data));
+  const ids = new Set(["sample", "level3", "writing", ...topikPapers.map(paper => paper.id)]);
+  const skills = ["listen", "read", "write"];
+  const questionKey = /^(?:listen|read|write)-(?:[0-9]|[1-4][0-9])$/;
+  const validMap = (record, test, keyTest = key => questionKey.test(key)) => isRecord(record) &&
+    Object.entries(record).every(([key, value]) => keyTest(key) && test(value));
+  if (topikDraft !== null && !(isRecord(topikDraft) && ids.has(topikDraft.paperId)
+      && ["", ...skills].includes(topikDraft.skill) && typeof topikDraft.topic === "string" && topikDraft.topic.length <= 100
+      && Number.isInteger(topikDraft.index) && topikDraft.index >= 0 && topikDraft.index < 150
+      && (topikDraft.deadline === null || Number.isSafeInteger(topikDraft.deadline))
+      && validMap(topikDraft.answers, value => typeof value === "string" && value.length <= 3000)
+      && validMap(topikDraft.times, value => Number.isFinite(value) && value >= 0)
+      && Array.isArray(topikDraft.flags) && topikDraft.flags.length <= 150
+      && topikDraft.flags.every(key => typeof key === "string" && questionKey.test(key))
+      && (topikDraft.questionCounts === undefined || validMap(topikDraft.questionCounts,
+        value => Number.isInteger(value) && value >= 1 && value <= 50, key => skills.includes(key))))) {
+    throw new Error("Bài TOPIK đang làm trong bản sao không hợp lệ.");
+  }
+  if (!Array.isArray(topikHistory) || topikHistory.length > 20 || !topikHistory.every(item =>
+    isRecord(item) && typeof item.title === "string" && item.title.length <= 120
+    && Number.isFinite(item.ended) && typeof item.summary === "string" && item.summary.length <= 200
+    && (item.percent === null || (Number.isInteger(item.percent) && item.percent >= 0 && item.percent <= 100)))) {
+    throw new Error("Lịch sử TOPIK trong bản sao không hợp lệ.");
+  }
+  return { ...personal, topikPapers, topikDraft, topikHistory };
 }

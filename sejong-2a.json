@@ -48,6 +48,11 @@
         "저는 컴퓨터를 고치는 일을 해요.",
         "",
         "Tôi làm công việc sửa máy tính."
+      ],
+      [
+        "저는 준호라고 해요.",
+        "",
+        "Tôi tên là Junho."
       ]
     ],
     "questions": [
@@ -138,6 +143,17 @@
           "민수라고 해요."
         ],
         "explanation": "Mẫu (이)라고 하다. Dùng khi tự giới thiệu tên. Sau phụ âm dùng 이라고, sau nguyên âm dùng 라고."
+      },
+      {
+        "type": "fill",
+        "prompt": "제 이름은 준호예요. 저는 준호___ 해요.",
+        "answer": "라고",
+        "options": [
+          "이라고",
+          "에게",
+          "에서"
+        ],
+        "explanation": "준호 kết thúc bằng nguyên âm, nên dùng 라고."
       }
     ]
   },
@@ -190,6 +206,16 @@
         "토요일에 같이 등산할까요?",
         "",
         "Thứ Bảy mình cùng leo núi nhé?"
+      ],
+      [
+        "주말에는 수영을 하거나 자전거를 타요.",
+        "",
+        "Cuối tuần tôi đi bơi hoặc đi xe đạp."
+      ],
+      [
+        "물이나 차를 마셔요.",
+        "",
+        "Tôi uống nước hoặc trà."
       ]
     ],
     "questions": [
@@ -280,6 +306,17 @@
           "읽거나 산책해요."
         ],
         "explanation": "Mẫu -거나 / (이)나. Nối các lựa chọn. Dùng -거나 với hành động, (이)나 với danh từ."
+      },
+      {
+        "type": "fill",
+        "prompt": "주말에는 수영을 하___ 자전거를 타요.",
+        "answer": "거나",
+        "options": [
+          "나",
+          "면 좋겠",
+          "게 됐"
+        ],
+        "explanation": "-거나 nối hai hành động lựa chọn."
       }
     ]
   },
@@ -332,6 +369,11 @@
         "일할 때는 전화를 받지 않아요.",
         "",
         "Khi làm việc tôi không nghe điện thoại."
+      ],
+      [
+        "금요일마다 동네 시장에 가요.",
+        "",
+        "Thứ Sáu nào tôi cũng đi chợ khu phố."
       ]
     ],
     "questions": [
@@ -422,6 +464,17 @@
           "커피를 마셔요."
         ],
         "explanation": "Mẫu 마다. Gắn sau mốc thời gian để nói mỗi hoặc mọi lần."
+      },
+      {
+        "type": "fill",
+        "prompt": "금요일___ 동네 시장에 가요.",
+        "answer": "마다",
+        "options": [
+          "밖에",
+          "에게",
+          "처럼"
+        ],
+        "explanation": "마다 sau 금요일 nghĩa là vào mỗi thứ Sáu."
       }
     ]
   },
@@ -474,6 +527,11 @@
         "청바지에다가 흰 셔츠를 입어요.",
         "",
         "Tôi mặc quần jeans với áo sơ mi trắng."
+      ],
+      [
+        "오늘은 흰 신발을 신기로 했어요.",
+        "",
+        "Hôm nay tôi đã quyết định mang giày trắng."
       ]
     ],
     "questions": [
@@ -564,6 +622,17 @@
           "신기로 했어요."
         ],
         "explanation": "Mẫu -기로 하다. Nói việc đã quyết định. Gắn sau thân động từ."
+      },
+      {
+        "type": "fill",
+        "prompt": "오늘은 흰 신발을 신___ 했어요.",
+        "answer": "기로",
+        "options": [
+          "은 적이",
+          "지 못",
+          "을 때"
+        ],
+        "explanation": "-기로 하다 nói quyết định đã đưa ra."
       }
     ]
   },
@@ -615,7 +684,17 @@
       [
         "창문이 열리지 않아요.",
         "",
-        "Cửa sổ không mở được."
+        "Cửa sổ không mở."
+      ],
+      [
+        "의자가 편해서 오래 앉아 있기가 좋아요.",
+        "",
+        "Ghế thoải mái nên thích hợp để ngồi lâu."
+      ],
+      [
+        "몸이 아파서 여행을 가지 못해요.",
+        "",
+        "Vì đau ốm nên tôi không đi du lịch được."
       ]
     ],
     "questions": [
@@ -706,6 +785,17 @@
           "책을 읽기가 좋아요."
         ],
         "explanation": "Mẫu -기가 좋다. Đánh giá điều kiện thuận lợi để làm một việc."
+      },
+      {
+        "type": "fill",
+        "prompt": "의자가 편해서 오래 앉아 있___ 좋아요.",
+        "answer": "기가",
+        "options": [
+          "지 못",
+          "는 대신에",
+          "을까"
+        ],
+        "explanation": "-기가 좋다 diễn tả điều kiện thuận lợi để làm việc nào đó."
       }
     ]
   },
@@ -758,6 +848,11 @@
         "이 방이 조용하지요?",
         "",
         "Phòng này yên tĩnh nhỉ?"
+      ],
+      [
+        "저는 버스를 기다리면서 책을 읽어요.",
+        "",
+        "Tôi đọc sách trong lúc đợi xe buýt."
       ]
     ],
     "questions": [
@@ -848,6 +943,17 @@
           "들으면서 요리해요."
         ],
         "explanation": "Mẫu -(으)면서. Hai việc cùng xảy ra, thường cùng chủ thể. Sau phụ âm khác ㄹ dùng -으면서."
+      },
+      {
+        "type": "fill",
+        "prompt": "Tôi vừa đợi xe vừa đọc. 저는 버스를 기다리___ 책을 읽어요.",
+        "answer": "면서",
+        "options": [
+          "는 대신에",
+          "기 전에",
+          "려다가"
+        ],
+        "explanation": "-면서 diễn tả hai việc cùng diễn ra."
       }
     ]
   },
@@ -900,6 +1006,11 @@
         "약을 먹으면 곧 나아요.",
         "",
         "Uống thuốc thì sẽ sớm khỏi."
+      ],
+      [
+        "추우면 창문을 닫으세요.",
+        "",
+        "Nếu lạnh thì hãy đóng cửa sổ."
       ]
     ],
     "questions": [
@@ -990,6 +1101,17 @@
           "잠깐 쉬세요."
         ],
         "explanation": "Mẫu -(으)면. Nêu điều kiện. Thân có phụ âm cuối khác ㄹ dùng -으면."
+      },
+      {
+        "type": "fill",
+        "prompt": "추우___ 창문을 닫으세요.",
+        "answer": "면",
+        "options": [
+          "러",
+          "기는",
+          "을 수"
+        ],
+        "explanation": "춥- đổi ㅂ thành 우 trước -으면, tạo thành 추우면."
       }
     ]
   },
@@ -1042,6 +1164,11 @@
         "잠이 안 오면 산책해 보세요.",
         "",
         "Nếu không ngủ được thì thử đi dạo nhé."
+      ],
+      [
+        "새 운동이 궁금하면 한 번 해 보세요.",
+        "",
+        "Nếu tò mò về môn vận động mới, hãy thử một lần."
       ]
     ],
     "questions": [
@@ -1132,6 +1259,17 @@
           "오는데 어떻게 하면 좋을까요?"
         ],
         "explanation": "Mẫu -는데 / -(으)ㄴ데. Nêu bối cảnh cho điều nói sau. Động từ hiện tại dùng -는데, tính từ thường dùng -(으)ㄴ데."
+      },
+      {
+        "type": "fill",
+        "prompt": "새 운동이 궁금하면 한 번 해 ___",
+        "answer": "보세요.",
+        "options": [
+          "두었어요.",
+          "버렸어요.",
+          "드릴까요?"
+        ],
+        "explanation": "-아/어 보다 diễn tả việc thử làm."
       }
     ]
   },
@@ -1184,6 +1322,16 @@
         "같이 국수를 먹는 게 어때요?",
         "",
         "Mình cùng ăn mì nhé?"
+      ],
+      [
+        "오늘은 이 식당에서 먹는 게 어때요?",
+        "",
+        "Hôm nay ăn ở nhà hàng này nhé?"
+      ],
+      [
+        "퇴근 시간이 늦을 것 같아요.",
+        "",
+        "Có lẽ tôi sẽ tan làm muộn."
       ]
     ],
     "questions": [
@@ -1274,6 +1422,17 @@
           "매운 것 같아요."
         ],
         "explanation": "Mẫu -는/(으)ㄴ/(으)ㄹ 것 같다. Nêu suy đoán. Chọn dạng bổ nghĩa phù hợp với từ loại và thời gian."
+      },
+      {
+        "type": "fill",
+        "prompt": "오늘은 이 식당에서 먹___ 어때요?",
+        "answer": "는 게",
+        "options": [
+          "을 적이",
+          "으러",
+          "고 있"
+        ],
+        "explanation": "-는 게 어때요? gợi ý một hành động."
       }
     ]
   },
@@ -1326,6 +1485,11 @@
         "색이 조금 밝으면 좋겠어요.",
         "",
         "Tôi mong màu sáng hơn một chút."
+      ],
+      [
+        "이 옷은 조금 작은데 더 크면 좋겠어요.",
+        "",
+        "Món đồ này hơi nhỏ. Tôi mong nó rộng hơn."
       ]
     ],
     "questions": [
@@ -1416,6 +1580,17 @@
           "잘 어울려요."
         ],
         "explanation": "Mẫu Bất quy tắc ㅎ. Một số tính từ màu sắc bỏ ㅎ trước đuôi bắt đầu bằng nguyên âm. 빨갛다 → 빨간. 좋다 chia đều."
+      },
+      {
+        "type": "fill",
+        "prompt": "이 옷은 조금 작은데 더 크___ 좋겠어요.",
+        "answer": "면",
+        "options": [
+          "니까",
+          "도록",
+          "지만"
+        ],
+        "explanation": "-(으)면 좋겠다 nói mong muốn."
       }
     ]
   },
@@ -1468,6 +1643,11 @@
         "사흘 동안 서울에 있었어요.",
         "",
         "Tôi ở Seoul trong ba ngày."
+      ],
+      [
+        "제주도에 간 적이 있어요?",
+        "",
+        "Bạn từng đến đảo Jeju chưa?"
       ]
     ],
     "questions": [
@@ -1558,6 +1738,17 @@
           "적이 있어요."
         ],
         "explanation": "Mẫu -(으)ㄴ 적이 있다. Nói đã từng làm việc gì. Dùng 없다 để nói chưa từng."
+      },
+      {
+        "type": "fill",
+        "prompt": "제주도에 간 ___ 있어요?",
+        "answer": "적이",
+        "options": [
+          "동안이",
+          "때에",
+          "후에"
+        ],
+        "explanation": "-(으)ㄴ 적이 있다 nói về trải nghiệm từng có."
       }
     ]
   },
@@ -1610,6 +1801,11 @@
         "박물관에서 본 그림이 기억나요.",
         "",
         "Tôi nhớ bức tranh đã xem ở bảo tàng."
+      ],
+      [
+        "어제 본 영화가 재미있었어요.",
+        "",
+        "Bộ phim xem hôm qua rất thú vị."
       ]
     ],
     "questions": [
@@ -1700,6 +1896,17 @@
           "사진을 찍어 봤어요."
         ],
         "explanation": "Mẫu -아/어 보다. Dùng ở quá khứ để kể một việc từng thử làm."
+      },
+      {
+        "type": "fill",
+        "prompt": "어제 ___ 영화가 재미있었어요.",
+        "answer": "본",
+        "options": [
+          "보려고",
+          "보는 동안",
+          "보는 대신에"
+        ],
+        "explanation": "본 bổ nghĩa cho 영화 và diễn tả hành động đã hoàn thành."
       }
     ]
   }

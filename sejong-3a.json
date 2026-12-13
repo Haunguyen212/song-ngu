@@ -48,6 +48,11 @@
         "다음 주에 만나자.",
         "",
         "Tuần tới gặp nhau nhé."
+      ],
+      [
+        "날씨가 좋은데 우리 같이 공원에 가자.",
+        "",
+        "Trời đẹp, đi công viên cùng nhau nhé."
       ]
     ],
     "questions": [
@@ -138,6 +143,17 @@
           "어떻게 지내니?"
         ],
         "explanation": "Mẫu -니?. Đuôi câu hỏi thân mật, thường dùng với người nhỏ tuổi hoặc rất thân."
+      },
+      {
+        "type": "fill",
+        "prompt": "날씨가 좋은데 우리 같이 공원에 ___",
+        "answer": "가자.",
+        "options": [
+          "가라고.",
+          "가더라고요.",
+          "갔으니까요."
+        ],
+        "explanation": "-자 rủ người nghe cùng làm ở mức thân mật."
       }
     ]
   },
@@ -190,6 +206,11 @@
         "친구가 다음 주에 이사한다고 해요.",
         "",
         "Bạn tôi nói tuần tới sẽ chuyển nhà."
+      ],
+      [
+        "친구가 내일 바쁘다고 했어요.",
+        "",
+        "Bạn tôi nói mai bận."
       ]
     ],
     "questions": [
@@ -280,6 +301,17 @@
           "피곤해 보여요."
         ],
         "explanation": "Mẫu -아/어 보이다. Dùng với tính từ để nhận xét dựa vào vẻ ngoài."
+      },
+      {
+        "type": "fill",
+        "prompt": "Bạn nói mai bận. 친구가 내일 바쁘___ 했어요.",
+        "answer": "다고",
+        "options": [
+          "자고",
+          "라고",
+          "느라고"
+        ],
+        "explanation": "Tính từ 바쁘다 dẫn lời trần thuật với -다고 하다."
       }
     ]
   },
@@ -332,6 +364,11 @@
         "다음 달에 이사할까 해요.",
         "",
         "Tôi đang tính tháng sau chuyển nhà."
+      ],
+      [
+        "신발이 없네요. 동생이 벌써 나갔나 봐요.",
+        "",
+        "Không thấy giày. Hình như em tôi đã ra ngoài."
       ]
     ],
     "questions": [
@@ -422,6 +459,17 @@
           "이사하나 봐요."
         ],
         "explanation": "Mẫu -나/(으)ㄴ가 보다. Suy đoán dựa trên dấu hiệu. Động từ thường dùng -나 보다, tính từ thường dùng -(으)ㄴ가 보다."
+      },
+      {
+        "type": "fill",
+        "prompt": "신발이 없네요. 동생이 벌써 나갔나 ___",
+        "answer": "봐요.",
+        "options": [
+          "줘요.",
+          "놔요.",
+          "말아요."
+        ],
+        "explanation": "-나 보다 nói suy đoán có căn cứ quan sát."
       }
     ]
   },
@@ -474,6 +522,16 @@
         "제가 설거지를 할 테니까 거실을 청소해 주세요.",
         "",
         "Tôi sẽ rửa bát, nên bạn dọn phòng khách giúp nhé."
+      ],
+      [
+        "제가 장을 볼 테니까 먼저 집에 가세요.",
+        "",
+        "Tôi sẽ đi mua đồ, bạn hãy về nhà trước."
+      ],
+      [
+        "청소하고 나서 창문을 닫아요.",
+        "",
+        "Tôi dọn dẹp xong rồi đóng cửa sổ."
       ]
     ],
     "questions": [
@@ -564,6 +622,17 @@
           "빨래를 밖에 널어요."
         ],
         "explanation": "Mẫu -지만 않으면. Đặt điều kiện miễn sao điều nêu trước không xảy ra."
+      },
+      {
+        "type": "fill",
+        "prompt": "제가 장을 볼 ___ 먼저 집에 가세요.",
+        "answer": "테니까",
+        "options": [
+          "적인데",
+          "만하니까",
+          "바람에"
+        ],
+        "explanation": "-(으)ㄹ 테니까 nêu dự định làm cơ sở cho đề nghị tiếp sau."
       }
     ]
   },
@@ -616,6 +685,11 @@
         "환불하려면 영수증을 가져오세요.",
         "",
         "Muốn hoàn tiền thì hãy mang hóa đơn đến."
+      ],
+      [
+        "이 물건을 바꾸려면 영수증이 필요해요.",
+        "",
+        "Muốn đổi món này thì cần hóa đơn."
       ]
     ],
     "questions": [
@@ -706,6 +780,17 @@
           "소매가 길어요."
         ],
         "explanation": "Mẫu -아/어 보니까. Nêu kết quả nhận thấy sau khi thử."
+      },
+      {
+        "type": "fill",
+        "prompt": "Muốn đổi món này thì cần hóa đơn. 이 물건을 바꾸___ 영수증이 필요해요.",
+        "answer": "려면",
+        "options": [
+          "자마자",
+          "는 대신에",
+          "고 나서"
+        ],
+        "explanation": "-(으)려면 nêu điều kiện cần để thực hiện mục đích."
       }
     ]
   },
@@ -758,6 +843,11 @@
         "새 가방을 사려다가 지퍼만 고쳤어요.",
         "",
         "Tôi định mua túi mới nhưng chỉ sửa khóa kéo."
+      ],
+      [
+        "새 의자를 사려다가 고쳐서 쓰기로 했어요.",
+        "",
+        "Tôi định mua ghế mới nhưng đã quyết định sửa để dùng."
       ]
     ],
     "questions": [
@@ -848,6 +938,17 @@
           "쓸 수 있잖아요."
         ],
         "explanation": "Mẫu -잖아요. Nhắc một điều người nói xem là đã biết hoặc hiển nhiên. Sắc thái phụ thuộc ngữ điệu."
+      },
+      {
+        "type": "fill",
+        "prompt": "새 의자를 사___ 고쳐서 쓰기로 했어요.",
+        "answer": "려다가",
+        "options": [
+          "자고",
+          "도록",
+          "다 보면"
+        ],
+        "explanation": "-(으)려다가 nói dự định ban đầu bị thay bằng hành động khác."
       }
     ]
   },
@@ -900,6 +1001,11 @@
         "친구가 기념일에 만나자고 했어요.",
         "",
         "Bạn tôi rủ gặp vào ngày kỷ niệm."
+      ],
+      [
+        "한국어를 배우기 시작한 지 두 달이 됐어요.",
+        "",
+        "Tôi bắt đầu học tiếng Hàn được hai tháng."
       ]
     ],
     "questions": [
@@ -990,6 +1096,17 @@
           "지 일 년이 됐어요."
         ],
         "explanation": "Mẫu -(으)ㄴ 지. Tính thời gian kể từ khi hành động xảy ra. Viết cách trước 지."
+      },
+      {
+        "type": "fill",
+        "prompt": "한국어를 배우기 시작한 ___ 두 달이 됐어요.",
+        "answer": "지",
+        "options": [
+          "동안",
+          "대신",
+          "쪽"
+        ],
+        "explanation": "-(으)ㄴ 지 dùng để nói khoảng thời gian đã trôi qua."
       }
     ]
   },
@@ -1042,6 +1159,11 @@
         "안내문을 먼저 읽어야겠어요.",
         "",
         "Chắc tôi cần đọc thông báo trước."
+      ],
+      [
+        "공연을 준비하기 위해서 모두 일찍 모였어요.",
+        "",
+        "Mọi người tập trung sớm để chuẩn bị biểu diễn."
       ]
     ],
     "questions": [
@@ -1132,6 +1254,17 @@
           "위해서 일찍 왔어요."
         ],
         "explanation": "Mẫu -기 위해서. Nêu mục đích của hành động có chủ ý."
+      },
+      {
+        "type": "fill",
+        "prompt": "공연을 준비하기 ___ 모두 일찍 모였어요.",
+        "answer": "위해서",
+        "options": [
+          "는 대신에",
+          "가운데",
+          "만큼"
+        ],
+        "explanation": "-기 위해서 nêu mục đích chủ động của hành động tập trung."
       }
     ]
   },
@@ -1184,6 +1317,21 @@
         "커피를 마시는 대신에 물을 마셔요.",
         "",
         "Tôi uống nước thay vì uống cà phê."
+      ],
+      [
+        "버스를 타는 대신에 걸어서 갔어요.",
+        "",
+        "Tôi đi bộ thay vì đi xe buýt."
+      ],
+      [
+        "저는 커피 대신에 차를 마셔요.",
+        "",
+        "Tôi uống trà thay cho cà phê."
+      ],
+      [
+        "조용한 대신에 역에서 멀어요.",
+        "",
+        "Tuy yên tĩnh nhưng xa nhà ga."
       ]
     ],
     "questions": [
@@ -1274,6 +1422,17 @@
           "기분이 좋아져요."
         ],
         "explanation": "Mẫu -아/어지다. Diễn tả trạng thái thay đổi. 좋다 thành 좋아지다."
+      },
+      {
+        "type": "fill",
+        "prompt": "버스를 타는 ___ 걸어서 갔어요.",
+        "answer": "대신에",
+        "options": [
+          "가운데",
+          "탓이라",
+          "중이라"
+        ],
+        "explanation": "-는 대신에 chỉ hai phương án thay thế."
       }
     ]
   },
@@ -1326,6 +1485,11 @@
         "충분히 쉬어야 몸이 나아요.",
         "",
         "Phải nghỉ đủ thì cơ thể mới khỏe lại."
+      ],
+      [
+        "빨리 나으려면 충분히 쉬도록 하세요.",
+        "",
+        "Muốn sớm khỏe thì hãy nghỉ đủ."
       ]
     ],
     "questions": [
@@ -1416,6 +1580,17 @@
           "자도록 하세요."
         ],
         "explanation": "Mẫu -도록 하다. Dùng để hướng dẫn hoặc dặn thực hiện một việc."
+      },
+      {
+        "type": "fill",
+        "prompt": "빨리 나으려면 충분히 쉬도록 ___",
+        "answer": "하세요.",
+        "options": [
+          "보세요.",
+          "있어요.",
+          "했더니요."
+        ],
+        "explanation": "-도록 하세요 là lời hướng dẫn thực hiện một việc."
       }
     ]
   },
@@ -1468,6 +1643,11 @@
         "아침에 공원이 조용하더라고요.",
         "",
         "Tôi thấy buổi sáng công viên yên tĩnh."
+      ],
+      [
+        "아침 일찍 가 보니까 공원이 조용하더라고요.",
+        "",
+        "Đi sớm tôi mới thấy công viên yên tĩnh."
       ]
     ],
     "questions": [
@@ -1558,6 +1738,17 @@
           "보면 길에 익숙해져요."
         ],
         "explanation": "Mẫu -다 보면. Sau khi làm một việc nhiều lần hoặc liên tục sẽ có kết quả nào đó."
+      },
+      {
+        "type": "fill",
+        "prompt": "아침 일찍 가 보니까 공원이 조용하___",
+        "answer": "더라고요.",
+        "options": [
+          "도록 해요.",
+          "다고 하세요.",
+          "려다가요."
+        ],
+        "explanation": "-더라고요 kể phát hiện do chính mình quan sát."
       }
     ]
   },
@@ -1610,6 +1801,11 @@
         "친구가 그 영화를 꼭 보라고 했어요.",
         "",
         "Bạn tôi bảo nhất định nên xem phim đó."
+      ],
+      [
+        "친구가 안내문을 읽으라고 했어요.",
+        "",
+        "Bạn bảo tôi đọc thông báo."
       ]
     ],
     "questions": [
@@ -1700,6 +1896,17 @@
           "영화를 본다."
         ],
         "explanation": "Mẫu -는다/-ㄴ다/-다. Dạng trần thuật thường gặp trong văn viết trung tính. Động từ hiện tại dùng -는다 hoặc -ㄴ다."
+      },
+      {
+        "type": "fill",
+        "prompt": "친구가 안내문을 읽으___ 했어요.",
+        "answer": "라고",
+        "options": [
+          "자고",
+          "는다고",
+          "느라고"
+        ],
+        "explanation": "-(으)라고 하다 dẫn một lời yêu cầu."
       }
     ]
   }
