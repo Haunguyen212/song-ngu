@@ -4,7 +4,8 @@ import { markStudied } from "./plan.js";
 const DAY = 86400000;
 
 export async function mountReview(root, read, write) {
-  const sets = await Promise.all(["./hangul.json", "./sejong-1a-ch1.json", "./sejong-1a-ch2.json"].map(async path => {
+  const files = ["./hangul.json", "./sejong-1a-ch1.json", "./sejong-1a-ch2.json", "./sejong-1a-ch3.json"];
+  const sets = await Promise.all(files.map(async path => {
     const response = await fetch(path);
     if (!response.ok) throw new Error("Chưa tải được bộ thẻ bài học.");
     return response.json();

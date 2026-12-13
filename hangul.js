@@ -88,9 +88,11 @@ export async function mountHangul(root, read, write, course = {}) {
       card.append(review);
       root.append(card);
     }
-    if (!course.prefix) {
-      const final = button(`Kiểm tra cuối Cấp 0${read()?.attempts?.final?.length ? ` · Tốt nhất ${best("final")}%` : ""}`,
-        () => quiz("final", "Kiểm tra cuối Cấp 0", lessons, map));
+    const finalTitle = course.finalTitle ?? (!course.prefix ? "Kiểm tra cuối Cấp 0" : "");
+    if (finalTitle) {
+      const id = (course.prefix ?? "") + "final";
+      const final = button(`${finalTitle}${read()?.attempts?.[id]?.length ? ` · Tốt nhất ${best(id)}%` : ""}`,
+        () => quiz(id, finalTitle, lessons, map));
       final.disabled = !lessons.every(lesson => passed(lesson.id));
       root.append(final);
     }

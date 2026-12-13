@@ -1,0 +1,762 @@
+[
+  {
+    "title": "Nói ngày, giờ và lịch hẹn",
+    "page": 83,
+    "body": "Hỏi mấy giờ, nói giờ bắt đầu và đọc ngày trong tuần. Dùng số thuần Hàn cho giờ và số Hán Hàn cho phút.",
+    "grammar": [
+      [
+        "Thời điểm + 에",
+        "Gắn 에 liền sau mốc thời gian như 금요일에 hoặc 세 시에. Với 오늘, 어제 và 내일, thường nói trực tiếp mà bỏ 에."
+      ],
+      [
+        "Số giờ + 시, số phút + 분",
+        "Dùng số thuần Hàn cho giờ như 한 시, 두 시, 세 시, 네 시. Dùng số Hán Hàn cho phút như 십 분 (10), 이십 분 (20), 삼십 분 (30)."
+      ]
+    ],
+    "id": "s1a-7",
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "몇",
+        "myeot",
+        "mấy, bao nhiêu"
+      ],
+      [
+        "시",
+        "si",
+        "giờ trên đồng hồ"
+      ],
+      [
+        "분",
+        "bun",
+        "phút"
+      ],
+      [
+        "오전",
+        "ojeon",
+        "buổi sáng, a.m."
+      ],
+      [
+        "오후",
+        "ohu",
+        "buổi chiều, p.m."
+      ],
+      [
+        "시작하다",
+        "sijakada",
+        "bắt đầu"
+      ],
+      [
+        "월요일",
+        "woryoil",
+        "thứ Hai"
+      ],
+      [
+        "화요일",
+        "hwayoil",
+        "thứ Ba"
+      ],
+      [
+        "수요일",
+        "suyoil",
+        "thứ Tư"
+      ],
+      [
+        "목요일",
+        "mogyoil",
+        "thứ Năm"
+      ],
+      [
+        "금요일",
+        "geumyoil",
+        "thứ Sáu"
+      ],
+      [
+        "토요일",
+        "toyoil",
+        "thứ Bảy"
+      ],
+      [
+        "일요일",
+        "iryoil",
+        "Chủ nhật"
+      ]
+    ],
+    "examples": [
+      [
+        "수업은 오전 아홉 시에 시작해요.",
+        "sueobeun ojeon ahop sie sijakaeyo.",
+        "Lớp bắt đầu lúc 9 giờ sáng."
+      ],
+      [
+        "금요일에 친구를 만나요.",
+        "geumyoire chingureul mannayo.",
+        "Tôi gặp bạn vào thứ Sáu."
+      ],
+      [
+        "오후 두 시 십 분이에요.",
+        "ohu du si sip bunieyo.",
+        "Bây giờ là 2 giờ 10 phút chiều."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "수요일___ 친구를 만나요.",
+        "answer": "에",
+        "options": [
+          "에서",
+          "를",
+          "하고"
+        ],
+        "explanation": "에 đi sau ngày trong tuần để đánh dấu thời điểm."
+      },
+      {
+        "type": "fill",
+        "prompt": "Lớp bắt đầu lúc 3 giờ. Điền vào « 수업은 ___ 시에 시작해요 ».",
+        "answer": "세",
+        "options": [
+          "셋",
+          "삼",
+          "네"
+        ],
+        "explanation": "셋 đổi thành 세 trước 시."
+      },
+      {
+        "type": "choice",
+        "prompt": "Cụm nào chỉ 2 giờ 10 phút?",
+        "answer": "두 시 십 분",
+        "options": [
+          "둘 시 십 분",
+          "두 시 열 분",
+          "두 시 삼십 분"
+        ],
+        "explanation": "Giờ dùng 두, phút dùng 십."
+      },
+      {
+        "type": "choice",
+        "prompt": "목요일 là ngày nào?",
+        "answer": "thứ Năm",
+        "options": [
+          "thứ Ba",
+          "thứ Sáu",
+          "Chủ nhật"
+        ],
+        "explanation": "목요일 là thứ Năm."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe và chọn giờ bắt đầu.",
+        "answer": "9 giờ sáng",
+        "options": [
+          "9 giờ tối",
+          "7 giờ sáng",
+          "10 giờ sáng"
+        ],
+        "explanation": "오전 아홉 시 là 9 giờ sáng.",
+        "script": "수업은 오전 아홉 시에 시작해요."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi gặp bạn vào thứ Sáu »",
+        "answer": "금요일에 친구를 만나요.",
+        "options": [
+          "만나요.",
+          "금요일에",
+          "친구를"
+        ],
+        "explanation": "금요일에 đặt mốc thời gian, 친구를 là đối tượng của 만나요."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn cụm có nghĩa là 7 giờ tối.",
+        "answer": "오후 일곱 시",
+        "options": [
+          "오전 일곱 시",
+          "오후 두 시",
+          "오전 두 시"
+        ],
+        "explanation": "오후 là p.m. và 일곱 시 là 7 giờ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu nói « Hôm nay tôi gặp bạn ».",
+        "answer": "오늘 친구를 만나요.",
+        "options": [
+          "어제 친구를 만났어요.",
+          "내일 친구를 만나요.",
+          "월요일에 친구를 만나요."
+        ],
+        "explanation": "오늘 là hôm nay và thường đứng trực tiếp trước phần còn lại của câu."
+      }
+    ]
+  },
+  {
+    "title": "Nói về thời tiết và mùa",
+    "page": 91,
+    "body": "Mô tả trời nóng, lạnh, mưa hoặc có tuyết. Thử nói một câu về hôm nay và một câu về mùa bạn thích.",
+    "grammar": [
+      [
+        "안 + động từ hoặc tính từ",
+        "Đặt 안 cách trước vị từ để phủ định, như 안 추워요. Với cụm danh từ + 하다 thường đặt 안 trước 하다 như 운동 안 해요."
+      ],
+      [
+        "Bất quy tắc ㅂ",
+        "Một số thân có ㅂ đổi ㅂ thành 우 trước đuôi bắt đầu bằng nguyên âm. 덥다 → 더워요, 춥다 → 추워요. Một số từ giữ ㅂ như 입다 → 입어요. Hai ví dụ nóng và lạnh trong bài đều đổi ㅂ."
+      ]
+    ],
+    "id": "s1a-8",
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "날씨",
+        "nalssi",
+        "thời tiết"
+      ],
+      [
+        "봄",
+        "bom",
+        "mùa xuân"
+      ],
+      [
+        "여름",
+        "yeoreum",
+        "mùa hè"
+      ],
+      [
+        "가을",
+        "gaeul",
+        "mùa thu"
+      ],
+      [
+        "겨울",
+        "gyeoul",
+        "mùa đông"
+      ],
+      [
+        "덥다",
+        "deopda",
+        "nóng"
+      ],
+      [
+        "춥다",
+        "chupda",
+        "lạnh"
+      ],
+      [
+        "따뜻하다",
+        "ttatteutada",
+        "ấm"
+      ],
+      [
+        "비",
+        "bi",
+        "mưa"
+      ],
+      [
+        "눈",
+        "nun",
+        "tuyết"
+      ],
+      [
+        "바람",
+        "baram",
+        "gió"
+      ],
+      [
+        "시원하다",
+        "siwonhada",
+        "mát"
+      ]
+    ],
+    "examples": [
+      [
+        "오늘은 안 추워요.",
+        "oneureun an chuwoyo.",
+        "Hôm nay trời không lạnh."
+      ],
+      [
+        "여름에는 날씨가 더워요.",
+        "yeoreumeneun nalssiga deowoyo.",
+        "Vào mùa hè trời nóng."
+      ],
+      [
+        "지금 비가 와요.",
+        "jigeum biga wayo.",
+        "Bây giờ trời đang mưa."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "Câu « Hôm nay trời không lạnh ». 오늘은 ___ 추워요.",
+        "answer": "안",
+        "options": [
+          "에",
+          "가",
+          "하고"
+        ],
+        "explanation": "안 đặt trước 추워요 để phủ định."
+      },
+      {
+        "type": "choice",
+        "prompt": "Dạng lịch sự thông dụng của 덥다 là gì?",
+        "answer": "더워요",
+        "options": [
+          "덥어요",
+          "덥아요",
+          "더우아요"
+        ],
+        "explanation": "덥- đổi ㅂ thành 우 trước -어요, rồi thành 더워요."
+      },
+      {
+        "type": "choice",
+        "prompt": "Dạng lịch sự thông dụng của 춥다 là gì?",
+        "answer": "추워요",
+        "options": [
+          "춥어요",
+          "춥아요",
+          "추우아요"
+        ],
+        "explanation": "춥- đổi ㅂ thành 우 trước -어요, rồi thành 추워요."
+      },
+      {
+        "type": "choice",
+        "prompt": "가을 là mùa nào?",
+        "answer": "mùa thu",
+        "options": [
+          "mùa xuân",
+          "mùa hè",
+          "mùa đông"
+        ],
+        "explanation": "가을 là mùa thu."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe và chọn thời tiết.",
+        "answer": "trời đang mưa",
+        "options": [
+          "trời có tuyết",
+          "trời nóng",
+          "trời không lạnh"
+        ],
+        "explanation": "비가 와요 nghĩa là trời mưa.",
+        "script": "지금 비가 와요."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Hôm nay trời không lạnh »",
+        "answer": "오늘은 안 추워요.",
+        "options": [
+          "추워요.",
+          "오늘은",
+          "안"
+        ],
+        "explanation": "안 đứng ngay trước 추워요 để phủ định."
+      },
+      {
+        "type": "choice",
+        "prompt": "Từ nào nghĩa là tuyết?",
+        "answer": "눈",
+        "options": [
+          "비",
+          "바람",
+          "날씨"
+        ],
+        "explanation": "눈 trong chủ đề thời tiết nghĩa là tuyết."
+      },
+      {
+        "type": "choice",
+        "prompt": "Câu nào nói « Vào mùa hè trời nóng »?",
+        "answer": "여름에는 날씨가 더워요.",
+        "options": [
+          "겨울에는 날씨가 추워요.",
+          "여름에는 안 더워요.",
+          "지금 비가 와요."
+        ],
+        "explanation": "여름 là mùa hè. 더워요 là nóng."
+      }
+    ]
+  },
+  {
+    "title": "Kể về hoạt động cuối tuần",
+    "page": 99,
+    "body": "Nói đã làm gì và ở đâu. Bắt đầu bằng 어제 hoặc 지난 주말에 rồi chọn một hoạt động để kể.",
+    "grammar": [
+      [
+        "N에서",
+        "Gắn 에서 sau địa điểm diễn ra hành động như 공원에서 산책해요. Trong 집에 있어요, 에 chỉ vị trí hiện diện. Trong 집에서 쉬어요, 에서 chỉ nơi nghỉ ngơi."
+      ],
+      [
+        "-았어요 / -었어요",
+        "Dùng cho việc đã xảy ra. Thân có nguyên âm ㅏ hoặc ㅗ thường dùng -았어요. Các nguyên âm còn lại thường dùng -었어요. Với 하다 dùng 했어요. Ví dụ 만나다 → 만났어요, 먹다 → 먹었어요, 보다 → 봤어요."
+      ]
+    ],
+    "id": "s1a-9",
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "주말",
+        "jumal",
+        "cuối tuần"
+      ],
+      [
+        "지난 주말",
+        "jinan jumal",
+        "cuối tuần trước"
+      ],
+      [
+        "어제",
+        "eoje",
+        "hôm qua"
+      ],
+      [
+        "공원",
+        "gongwon",
+        "công viên"
+      ],
+      [
+        "집",
+        "jip",
+        "nhà"
+      ],
+      [
+        "도서관",
+        "doseogwan",
+        "thư viện"
+      ],
+      [
+        "산책하다",
+        "sanchaekada",
+        "đi dạo"
+      ],
+      [
+        "운동하다",
+        "undonghada",
+        "tập thể dục"
+      ],
+      [
+        "쉬다",
+        "swida",
+        "nghỉ ngơi"
+      ],
+      [
+        "만나다",
+        "mannada",
+        "gặp"
+      ],
+      [
+        "먹다",
+        "meokda",
+        "ăn"
+      ],
+      [
+        "영화를 보다",
+        "yeonghwareul boda",
+        "xem phim"
+      ]
+    ],
+    "examples": [
+      [
+        "어제 공원에서 운동했어요.",
+        "eoje gongwoneseo undonghaesseoyo.",
+        "Hôm qua tôi tập thể dục ở công viên."
+      ],
+      [
+        "지난 주말에 집에서 쉬었어요.",
+        "jinan jumare jibeseo swieosseoyo.",
+        "Cuối tuần trước tôi nghỉ ở nhà."
+      ],
+      [
+        "도서관에서 친구를 만났어요.",
+        "doseogwaneseo chingureul mannasseoyo.",
+        "Tôi đã gặp bạn ở thư viện."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "도서관___ 책을 읽었어요.",
+        "answer": "에서",
+        "options": [
+          "에",
+          "를",
+          "하고"
+        ],
+        "explanation": "에서 chỉ nơi hành động đọc sách diễn ra."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn dạng quá khứ của 먹다.",
+        "answer": "먹었어요",
+        "options": [
+          "먹았어요",
+          "먹어요",
+          "먹해요"
+        ],
+        "explanation": "Thân 먹- dùng -었어요 trong quá khứ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn dạng quá khứ của 운동하다.",
+        "answer": "운동했어요",
+        "options": [
+          "운동해요",
+          "운동하았어요",
+          "운동였어요"
+        ],
+        "explanation": "하다 đổi thành 했어요 trong quá khứ."
+      },
+      {
+        "type": "choice",
+        "prompt": "지난 주말 nghĩa là gì?",
+        "answer": "cuối tuần trước",
+        "options": [
+          "cuối tuần sau",
+          "hôm nay",
+          "mùa đông"
+        ],
+        "explanation": "지난 chỉ thời gian đã qua."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe và chọn nơi người nói nghỉ.",
+        "answer": "ở nhà",
+        "options": [
+          "ở thư viện",
+          "ở công viên",
+          "ở rạp chiếu phim"
+        ],
+        "explanation": "집에서 nghĩa là ở nhà trong câu này.",
+        "script": "지난 주말에 집에서 쉬었어요."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Hôm qua tôi tập thể dục ở công viên »",
+        "answer": "어제 공원에서 운동했어요.",
+        "options": [
+          "운동했어요.",
+          "공원에서",
+          "어제"
+        ],
+        "explanation": "어제 nêu thời gian, 공원에서 nêu nơi tập thể dục."
+      },
+      {
+        "type": "choice",
+        "prompt": "Câu nào có nghĩa « Tôi đã xem phim »?",
+        "answer": "영화를 봤어요.",
+        "options": [
+          "영화를 봐요.",
+          "책을 읽었어요.",
+          "영화를 보고 싶어요."
+        ],
+        "explanation": "봤어요 là dạng quá khứ của 보다."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn câu mô tả nơi diễn ra việc gặp bạn.",
+        "answer": "도서관에서 친구를 만났어요.",
+        "options": [
+          "도서관에 있어요.",
+          "공원에 가요.",
+          "친구는 학생이에요."
+        ],
+        "explanation": "도서관에서 chỉ nơi gặp bạn."
+      }
+    ]
+  },
+  {
+    "title": "Rủ bạn và hẹn kế hoạch",
+    "page": 107,
+    "body": "Nói mình muốn làm gì và rủ người nghe cùng làm. Tập đặt một câu hỏi về giờ hoặc nơi gặp.",
+    "grammar": [
+      [
+        "-고 싶어요",
+        "Gắn -고 싶어요 sau thân động từ để nói điều mình muốn làm, như 가고 싶어요. Có thể dùng câu hỏi để hỏi mong muốn của người nghe, như 어디에 가고 싶어요?"
+      ],
+      [
+        "-(으)ㄹ까요?",
+        "Dùng để hỏi ý kiến hoặc rủ cùng làm. Sau nguyên âm thêm -ㄹ까요? như 가다 → 갈까요? Sau phụ âm khác ㄹ thêm -을까요? như 먹다 → 먹을까요? Với thân đã kết thúc bằng ㄹ, giữ ㄹ và thêm -까요? như 만들다 → 만들까요?"
+      ]
+    ],
+    "id": "s1a-10",
+    "chapter": 3,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "같이",
+        "gachi",
+        "cùng nhau"
+      ],
+      [
+        "이번 주말",
+        "ibeon jumal",
+        "cuối tuần này"
+      ],
+      [
+        "다음 주말",
+        "daeum jumal",
+        "cuối tuần tới"
+      ],
+      [
+        "놀이공원",
+        "norigongwon",
+        "công viên giải trí"
+      ],
+      [
+        "영화관",
+        "yeonghwagwan",
+        "rạp chiếu phim"
+      ],
+      [
+        "카페",
+        "kape",
+        "quán cà phê"
+      ],
+      [
+        "약속",
+        "yaksok",
+        "cuộc hẹn, lời hứa"
+      ],
+      [
+        "만나다",
+        "mannada",
+        "gặp"
+      ],
+      [
+        "가다",
+        "gada",
+        "đi"
+      ],
+      [
+        "보다",
+        "boda",
+        "xem"
+      ],
+      [
+        "어디",
+        "eodi",
+        "ở đâu"
+      ],
+      [
+        "언제",
+        "eonje",
+        "khi nào"
+      ]
+    ],
+    "examples": [
+      [
+        "이번 주말에 영화를 보고 싶어요.",
+        "ibeon jumare yeonghwareul bogo sipeoyo.",
+        "Cuối tuần này tôi muốn xem phim."
+      ],
+      [
+        "같이 카페에 갈까요?",
+        "gachi kapee galkkayo?",
+        "Cùng đi quán cà phê nhé?"
+      ],
+      [
+        "몇 시에 만날까요?",
+        "myeot sie mannalkkayo?",
+        "Mình gặp lúc mấy giờ nhỉ?"
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "Tôi muốn xem phim. 영화를 ___ 싶어요.",
+        "answer": "보고",
+        "options": [
+          "봐고",
+          "봤고",
+          "볼고"
+        ],
+        "explanation": "Gắn -고 trực tiếp vào thân 보-."
+      },
+      {
+        "type": "choice",
+        "prompt": "Câu nào rủ người nghe cùng đi quán cà phê?",
+        "answer": "같이 카페에 갈까요?",
+        "options": [
+          "카페에 갔어요.",
+          "카페에 있어요.",
+          "카페가 커요."
+        ],
+        "explanation": "갈까요? trong ngữ cảnh này là lời rủ."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chọn dạng hỏi ý kiến của 먹다.",
+        "answer": "먹을까요?",
+        "options": [
+          "먹ㄹ까요?",
+          "먹어요까요?",
+          "먹었까요?"
+        ],
+        "explanation": "Thân 먹- kết thúc bằng phụ âm ㄱ, nên ghép với -을까요 để hỏi ý kiến."
+      },
+      {
+        "type": "choice",
+        "prompt": "다음 주말 nghĩa là gì?",
+        "answer": "cuối tuần tới",
+        "options": [
+          "cuối tuần trước",
+          "mùa xuân",
+          "chiều hôm qua"
+        ],
+        "explanation": "다음 chỉ lượt hoặc thời gian tiếp theo."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe và chọn việc người nói muốn làm.",
+        "answer": "xem phim",
+        "options": [
+          "đi chợ",
+          "đọc sách",
+          "uống sữa"
+        ],
+        "explanation": "영화를 보고 싶어요 nghĩa là muốn xem phim.",
+        "script": "이번 주말에 영화를 보고 싶어요."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Mình gặp lúc mấy giờ nhỉ? »",
+        "answer": "몇 시에 만날까요?",
+        "options": [
+          "만날까요?",
+          "몇 시에"
+        ],
+        "explanation": "몇 시에 hỏi thời điểm. 만날까요? dùng để hỏi ý kiến về việc gặp."
+      },
+      {
+        "type": "choice",
+        "prompt": "Câu nào hỏi nơi người nghe muốn đi?",
+        "answer": "어디에 가고 싶어요?",
+        "options": [
+          "언제 만날까요?",
+          "몇 시에 시작해요?",
+          "무엇을 먹었어요?"
+        ],
+        "explanation": "어디에 hỏi nơi đến. 가고 싶어요 hỏi muốn đi."
+      },
+      {
+        "type": "choice",
+        "prompt": "Cụm nào có nghĩa « Cùng làm nhé? » khi dùng 만들다?",
+        "answer": "같이 만들까요?",
+        "options": [
+          "같이 만들을까요?",
+          "같이 만들었어요.",
+          "같이 만들어요까요?"
+        ],
+        "explanation": "Thân 만들- đã có ㄹ cuối nên nối -까요?."
+      }
+    ]
+  }
+]

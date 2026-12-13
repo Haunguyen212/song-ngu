@@ -1,11 +1,12 @@
 const CACHE_PREFIX = "song-ngu:" + self.registration.scope + ":";
-const CACHE_NAME = CACHE_PREFIX + "1.6.0";
+const CACHE_NAME = CACHE_PREFIX + "1.7.0";
 const FILES = [
   "./index.html", "./app.css", "./app.js", "./storage.js", "./offline.js", "./speech.js",
   "./manifest.json", "./roadmap.json", "./icon-192.png", "./icon-512.png",
   "./hangul.js", "./hangul.json", "./review.js", "./plan.js",
   "./widget-guide.html", "./SongNgu-Widget.js", "./topik.js",
-  "./topik-sample.json", "./topik-template.json", "./sejong-1a-ch1.json", "./sejong-1a-ch2.json"
+  "./topik-sample.json", "./topik-template.json", "./sejong-1a-ch1.json", "./sejong-1a-ch2.json",
+  "./sejong-1a-ch3.json"
 ];
 const URLS = new Set(FILES.map(path => new URL(path, self.registration.scope).href));
 

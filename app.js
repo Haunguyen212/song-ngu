@@ -316,8 +316,11 @@ async function initializeStorage() {
     }
     try {
       refreshSejong = await mountHangul(get("sejong"), () => settings, updateSettings, {
-        files: ["./sejong-1a-ch1.json", "./sejong-1a-ch2.json"], title: "Sơ cấp 1 · Sejong Korean 1A",
-        chapters: ["Chương 1 · Giới thiệu, số điện thoại và vị trí", "Chương 2 · Hoạt động và mua sắm"],
+        files: ["./sejong-1a-ch1.json", "./sejong-1a-ch2.json", "./sejong-1a-ch3.json"],
+        title: "Sơ cấp 1 · Sejong Korean 1A",
+        chapters: ["Chương 1 · Giới thiệu, số điện thoại và vị trí", "Chương 2 · Hoạt động và mua sắm",
+          "Chương 3 · Thời gian, thời tiết và cuối tuần"],
+        finalTitle: "Kiểm tra cuối quyển 1A",
         prefix: "s1a-"
       });
     } catch {

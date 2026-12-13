@@ -69,8 +69,8 @@ export function parseBackup(text) {
   const exportedAt = new Date(backup.exportedAt).toISOString();
   if (backup.schemaVersion === 1) return { theme, exportedAt };
   const { passMark, unlocked, attempts } = backup.data.settings;
-  const lessonId = /^(?:h(?:[1-9]|1[0-2])|s1a-[1-6])$/;
-  const resultId = /^(?:h(?:[1-9]|1[0-2])|s1a-[1-6]|chapter-[1-3]|s1a-chapter-[12]|final)$/;
+  const lessonId = /^(?:h(?:[1-9]|1[0-2])|s1a-(?:[1-9]|10))$/;
+  const resultId = /^(?:h(?:[1-9]|1[0-2])|s1a-(?:[1-9]|10)|(?:s1a-)?(?:chapter-[1-3]|final))$/;
   const valid = [50, 60, 70, 80, 90, 100].includes(passMark)
     && Array.isArray(unlocked) && unlocked.every(id => typeof id === "string" && lessonId.test(id))
     && attempts && typeof attempts === "object" && !Array.isArray(attempts)
@@ -90,14 +90,14 @@ export function parseBackup(text) {
   if (backup.schemaVersion === 2) return progress;
   const { notes, schedule } = backup.data.settings;
   const noteId = /^n-[0-9a-f-]{36}$/;
-  const cardId = /^(?:h(?:[1-9]|1[0-2])|s1a-[1-6])-(?:[0-9]|1[0-3])$/;
+  const cardId = /^(?:h(?:[1-9]|1[0-2])|s1a-(?:[1-9]|10))-(?:[0-9]|1[0-3])$/;
   const isRecord = value => value && typeof value === "object" && !Array.isArray(value);
   const validNotes = isRecord(notes) && Object.keys(notes).length <= 300
     && Object.entries(notes).every(([id, note]) => noteId.test(id) && isRecord(note)
       && typeof note.front === "string" && note.front.trim() && note.front.length <= 80
       && typeof note.back === "string" && note.back.trim() && note.back.length <= 500
       && (note.pinned === undefined || typeof note.pinned === "boolean"));
-  const validSchedule = isRecord(schedule) && Object.keys(schedule).length <= 506
+  const validSchedule = isRecord(schedule) && Object.keys(schedule).length <= 560
     && Object.entries(schedule).every(([id, item]) =>
       (cardId.test(id) || (noteId.test(id) && Object.hasOwn(notes, id)))
       && isRecord(item) && Number.isInteger(item.days) && item.days >= 0 && item.days <= 180
