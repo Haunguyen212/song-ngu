@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cài widget và nhắc học · Song Ngữ</title>
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+<main class="frame">
+<a class="text-link" href="./index.html#review">← Song Ngữ</a>
+<h1>Cài widget và nhắc học</h1>
+<section class="card sources">
+<h2>Widget Scriptable</h2>
+<ol>
+  <li>Cài <a href="https://apps.apple.com/app/scriptable/id1405459188">Scriptable</a> rồi mở app một lần. Bật iCloud Drive nếu bạn muốn lưu file theo hướng dẫn này.</li>
+  <li>Mở <a href="./SongNgu-Widget.js">mã SongNgu-Widget.js</a> trong Safari, chọn và sao chép toàn bộ. Trong Scriptable, nhấn +, dán mã và đặt tên <strong>Song Ngữ Widget</strong>.</li>
+  <li>Trong Song Ngữ, vào <strong>Ôn tập → Widget iPhone</strong>, chọn một nguồn rồi chạm <strong>Xuất cho widget</strong>. Trong bảng chia sẻ, chọn <strong>Lưu vào Tệp → iCloud Drive → Scriptable</strong>. Giữ tên <strong>song-ngu-widget.json</strong>. Nếu file đã có, chọn thay thế. Nếu mở bảng tải xuống, di chuyển file từ Tải về vào thư mục đó.</li>
+  <li>Mở script trong Scriptable rồi nhấn chạy để xem thử. Nếu chưa thấy thẻ, kiểm tra tên file và đợi iCloud tải xuống.</li>
+  <li>Nhấn giữ màn hình chính, chọn <strong>Sửa → Thêm tiện ích → Scriptable</strong>. Chọn cỡ nhỏ hoặc vừa. Nhấn giữ widget, chọn <strong>Sửa tiện ích</strong> rồi chọn script <strong>Song Ngữ Widget</strong>. Trên màn hình khóa, nhấn giữ, chọn <strong>Tùy chỉnh → Màn hình khóa → Thêm tiện ích</strong>, chọn ô Scriptable hình chữ nhật và gán cùng script.</li>
+</ol>
+<p>Với nguồn ghi chú, nếu có mục được ghim thì widget chỉ lấy các mục đã ghim. Xuất lại file sau khi đổi nguồn hoặc sửa nội dung. Widget lấy mục theo khung 6 giờ. iOS quyết định lúc tiện ích được làm mới nên thay đổi có thể xuất hiện muộn. Ô màn hình khóa có thể cho người khác nhìn thấy chữ.</p>
+<p>File JSON qua iCloud Drive là cách mặc định và cập nhật bằng một lần xuất lại. Dán JSON vào script có thể dùng khi không có iCloud nhưng phải sửa mã mỗi lần. Đồng bộ tự động qua dịch vụ lưu trữ cần thêm tài khoản và cấu hình truy cập dữ liệu. <a href="https://scriptable.app/docs/reference/listwidget/">API widget của Scriptable</a></p>
+</section>
+<section id="shortcut" class="card sources">
+<h2>Nhắc học qua Phím tắt</h2>
+<ol>
+  <li>Trong Song Ngữ, vào <strong>Lịch học</strong>, chọn ngày, giờ và số phút báo trước rồi lưu. Mục <strong>Nhắc khi app đã đóng</strong> ghi ngày và giờ để nhập ở bước dưới.</li>
+  <li>Mở <strong>Phím tắt → Tự động hóa → + → Thời gian trong ngày</strong>. Đặt giờ cần nhắc, chọn <strong>Hàng tuần</strong> và tích đúng các ngày app hiển thị.</li>
+  <li>Chọn <strong>Chạy ngay lập tức</strong>. Nếu giao diện hiển thị <strong>Hỏi trước khi chạy</strong>, tắt lựa chọn đó. Chọn <strong>Tự động hóa trống</strong> hoặc <strong>Thêm tác vụ</strong>.</li>
+  <li>Tìm tác vụ <strong>Hiển thị thông báo</strong> và nhập lời nhắc như <strong>Đến giờ học tiếng Hàn với Song Ngữ</strong>. Nếu bạn muốn mở đường dẫn, tạo thêm tác vụ <strong>Mở URL</strong> với địa chỉ Song Ngữ. iOS có thể yêu cầu mở khóa để hiện trang.</li>
+  <li>Chạm <strong>Xong</strong>. Nếu muốn vừa báo trước vừa báo đúng giờ, tạo hai tự động hóa theo hai giờ app hiển thị. Buổi học ngay sau nửa đêm có thể cần đặt báo trước vào ngày hôm trước.</li>
+</ol>
+<p>Để thử, đặt một giờ cách hiện tại vài phút rồi khóa màn hình. Sau khi nhận thông báo, sửa về lịch thật. Khi đổi lịch trong Song Ngữ, chỉnh giờ và ngày trong Phím tắt tương ứng. <a href="https://support.apple.com/guide/shortcuts/apd932ff833f/ios">Các điều kiện kích hoạt của Apple</a></p>
+</section>
+</main>
+</body>
+</html>

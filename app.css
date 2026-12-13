@@ -71,6 +71,9 @@ select { border: 1px solid var(--line); background: var(--paper); color: var(--i
 .tabs { position: sticky; bottom: 0; background: var(--card); border-top: 1px solid var(--line); padding: 5px 0 calc(5px + env(safe-area-inset-bottom)); }
 .tab-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
 #note-front, #note-back { width: 100%; padding: .65rem; font: inherit; background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 9px; }
+#plan-time { font: inherit; min-height: 44px; }
+#plan-days label { min-width: 44px; min-height: 44px; display: flex; align-items: center; gap: 4px; }
+fieldset { border: 1px solid var(--line); border-radius: 9px; }
 .tabs a { display: grid; place-items: center; text-decoration: none; color: var(--muted); min-height: 50px; border-radius: 10px; font-size: .8rem; font-weight: 650; text-align: center; }
 .tabs a span { font-size: 1.12rem; line-height: 1.15; }
 .tabs a[aria-current] { background: var(--wash); color: var(--ink); }

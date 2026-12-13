@@ -34,6 +34,11 @@
       </div>
       <div class="overview">
         <article class="card">
+          <h2>Lịch học</h2>
+          <p id="home-reminder" role="status" hidden></p>
+          <a href="#plan" class="text-link">Xem lịch học →</a>
+        </article>
+        <article class="card">
           <h2>Học ngoại tuyến</h2>
           <p id="offline-status" class="muted" role="status">Đang kiểm tra bộ nhớ ngoại tuyến…</p>
           <button id="offline-button" class="secondary" type="button">Kiểm tra tải ngoại tuyến</button>
@@ -89,6 +94,7 @@
           <input id="note-front" maxlength="80" required>
           <label for="note-back">Mặt sau · Nghĩa hoặc ghi chú</label>
           <textarea id="note-back" maxlength="500" rows="3" required></textarea>
+          <label><input id="note-pin" type="checkbox"> Ghim lên widget</label>
           <div class="actions">
             <button id="note-save" type="submit" disabled>Lưu ghi chú</button>
             <button id="note-clear" class="secondary" type="button" hidden>Ghi chú mới</button>
@@ -96,6 +102,43 @@
           </div>
         </form>
         <ul id="review-notes"></ul>
+      </article>
+      <article class="card sources">
+        <h2>Widget iPhone</h2>
+        <label for="widget-source">Nguồn thẻ</label>
+        <select id="widget-source">
+          <option value="notes">Từ tôi tự thêm</option>
+          <option value="due">Từ đang học hôm nay</option>
+          <option value="wrong">Từ hay sai</option>
+        </select>
+        <button id="widget-export" type="button" disabled>Xuất cho widget</button>
+        <p id="widget-status" role="status"></p>
+        <a class="text-link" href="./widget-guide.html">Cài và cập nhật widget →</a>
+      </article>
+    </section>
+    <section id="plan" data-page hidden>
+      <h1 tabindex="-1">Lịch học</h1>
+      <p id="plan-streak" class="muted"></p>
+      <p id="plan-summary"></p>
+      <form id="plan-form" class="card sources">
+        <fieldset>
+          <legend>Ngày học</legend>
+          <div id="plan-days" class="actions"></div>
+        </fieldset>
+        <label for="plan-time">Giờ học</label>
+        <input id="plan-time" type="time" required>
+        <label for="plan-lead">Nhắc trước</label>
+        <select id="plan-lead">
+          <option value="0">Đúng giờ</option><option value="5">5 phút</option>
+          <option value="10">10 phút</option><option value="15">15 phút</option><option value="30">30 phút</option>
+        </select>
+        <div><button id="plan-save" type="submit" disabled>Lưu lịch</button></div>
+        <p id="plan-status" role="status"></p>
+      </form>
+      <article class="card sources">
+        <h2>Nhắc khi app đã đóng</h2>
+        <p id="plan-shortcut"></p>
+        <a class="text-link" href="./widget-guide.html#shortcut">Tạo thông báo trong Phím tắt →</a>
       </article>
     </section>
     <section id="settings" data-page hidden>
@@ -142,7 +185,7 @@
         </article>
         <article class="card">
           <h2>Kiểm tra phiên bản</h2>
-          <p class="muted" id="version">Ôn tập và ghi chú · 1.2.0</p>
+          <p class="muted" id="version">Lịch học và widget · 1.3.0</p>
           <button id="update" class="secondary" type="button">Kiểm tra cập nhật</button>
         </article>
         <article class="card">

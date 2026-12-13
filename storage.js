@@ -38,7 +38,7 @@ export function saveSettings(db, settings) {
 export function makeBackup(settings) {
   return {
     format: "song-ngu-backup",
-    schemaVersion: 3,
+    schemaVersion: 4,
     exportedAt: new Date().toISOString(),
     data: { settings: {
       theme: settings.theme,
@@ -46,14 +46,16 @@ export function makeBackup(settings) {
       unlocked: settings.unlocked ?? [],
       attempts: settings.attempts ?? {},
       notes: settings.notes ?? {},
-      schedule: settings.schedule ?? {}
+      schedule: settings.schedule ?? {},
+      plan: settings.plan ?? { days: [], time: "19:00", lead: 10 },
+      studyDays: settings.studyDays ?? []
     } }
   };
 }
 
 export function parseBackup(text) {
   const backup = JSON.parse(text);
-  if (backup?.format !== "song-ngu-backup" || ![1, 2, 3].includes(backup.schemaVersion)) {
+  if (backup?.format !== "song-ngu-backup" || ![1, 2, 3, 4].includes(backup.schemaVersion)) {
     throw new Error("Định dạng hoặc phiên bản bản sao lưu chưa được hỗ trợ.");
   }
 
@@ -92,12 +94,24 @@ export function parseBackup(text) {
   const validNotes = isRecord(notes) && Object.keys(notes).length <= 300
     && Object.entries(notes).every(([id, note]) => noteId.test(id) && isRecord(note)
       && typeof note.front === "string" && note.front.trim() && note.front.length <= 80
-      && typeof note.back === "string" && note.back.trim() && note.back.length <= 500);
+      && typeof note.back === "string" && note.back.trim() && note.back.length <= 500
+      && (note.pinned === undefined || typeof note.pinned === "boolean"));
   const validSchedule = isRecord(schedule) && Object.keys(schedule).length <= 432
     && Object.entries(schedule).every(([id, item]) =>
       (cardId.test(id) || (noteId.test(id) && Object.hasOwn(notes, id)))
       && isRecord(item) && Number.isInteger(item.days) && item.days >= 0 && item.days <= 180
       && Number.isSafeInteger(item.due) && item.due >= 0);
   if (!validNotes || !validSchedule) throw new Error("Bản sao có ghi chú hoặc lịch ôn không hợp lệ.");
-  return { ...progress, notes, schedule };
+  const review = { ...progress, notes, schedule };
+  if (backup.schemaVersion === 3) return review;
+  const { plan, studyDays } = backup.data.settings;
+  const validPlan = isRecord(plan) && Array.isArray(plan.days) && plan.days.length <= 7
+    && new Set(plan.days).size === plan.days.length
+    && plan.days.every(day => Number.isInteger(day) && day >= 0 && day <= 6)
+    && typeof plan.time === "string" && /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(plan.time)
+    && [0, 5, 10, 15, 30].includes(plan.lead)
+    && Array.isArray(studyDays) && studyDays.length <= 366
+    && studyDays.every(day => typeof day === "string" && /^\d{4}-\d{2}-\d{2}$/.test(day));
+  if (!validPlan) throw new Error("Bản sao có lịch học không hợp lệ.");
+  return { ...review, plan, studyDays };
 }

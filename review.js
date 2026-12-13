@@ -1,4 +1,5 @@
 import { playKorean } from "./speech.js";
+import { markStudied } from "./plan.js";
 
 const DAY = 86400000;
 
@@ -24,9 +25,55 @@ export async function mountReview(root, read, write) {
     ];
   }
 
+  const isDue = card => (schedule()[card.id]?.due ?? 0) <= Date.now();
+  get("widget-export").disabled = false;
+  get("widget-export").onclick = async () => {
+    const source = get("widget-source").value;
+    const available = cards();
+    let selected;
+    if (source === "notes") {
+      selected = available.filter(card => notes()[card.id])
+        .sort((a, b) => Number(Boolean(notes()[b.id].pinned)) - Number(Boolean(notes()[a.id].pinned)));
+    } else if (source === "wrong") {
+      const wrong = Object.values(read().attempts ?? {}).flat().flatMap(attempt => attempt.wrong);
+      const counts = new Map();
+      for (const item of wrong) counts.set(item.explanation, (counts.get(item.explanation) ?? 0) + 1);
+      selected = [...counts].sort((a, b) => b[1] - a[1]).map(([explanation]) => {
+        const [front, ...back] = explanation.split(" → ");
+        return { front, back: back.join(" → ") };
+      });
+    } else {
+      selected = available.filter(isDue);
+    }
+    const pinned = source === "notes" ? selected.filter(card => notes()[card.id].pinned) : [];
+    if (pinned.length) selected = pinned;
+    const status = get("widget-status");
+    if (!selected.length) { status.textContent = "Nguồn này chưa có thẻ. Hãy chọn nguồn khác."; return; }
+    const items = selected.slice(0, 60).map(({ front, back }) => ({ front, back }));
+    const file = new File([JSON.stringify({ format: "song-ngu-widget", version: 1, source, items }, null, 2)],
+      "song-ngu-widget.json", { type: "application/json" });
+    try {
+      if (matchMedia("(pointer: coarse)").matches && navigator.canShare?.({ files: [file] })) {
+        await navigator.share({ files: [file] });
+      } else {
+        const url = URL.createObjectURL(file);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = file.name;
+        root.append(link);
+        link.click();
+        link.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 60_000);
+      }
+      status.textContent = "Lưu song-ngu-widget.json trong iCloud Drive → Scriptable.";
+    } catch (error) {
+      if (error.name !== "AbortError") status.textContent = "Không xuất được file. Hãy thử lại.";
+    }
+  };
+
   function render() {
     const available = cards();
-    const due = available.filter(card => (schedule()[card.id]?.due ?? 0) <= Date.now());
+    const due = available.filter(isDue);
     due.sort((a, b) => (schedule()[a.id]?.due ?? 0) - (schedule()[b.id]?.due ?? 0));
     const card = due[0];
     get("review-total").textContent = `${due.length} thẻ đến hạn · ${available.length} thẻ trong bộ`;
@@ -55,7 +102,10 @@ export async function mountReview(root, read, write) {
             : rate === "good" ? Math.max(2, previous * 2) : Math.max(4, previous * 3);
           const delay = days === 0 ? 10 * 60000 : Math.min(days, 180) * DAY;
           try {
-            await write(state => ({ schedule: { ...state.schedule, [card.id]: { days: Math.min(days, 180), due: Date.now() + delay } } }));
+            await write(state => ({
+              schedule: { ...state.schedule, [card.id]: { days: Math.min(days, 180), due: Date.now() + delay } },
+              studyDays: markStudied(state)
+            }));
             showing = false;
             render();
             notice(days === 0 ? "Sẽ gặp lại thẻ sau 10 phút." : `Sẽ gặp lại thẻ sau ${Math.min(days, 180)} ngày.`);
@@ -79,6 +129,7 @@ export async function mountReview(root, read, write) {
         get("note-id").value = id;
         get("note-front").value = note.front;
         get("note-back").value = note.back;
+        get("note-pin").checked = note.pinned === true;
         get("note-clear").hidden = false;
         get("note-delete").hidden = false;
         get("note-front").focus();
@@ -101,6 +152,7 @@ export async function mountReview(root, read, write) {
     event.preventDefault();
     const front = get("note-front").value.trim();
     const back = get("note-back").value.trim();
+    const pinned = get("note-pin").checked;
     if (!front || !back) { notice("Điền cả hai mặt thẻ."); return; }
     const existing = get("note-id").value;
     if (!existing && Object.keys(notes()).length >= 300) { notice("Bộ ghi chú đã đạt giới hạn 300 mục."); return; }
@@ -108,7 +160,7 @@ export async function mountReview(root, read, write) {
     const version = revision;
     get("note-save").disabled = true;
     try {
-      await write(state => ({ notes: { ...state.notes, [id]: { front, back } } }));
+      await write(state => ({ notes: { ...state.notes, [id]: { front, back, pinned } } }));
       if (version === revision) reset();
       showing = false;
       render();
@@ -143,8 +195,11 @@ export async function mountReview(root, read, write) {
     }
   };
   render();
-  return () => {
-    showing = false;
-    render();
+  return {
+    refresh: () => {
+      showing = false;
+      render();
+    },
+    countDue: () => cards().filter(isDue).length
   };
 }

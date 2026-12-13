@@ -3,6 +3,7 @@ import { hasOfflineSupport, startOffline, checkCache, hasUpdate, activateUpdate,
 import { playKorean } from "./speech.js";
 import { mountHangul } from "./hangul.js";
 import { mountReview } from "./review.js";
+import { mountPlan } from "./plan.js";
 
 const get = id => document.getElementById(id);
 const pages = [...document.querySelectorAll("[data-page]")];
@@ -12,6 +13,8 @@ let db;
 let settings;
 let refreshHangul;
 let refreshReview;
+let refreshPlan;
+let countDue;
 let pendingSave = Promise.resolve();
 let pendingImport;
 let fileRead = 0;
@@ -21,6 +24,7 @@ function showPage(moveFocus = false) {
   const id = location.hash.slice(1);
   const current = pages.find(page => page.id === id) ?? pages[0];
   if (current.id === "review") refreshReview?.();
+  refreshPlan?.();
   for (const page of pages) page.hidden = page !== current;
   for (const tab of tabs) {
     if (tab.hash === "#" + current.id) tab.setAttribute("aria-current", "page");
@@ -89,6 +93,7 @@ function updateSettings(changes) {
     renderSettings();
     refreshHangul?.();
     if (location.hash !== "#review") refreshReview?.();
+    refreshPlan?.(true);
   });
   pendingSave = save.catch(() => {});
   return save;
@@ -285,14 +290,22 @@ async function initializeStorage() {
       get("hangul").textContent = "Chưa mở được bài Hangul. Hãy kết nối mạng và mở lại ứng dụng.";
     }
     try {
-      refreshReview = await mountReview(get("review"), () => settings, updateSettings);
+      const review = await mountReview(get("review"), () => settings, updateSettings);
+      refreshReview = review.refresh;
+      countDue = review.countDue;
       get("note-save").disabled = false;
       document.addEventListener("visibilitychange", () => {
-        if (!document.hidden && location.hash === "#review") refreshReview();
+        if (!document.hidden) {
+          if (location.hash === "#review") refreshReview();
+          refreshPlan?.();
+        }
       });
     } catch {
       get("review-empty").textContent = "Chưa mở được bộ thẻ. Hãy kết nối mạng và mở lại ứng dụng.";
     }
+    refreshPlan = mountPlan(get("plan"), () => settings, updateSettings, countDue);
+    get("plan-save").disabled = false;
+    setInterval(() => refreshPlan?.(), 60000);
   } catch {
     get("backup-summary").textContent = "Chưa mở được bộ nhớ trên thiết bị. Hãy đóng rồi mở lại Song Ngữ.";
   }
