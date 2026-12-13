@@ -7,6 +7,12 @@ import { mountPlan } from "./plan.js";
 import { mountTopik } from "./topik.js";
 
 const get = id => document.getElementById(id);
+const systemDark = matchMedia("(prefers-color-scheme: dark)");
+const browserTheme = document.querySelector('meta[name="theme-color"]');
+function updateBrowserTheme() {
+  const theme = settings?.theme ?? "system";
+  browserTheme.content = theme === "dark" || (theme === "system" && systemDark.matches) ? "#000000" : "#f7f6ef";
+}
 const pages = [...document.querySelectorAll("[data-page]")];
 const tabs = [...document.querySelectorAll("nav a")];
 const dateFormat = new Intl.DateTimeFormat("vi-VN", { dateStyle: "medium", timeStyle: "short" });
@@ -77,6 +83,7 @@ async function loadRoadmap() {
 
 function renderSettings() {
   document.documentElement.dataset.theme = settings.theme;
+  updateBrowserTheme();
   get("theme").value = settings.theme;
   get("pass-mark").value = settings.passMark ?? 70;
   const flags = settings.flags ?? [];
@@ -354,6 +361,8 @@ async function initializeStorage() {
 }
 
 loadRoadmap();
+updateBrowserTheme();
+systemDark.addEventListener("change", updateBrowserTheme);
 initializeStorage();
 describeStorage();
 if (hasOfflineSupport()) {

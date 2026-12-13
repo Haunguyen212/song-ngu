@@ -1,6 +1,8 @@
-# Song Ngữ 1.7.0 · Sơ cấp 1, chương 3
+# Song Ngữ 1.7.1 · Sơ cấp 1, chương 3
 
 Bốn bài về ngày giờ, thời tiết, chuyện cuối tuần và hẹn kế hoạch. Có 49 mục từ và cách dùng, 8 điểm ngữ pháp, 12 ví dụ tự soạn và 9 câu kiểm tra mỗi bài. Bài tổng kết chương mở sau khi đạt bài 7–10. Bài kiểm tra cuối quyển 1A mở sau khi đạt đủ 10 bài của quyển, với một câu chọn từ mỗi bài.
+
+Chế độ tối dùng nền đen, thẻ xám than và chữ sáng. Chế độ theo thiết bị dùng cùng bảng màu khi iPhone bật giao diện tối.
 
 - Bài 7, trang 83. Mốc thời gian với 에 và cách dùng số thuần Hàn cho giờ, số Hán Hàn cho phút.
 - Bài 8, trang 91. Thời tiết, phủ định 안 và bất quy tắc ㅂ.
@@ -15,5 +17,5 @@ Bốn bài về ngày giờ, thời tiết, chuyện cuối tuần và hẹn k�
 ## Tệp bàn giao
 
 - Mới trong song-ngu-web/ gồm sejong-1a-ch3.json và LUOT-6C.md.
-- Sửa gồm app.js, hangul.js, index.html, review.js, storage.js và sw.js.
+- Sửa gồm app.css, app.js, hangul.js, index.html, review.js, storage.js và sw.js.
 - ZIP gồm toàn bộ thư mục phát hành.
