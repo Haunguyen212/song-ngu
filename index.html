@@ -62,6 +62,7 @@
       <h1 tabindex="-1">Lộ trình</h1>
       <p class="intro">Bắt đầu với bảng chữ cái và cách đọc tiếng Hàn.</p>
       <div id="hangul" class="stack" aria-label="Bài học Hangul"></div>
+      <div id="sejong" class="stack" aria-label="Bài học Sơ cấp 1"></div>
       <div class="stack" id="levels"></div>
       <article class="card sources">
         <h2>Tài liệu chính thống</h2>
@@ -205,7 +206,7 @@
         </article>
         <article class="card">
           <h2>Kiểm tra phiên bản</h2>
-          <p class="muted" id="version">Luyện TOPIK · 1.4.0</p>
+          <p class="muted" id="version">Sơ cấp 1 · 1.5.0</p>
           <button id="update" class="secondary" type="button">Kiểm tra cập nhật</button>
         </article>
         <article class="card">
@@ -215,6 +216,12 @@
           <p id="speech-status" class="muted" role="status"></p>
         </article>
       </div>
+      <article class="card sources">
+        <h2>Nghi vấn nội dung</h2>
+        <p class="muted" id="flag-count">Chưa có nội dung được đánh dấu.</p>
+        <ul id="flag-list"></ul>
+        <button id="export-flags" type="button" disabled>Xuất danh sách nghi vấn</button>
+      </article>
     </section>
     <p id="notice" class="notice" role="status" aria-live="polite" hidden></p>
   </main>

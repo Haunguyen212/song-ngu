@@ -4,9 +4,12 @@ import { markStudied } from "./plan.js";
 const DAY = 86400000;
 
 export async function mountReview(root, read, write) {
-  const response = await fetch("./hangul.json");
-  if (!response.ok) throw new Error("Chưa tải được thẻ Hangul.");
-  const lessons = await response.json();
+  const sets = await Promise.all(["./hangul.json", "./sejong-1a-ch1.json"].map(async path => {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error("Chưa tải được bộ thẻ bài học.");
+    return response.json();
+  }));
+  const lessons = sets.flat();
   const get = id => root.querySelector("#" + id);
   let showing = false;
   let revision = 0;
@@ -19,7 +22,7 @@ export async function mountReview(root, read, write) {
       ...lessons.filter(lesson => read().attempts?.[lesson.id]?.length).flatMap(lesson =>
         lesson.cards.map(([front, reading, meaning], index) => ({
           id: `${lesson.id}-${index}`, front, back: `${reading} · ${meaning}`,
-          audio: lesson.reference === "pronunciation" || lesson.id === "h12" ? front : reading
+          audio: ["pronunciation", "sejong"].includes(lesson.reference) || lesson.id === "h12" ? front : reading
         }))),
       ...Object.entries(notes()).map(([id, note]) => ({ id, front: note.front, back: note.back }))
     ];
@@ -37,7 +40,10 @@ export async function mountReview(root, read, write) {
     } else if (source === "wrong") {
       const wrong = Object.values(read().attempts ?? {}).flat().flatMap(attempt => attempt.wrong);
       const counts = new Map();
-      for (const item of wrong) counts.set(item.explanation, (counts.get(item.explanation) ?? 0) + 1);
+      for (const item of wrong) {
+        const key = item.explanation.includes(" → ") ? item.explanation : `${item.prompt} → ${item.explanation}`;
+        counts.set(key, (counts.get(key) ?? 0) + 1);
+      }
       selected = [...counts].sort((a, b) => b[1] - a[1]).map(([explanation]) => {
         const [front, ...back] = explanation.split(" → ");
         return { front, back: back.join(" → ") };

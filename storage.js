@@ -38,7 +38,7 @@ export function saveSettings(db, settings) {
 export function makeBackup(settings) {
   return {
     format: "song-ngu-backup",
-    schemaVersion: 4,
+    schemaVersion: 5,
     exportedAt: new Date().toISOString(),
     data: { settings: {
       theme: settings.theme,
@@ -48,14 +48,15 @@ export function makeBackup(settings) {
       notes: settings.notes ?? {},
       schedule: settings.schedule ?? {},
       plan: settings.plan ?? { days: [], time: "19:00", lead: 10 },
-      studyDays: settings.studyDays ?? []
+      studyDays: settings.studyDays ?? [],
+      flags: settings.flags ?? []
     } }
   };
 }
 
 export function parseBackup(text) {
   const backup = JSON.parse(text);
-  if (backup?.format !== "song-ngu-backup" || ![1, 2, 3, 4].includes(backup.schemaVersion)) {
+  if (backup?.format !== "song-ngu-backup" || ![1, 2, 3, 4, 5].includes(backup.schemaVersion)) {
     throw new Error("Định dạng hoặc phiên bản bản sao lưu chưa được hỗ trợ.");
   }
 
@@ -68,8 +69,8 @@ export function parseBackup(text) {
   const exportedAt = new Date(backup.exportedAt).toISOString();
   if (backup.schemaVersion === 1) return { theme, exportedAt };
   const { passMark, unlocked, attempts } = backup.data.settings;
-  const lessonId = /^h(?:[1-9]|1[0-2])$/;
-  const resultId = /^(?:h(?:[1-9]|1[0-2])|chapter-[1-3]|final)$/;
+  const lessonId = /^(?:h(?:[1-9]|1[0-2])|s1a-[1-3])$/;
+  const resultId = /^(?:h(?:[1-9]|1[0-2])|s1a-[1-3]|chapter-[1-3]|s1a-chapter-1|final)$/;
   const valid = [50, 60, 70, 80, 90, 100].includes(passMark)
     && Array.isArray(unlocked) && unlocked.every(id => typeof id === "string" && lessonId.test(id))
     && attempts && typeof attempts === "object" && !Array.isArray(attempts)
@@ -89,14 +90,14 @@ export function parseBackup(text) {
   if (backup.schemaVersion === 2) return progress;
   const { notes, schedule } = backup.data.settings;
   const noteId = /^n-[0-9a-f-]{36}$/;
-  const cardId = /^h(?:[1-9]|1[0-2])-(?:[0-9]|10)$/;
+  const cardId = /^(?:h(?:[1-9]|1[0-2])|s1a-[1-3])-(?:[0-9]|1[0-3])$/;
   const isRecord = value => value && typeof value === "object" && !Array.isArray(value);
   const validNotes = isRecord(notes) && Object.keys(notes).length <= 300
     && Object.entries(notes).every(([id, note]) => noteId.test(id) && isRecord(note)
       && typeof note.front === "string" && note.front.trim() && note.front.length <= 80
       && typeof note.back === "string" && note.back.trim() && note.back.length <= 500
       && (note.pinned === undefined || typeof note.pinned === "boolean"));
-  const validSchedule = isRecord(schedule) && Object.keys(schedule).length <= 432
+  const validSchedule = isRecord(schedule) && Object.keys(schedule).length <= 470
     && Object.entries(schedule).every(([id, item]) =>
       (cardId.test(id) || (noteId.test(id) && Object.hasOwn(notes, id)))
       && isRecord(item) && Number.isInteger(item.days) && item.days >= 0 && item.days <= 180
@@ -113,5 +114,11 @@ export function parseBackup(text) {
     && Array.isArray(studyDays) && studyDays.length <= 366
     && studyDays.every(day => typeof day === "string" && /^\d{4}-\d{2}-\d{2}$/.test(day));
   if (!validPlan) throw new Error("Bản sao có lịch học không hợp lệ.");
-  return { ...review, plan, studyDays };
+  const activity = { ...review, plan, studyDays };
+  if (backup.schemaVersion === 4) return activity;
+  const flags = backup.data.settings.flags;
+  if (!Array.isArray(flags) || flags.length > 200 || !flags.every(flag => isRecord(flag)
+      && ["item", "context", "lesson", "at"].every(key => typeof flag[key] === "string" && flag[key].length <= 500)
+      && Number.isFinite(Date.parse(flag.at)))) throw new Error("Bản sao có mục nghi vấn không hợp lệ.");
+  return { ...activity, flags };
 }

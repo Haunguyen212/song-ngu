@@ -2,7 +2,8 @@ import { playKorean } from "./speech.js";
 
 const sources = {
   letters: "https://www.korean.go.kr/eng_hangeul/principle/001.html",
-  pronunciation: "https://www.korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002"
+  pronunciation: "https://www.korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002",
+  sejong: "https://nuri.iksi.or.kr/front/cms/contents/layout2/learningsejong/detail.do?csCmsMastrSeq=15203&menuSn=649"
 };
 
 function element(tag, text, className) {
@@ -28,12 +29,11 @@ function shuffled(values) {
   return result;
 }
 
-export async function mountHangul(root, read, write) {
-  const response = await fetch("./hangul.json");
-  if (!response.ok) throw new Error("Thiếu dữ liệu Hangul");
+export async function mountHangul(root, read, write, course = {}) {
+  const response = await fetch(course.file ?? "./hangul.json");
+  if (!response.ok) throw new Error("Thiếu dữ liệu bài học");
   const lessons = await response.json();
-  const chapters = ["Đọc chữ cơ bản", "Ghép chữ và âm cuối", "Đọc thành tiếng"];
-  const theme = root.parentElement;
+  const chapters = course.chapters ?? ["Đọc chữ cơ bản", "Ghép chữ và âm cuối", "Đọc thành tiếng"];
   let selected;
 
   const best = id => Math.max(0, ...(read()?.attempts?.[id] ?? []).map(attempt => attempt.score));
@@ -43,13 +43,13 @@ export async function mountHangul(root, read, write) {
   function focus(node) {
     node.tabIndex = -1;
     node.focus({ preventScroll: true });
-    theme.scrollIntoView({ block: "start" });
+    node.scrollIntoView({ block: "start" });
   }
 
   function map() {
     selected = undefined;
     root.replaceChildren();
-    const heading = element("h2", "Cấp 0 · Hangul");
+    const heading = element("h2", course.title ?? "Cấp 0 · Hangul");
     root.append(heading);
     const done = lessons.filter(lesson => passed(lesson.id)).length;
     root.append(element("p", `${done} / ${lessons.length} bài đạt · ${Math.round(done / lessons.length * 100)}%`, "muted"));
@@ -68,7 +68,7 @@ export async function mountHangul(root, read, write) {
         if (!open) row.append(button("Mở thủ công", async event => {
           event.currentTarget.disabled = true;
           try {
-            await write({ unlocked: [...new Set([...(read().unlocked ?? []), lesson.id])] });
+            await write(state => ({ unlocked: [...new Set([...(state.unlocked ?? []), lesson.id])] }));
             map();
             focus(headingForMap());
           } catch {
@@ -78,17 +78,19 @@ export async function mountHangul(root, read, write) {
         }));
         card.append(row);
       }
-      const id = "chapter-" + (index + 1);
+      const id = (course.prefix ?? "") + "chapter-" + (index + 1);
       const review = button(`Tổng kết chương${read()?.attempts?.[id]?.length ? ` · Tốt nhất ${best(id)}%` : ""}`, () =>
         quiz(id, "Tổng kết · " + name, subset, map));
       review.disabled = !subset.every(lesson => passed(lesson.id));
       card.append(review);
       root.append(card);
     }
-    const final = button(`Kiểm tra cuối Cấp 0${read()?.attempts?.final?.length ? ` · Tốt nhất ${best("final")}%` : ""}`,
-      () => quiz("final", "Kiểm tra cuối Cấp 0", lessons, map));
-    final.disabled = !lessons.every(lesson => passed(lesson.id));
-    root.append(final);
+    if (!course.prefix) {
+      const final = button(`Kiểm tra cuối Cấp 0${read()?.attempts?.final?.length ? ` · Tốt nhất ${best("final")}%` : ""}`,
+        () => quiz("final", "Kiểm tra cuối Cấp 0", lessons, map));
+      final.disabled = !lessons.every(lesson => passed(lesson.id));
+      root.append(final);
+    }
   }
 
   function headingForMap() {
@@ -99,7 +101,8 @@ export async function mountHangul(root, read, write) {
     selected = lesson.id;
     const heading = element("h2", lesson.title);
     const pronunciation = lesson.reference === "pronunciation";
-    const source = element("a", "Viện Quốc ngữ Quốc gia Hàn Quốc");
+    const sejong = lesson.reference === "sejong";
+    const source = element("a", sejong ? `Sejong Korean 1A · Bài ${lessons.indexOf(lesson) + 1}, trang ${lesson.page}` : "Viện Quốc ngữ Quốc gia Hàn Quốc");
     source.href = sources[lesson.reference];
     source.target = "_blank";
     source.rel = "noopener noreferrer";
@@ -109,19 +112,47 @@ export async function mountHangul(root, read, write) {
     status.setAttribute("role", "status");
     root.replaceChildren(button("← Danh sách bài", () => { map(); focus(headingForMap()); }), heading,
       element("p", lesson.body), references, status);
-    for (const [written, reading, meaning] of lesson.cards) {
+    function addCard([written, reading, meaning], vocabulary) {
       const card = element("article", "", "card hangul-card");
       const term = element("strong", written, "hangul-letter");
       term.lang = "ko";
       const info = element("span", pronunciation ? `[${reading}] · ${meaning}` : `${reading} · ${meaning}`);
-      const sample = pronunciation ? written : reading;
+      const sample = pronunciation || sejong || lesson.id === "h12" ? written : reading;
       const listen = button("Nghe", async () => {
         status.textContent = "";
         try { await playKorean({ text: sample }); }
         catch { status.textContent = "Chưa phát được giọng Hàn trên thiết bị này."; }
       });
       card.append(term, info, listen);
+      if (sejong) {
+        const actions = element("div", "", "actions lesson-card-actions");
+        if (vocabulary) {
+          const lookup = element("a", "우리말샘 ↗");
+          lookup.href = "https://opendict.korean.go.kr/search/searchResult?query=" + encodeURIComponent(written);
+          lookup.target = "_blank";
+          lookup.rel = "noopener noreferrer";
+          const naver = element("a", "Naver ↗");
+          naver.href = "https://korean.dict.naver.com/koendict/#/search?query=" + encodeURIComponent(written);
+          naver.target = "_blank";
+          naver.rel = "noopener noreferrer";
+          actions.append(lookup, naver);
+        }
+        actions.append(flagContent(written, `${reading} · ${meaning}`, lesson.title));
+        card.append(actions);
+      }
       root.append(card);
+    }
+    if (sejong) root.append(element("h3", "Từ vựng"));
+    lesson.cards.forEach(card => addCard(card, true));
+    if (sejong) {
+      root.append(element("h3", "Ngữ pháp"));
+      for (const [pattern, explanation] of lesson.grammar) {
+        const card = element("article", "", "card");
+        card.append(element("h4", pattern), element("p", explanation));
+        root.append(card);
+      }
+      root.append(element("h3", "Ví dụ tự soạn"));
+      lesson.examples.forEach(card => addCard(card, false));
     }
     const history = read().attempts?.[lesson.id] ?? [];
     if (history.length) {
@@ -139,8 +170,35 @@ export async function mountHangul(root, read, write) {
     focus(heading);
   }
 
+  function flagContent(item, context, lesson) {
+    return button("Báo nội dung nghi sai", async event => {
+      const control = event.currentTarget;
+      control.disabled = true;
+      try {
+        await write(state => ({ flags: [...(state.flags ?? []).slice(-199), {
+          item, context, lesson, at: new Date().toISOString()
+        }] }));
+        control.textContent = "Đã lưu vào Nghi vấn";
+      } catch {
+        control.textContent = "Thử lưu nghi vấn lại";
+        control.disabled = false;
+      }
+    });
+  }
+
   function questionBank(subset) {
     return subset.flatMap(lesson => {
+      if (lesson.questions) {
+        const [first, second] = shuffled(lesson.cards).slice(0, 2);
+        return [...lesson.questions.map(q => ({ ...q, lesson: lesson.title,
+          choices: q.type === "order" ? [] : shuffled([q.answer, ...q.options])
+        })), {
+          type: "match", lesson: lesson.title,
+          prompt: `Ghép nghĩa theo thứ tự ${first[0]}, ${second[0]}`,
+          answer: `${first[2]} | ${second[2]}`, options: [first[2], second[2]],
+          explanation: `${first[0]} nghĩa là ${first[2]}. ${second[0]} nghĩa là ${second[2]}.`
+        }];
+      }
       const pronunciation = lesson.reference === "pronunciation";
       const meaningQuiz = lesson.id === "h12";
       const column = meaningQuiz ? 2 : 1;
@@ -164,7 +222,7 @@ export async function mountHangul(root, read, write) {
   function quiz(id, title, subset, back) {
     selected = id;
     const pool = questionBank(subset);
-    const questions = subset.length === 1
+    const questions = subset.length === 1 && subset[0].questions ? shuffled(pool) : subset.length === 1
       ? [...shuffled(pool.slice(0, pool.length / 2)).slice(0, 5), ...shuffled(pool.slice(pool.length / 2)).slice(0, 5)]
       : subset.flatMap(lesson => shuffled(questionBank([lesson])).slice(0, subset.length > 4 ? 1 : 3));
     const answers = [];
@@ -179,17 +237,45 @@ export async function mountHangul(root, read, write) {
       card.append(element("p", `Câu ${answers.length + 1} / ${questions.length}`), element("h3", question.prompt));
       const feedback = element("p", "", "muted");
       feedback.setAttribute("role", "status");
-      const choices = question.choices.map(choice => button(choice, () => {
-        choices.forEach(item => { item.disabled = true; });
+      const list = element("div", "", "hangul-options");
+      function submit(choice) {
+        list.querySelectorAll("button").forEach(item => { item.disabled = true; });
         answers.push({ ...question, chosen: choice });
         feedback.textContent = (choice === question.answer ? "Chính xác. " : `Đáp án đúng là ${question.answer}. `) + question.explanation;
         const next = button(answers.length === questions.length ? "Xem kết quả" : "Câu tiếp theo", render);
         card.append(next);
         next.focus();
-      }));
-      const list = element("div", "", "hangul-options");
-      list.append(...choices);
+      }
+      if (question.type === "order" || question.type === "match") {
+        const selection = element("p", "Chạm từng mục theo thứ tự.");
+        const chosen = [];
+        const options = shuffled(question.options).map(option => button(option, event => {
+          chosen.push(option);
+          selection.textContent = chosen.join(" · ");
+          event.currentTarget.disabled = true;
+          check.disabled = chosen.length !== question.options.length;
+        }));
+        const check = button("Kiểm tra", () => submit(chosen.join(question.type === "match" ? " | " : " ")));
+        check.disabled = true;
+        list.append(selection, ...options, button("Xếp lại", () => {
+          chosen.length = 0;
+          selection.textContent = "Chạm từng mục theo thứ tự.";
+          options.forEach(item => { item.disabled = false; });
+          check.disabled = true;
+        }), check);
+      } else {
+        list.append(...question.choices.map(choice => button(choice, () => submit(choice))));
+      }
+      if (question.script) {
+        const playback = element("p", "", "muted");
+        playback.setAttribute("role", "status");
+        card.append(button("Nghe câu hỏi", async () => {
+          try { await playKorean({ text: question.script }); }
+          catch { playback.textContent = `Giọng Hàn chưa sẵn sàng. Lời thoại · ${question.script}`; }
+        }), playback);
+      }
       card.append(list, feedback);
+      if (question.lesson) card.append(flagContent(question.prompt, question.explanation, question.lesson));
       root.replaceChildren(button("← Thoát bài kiểm tra", back), heading, card);
       focus(heading);
     }
@@ -211,8 +297,9 @@ export async function mountHangul(root, read, write) {
       const attempt = { score, at: new Date().toISOString(), wrong };
       async function save() {
         try {
-          const attempts = read().attempts ?? {};
-          await write({ attempts: { ...attempts, [id]: [...(attempts[id] ?? []).slice(-19), attempt] } });
+          await write(state => ({
+            attempts: { ...state.attempts, [id]: [...(state.attempts?.[id] ?? []).slice(-19), attempt] }
+          }));
           saved.textContent = "Đã lưu kết quả.";
         } catch {
           saved.replaceChildren(button("Chưa lưu được · Thử lại", save));

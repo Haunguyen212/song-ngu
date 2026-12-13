@@ -13,6 +13,7 @@ const dateFormat = new Intl.DateTimeFormat("vi-VN", { dateStyle: "medium", timeS
 let db;
 let settings;
 let refreshHangul;
+let refreshSejong;
 let refreshReview;
 let refreshPlan;
 let refreshTopik;
@@ -52,7 +53,7 @@ async function loadRoadmap() {
     const response = await fetch("./roadmap.json");
     if (!response.ok) throw new Error("Không tải được lộ trình.");
     const { levels } = await response.json();
-    list.replaceChildren(...levels.filter(level => level.id !== "hangul").map(level => {
+    list.replaceChildren(...levels.filter(level => !["hangul", "beginner"].includes(level.id)).map(level => {
       const article = document.createElement("article");
       article.className = "card level";
       const number = document.createElement("span");
@@ -78,6 +79,14 @@ function renderSettings() {
   document.documentElement.dataset.theme = settings.theme;
   get("theme").value = settings.theme;
   get("pass-mark").value = settings.passMark ?? 70;
+  const flags = settings.flags ?? [];
+  get("flag-count").textContent = flags.length ? `${flags.length} mục đã đánh dấu.` : "Chưa có nội dung được đánh dấu.";
+  get("export-flags").disabled = !flags.length;
+  get("flag-list").replaceChildren(...flags.slice(-5).reverse().map(flag => {
+    const item = document.createElement("li");
+    item.textContent = `${flag.lesson} · ${flag.item}`;
+    return item;
+  }));
   const summary = get("backup-summary");
   if (!settings.lastBackupAt) {
     summary.textContent = "Chưa có thông tin sao lưu trên thiết bị này.";
@@ -95,6 +104,7 @@ function updateSettings(changes) {
     settings = next;
     renderSettings();
     refreshHangul?.();
+    refreshSejong?.();
     if (location.hash !== "#review") refreshReview?.();
     refreshPlan?.(true);
   });
@@ -178,6 +188,18 @@ get("update").onclick = async () => {
   } catch {
     notify("Chưa kiểm tra được bản cập nhật. Hãy thử lại khi có mạng.");
   }
+};
+
+get("export-flags").onclick = () => {
+  const file = new Blob([JSON.stringify(settings.flags ?? [], null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(file);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "song-ngu-nghi-van.json";
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60_000);
 };
 
 get("theme").onchange = async event => {
@@ -291,6 +313,14 @@ async function initializeStorage() {
       refreshHangul = await mountHangul(get("hangul"), () => settings, updateSettings);
     } catch {
       get("hangul").textContent = "Chưa mở được bài Hangul. Hãy kết nối mạng và mở lại ứng dụng.";
+    }
+    try {
+      refreshSejong = await mountHangul(get("sejong"), () => settings, updateSettings, {
+        file: "./sejong-1a-ch1.json", title: "Sơ cấp 1 · Sejong Korean 1A",
+        chapters: ["Chương 1 · Giới thiệu, số điện thoại và vị trí"], prefix: "s1a-"
+      });
+    } catch {
+      get("sejong").textContent = "Chưa mở được bài Sơ cấp 1. Hãy kết nối mạng và mở lại ứng dụng.";
     }
     try {
       const review = await mountReview(get("review"), () => settings, updateSettings);

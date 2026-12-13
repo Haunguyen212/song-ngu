@@ -1,0 +1,573 @@
+[
+  {
+    "title": "Chào hỏi và tự giới thiệu",
+    "page": 35,
+    "body": "Chào người mới gặp, giới thiệu tên, quốc tịch và nghề nghiệp. Hãy nói chậm từng cụm, rồi thử thay tên và nghề bằng thông tin của bạn.",
+    "grammar": [
+      [
+        "N이에요 / N예요",
+        "Gắn liền sau danh từ để nói ai hoặc cái gì là gì, ở mức lịch sự thân thiện. Có phụ âm cuối dùng 이에요 như 학생이에요. Kết thúc bằng nguyên âm dùng 예요 như 의사예요. Chú ý viết 예요 với ㅖ."
+      ],
+      [
+        "N은 / N는",
+        "Đánh dấu chủ đề đang nói. Sau phụ âm cuối dùng 은, như 이름은. Sau nguyên âm dùng 는, như 저는. Trong câu giới thiệu, 저는 đặt chủ đề là bản thân."
+      ]
+    ],
+    "id": "s1a-1",
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "안녕하세요",
+        "annyeonghaseyo",
+        "xin chào"
+      ],
+      [
+        "저",
+        "jeo",
+        "tôi (khiêm nhường)"
+      ],
+      [
+        "이름",
+        "ireum",
+        "tên"
+      ],
+      [
+        "나라",
+        "nara",
+        "quốc gia"
+      ],
+      [
+        "한국",
+        "Hanguk",
+        "Hàn Quốc"
+      ],
+      [
+        "베트남",
+        "Beteunam",
+        "Việt Nam"
+      ],
+      [
+        "사람",
+        "saram",
+        "người"
+      ],
+      [
+        "직업",
+        "jigeop",
+        "nghề nghiệp"
+      ],
+      [
+        "학생",
+        "haksaeng",
+        "học sinh, sinh viên"
+      ],
+      [
+        "선생님",
+        "seonsaengnim",
+        "giáo viên"
+      ],
+      [
+        "회사원",
+        "hoesawon",
+        "nhân viên công ty"
+      ]
+    ],
+    "examples": [
+      [
+        "저는 베트남 사람이에요.",
+        "jeoneun Beteunam saramieyo.",
+        "Tôi là người Việt Nam."
+      ],
+      [
+        "저는 회사원이에요.",
+        "jeoneun hoesawonieyo.",
+        "Tôi là nhân viên công ty."
+      ],
+      [
+        "제 이름은 지수예요.",
+        "je ireumeun Jisu-yeyo.",
+        "Tên tôi là Jisu."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "저는 학생___.",
+        "answer": "이에요",
+        "options": [
+          "예요",
+          "은",
+          "는"
+        ],
+        "explanation": "학생 có 받침 ㅇ nên gắn 이에요."
+      },
+      {
+        "type": "fill",
+        "prompt": "저는 지수___.",
+        "answer": "예요",
+        "options": [
+          "이에요",
+          "은",
+          "는"
+        ],
+        "explanation": "지수 kết thúc bằng nguyên âm ㅜ nên gắn 예요."
+      },
+      {
+        "type": "fill",
+        "prompt": "제 이름___ 지수예요.",
+        "answer": "은",
+        "options": [
+          "는",
+          "예요",
+          "이에요"
+        ],
+        "explanation": "이름 có 받침 ㅁ nên chọn 은."
+      },
+      {
+        "type": "fill",
+        "prompt": "저___ 회사원이에요.",
+        "answer": "는",
+        "options": [
+          "은",
+          "이에요",
+          "예요"
+        ],
+        "explanation": "저 kết thúc bằng nguyên âm nên chọn 는."
+      },
+      {
+        "type": "choice",
+        "prompt": "Từ nào có nghĩa là nhân viên công ty?",
+        "answer": "회사원",
+        "options": [
+          "학생",
+          "나라",
+          "이름"
+        ],
+        "explanation": "회사원 chỉ người làm việc ở công ty."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe rồi chọn nghề được nhắc đến.",
+        "answer": "선생님",
+        "options": [
+          "학생",
+          "회사원",
+          "사람"
+        ],
+        "explanation": "선생님 có nghĩa là giáo viên.",
+        "script": "저는 선생님이에요."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Tôi là người Việt Nam »",
+        "answer": "저는 베트남 사람이에요.",
+        "options": [
+          "사람이에요.",
+          "저는",
+          "베트남"
+        ],
+        "explanation": "저는 đứng đầu, tiếp theo là 베트남 사람이에요."
+      },
+      {
+        "type": "choice",
+        "prompt": "Câu nào dùng để chào lịch sự?",
+        "answer": "안녕하세요.",
+        "options": [
+          "학생이에요.",
+          "저는 회사원이에요.",
+          "제 이름은 지수예요."
+        ],
+        "explanation": "안녕하세요 là lời chào lịch sự phổ biến."
+      }
+    ]
+  },
+  {
+    "title": "Hỏi và nói số điện thoại",
+    "page": 43,
+    "body": "Dùng số Hán Hàn để đọc từng chữ số. Trong số điện thoại, đọc 0 là 공. Luyện với các chữ số mẫu, rồi thử đọc số của mình thành từng nhóm.",
+    "grammar": [
+      [
+        "N이 / N가",
+        "Đánh dấu chủ ngữ. Sau phụ âm cuối dùng 이 như 이름이. Sau nguyên âm dùng 가 như 전화번호가. Trong câu hỏi, 전화번호가 뭐예요? là hỏi số điện thoại là gì."
+      ],
+      [
+        "N이 / N가 아니에요",
+        "Dùng để phủ định danh từ. Chọn 이 hoặc 가 theo âm cuối của danh từ bị phủ định. Viết cách trước 아니에요 và chú ý chính tả 아니에요."
+      ]
+    ],
+    "id": "s1a-2",
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "전화번호",
+        "jeonhwabeonho",
+        "số điện thoại"
+      ],
+      [
+        "번호",
+        "beonho",
+        "số hiệu"
+      ],
+      [
+        "뭐",
+        "mwo",
+        "gì"
+      ],
+      [
+        "공",
+        "gong",
+        "số 0 trong số điện thoại"
+      ],
+      [
+        "일",
+        "il",
+        "số 1"
+      ],
+      [
+        "이",
+        "i",
+        "số 2"
+      ],
+      [
+        "삼",
+        "sam",
+        "số 3"
+      ],
+      [
+        "사",
+        "sa",
+        "số 4"
+      ],
+      [
+        "오",
+        "o",
+        "số 5"
+      ],
+      [
+        "육",
+        "yuk",
+        "số 6"
+      ],
+      [
+        "칠",
+        "chil",
+        "số 7"
+      ],
+      [
+        "팔",
+        "pal",
+        "số 8"
+      ],
+      [
+        "구",
+        "gu",
+        "số 9"
+      ],
+      [
+        "의사",
+        "uisa",
+        "bác sĩ"
+      ]
+    ],
+    "examples": [
+      [
+        "전화번호가 뭐예요?",
+        "jeonhwabeonhoga mwoyeyo?",
+        "Số điện thoại là gì?"
+      ],
+      [
+        "제 이름이 아니에요.",
+        "je ireumi anieyo.",
+        "Đó không phải tên của tôi."
+      ],
+      [
+        "저는 의사가 아니에요.",
+        "jeoneun uisaga anieyo.",
+        "Tôi không phải bác sĩ."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "전화번호___ 뭐예요?",
+        "answer": "가",
+        "options": [
+          "이",
+          "은",
+          "이에요"
+        ],
+        "explanation": "번호 kết thúc bằng nguyên âm nên dùng 가 để đánh dấu chủ ngữ."
+      },
+      {
+        "type": "fill",
+        "prompt": "제 이름___ 아니에요.",
+        "answer": "이",
+        "options": [
+          "가",
+          "는",
+          "예요"
+        ],
+        "explanation": "이름 có 받침 ㅁ nên chọn 이."
+      },
+      {
+        "type": "fill",
+        "prompt": "저는 의사___ 아니에요.",
+        "answer": "가",
+        "options": [
+          "이",
+          "은",
+          "이에요"
+        ],
+        "explanation": "의사 không có 받침 nên chọn 가."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chính tả nào đúng?",
+        "answer": "아니에요",
+        "options": [
+          "아니예요",
+          "아니어요",
+          "아니이요"
+        ],
+        "explanation": "Dạng lịch sự thân thiện của 아니다 là 아니에요."
+      },
+      {
+        "type": "choice",
+        "prompt": "Đọc nhóm 506 trong số điện thoại thế nào?",
+        "answer": "오공육",
+        "options": [
+          "오육공",
+          "공오육",
+          "육공오"
+        ],
+        "explanation": "Đọc lần lượt 오, 공, 육."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe và chọn nhóm số.",
+        "answer": "728",
+        "options": [
+          "782",
+          "208",
+          "278"
+        ],
+        "explanation": "칠, 이, 팔 lần lượt là 7, 2, 8.",
+        "script": "칠 이 팔"
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Số điện thoại là gì? »",
+        "answer": "전화번호가 뭐예요?",
+        "options": [
+          "뭐예요?",
+          "전화번호가"
+        ],
+        "explanation": "전화번호가 nêu chủ ngữ, 뭐예요? hỏi đó là gì."
+      },
+      {
+        "type": "choice",
+        "prompt": "전화번호 nghĩa là gì?",
+        "answer": "số điện thoại",
+        "options": [
+          "tên",
+          "quốc gia",
+          "nghề nghiệp"
+        ],
+        "explanation": "전화번호 là số điện thoại."
+      }
+    ]
+  },
+  {
+    "title": "Đồ vật ở đâu?",
+    "page": 51,
+    "body": "Gọi tên đồ vật, chỉ đồ vật theo vị trí và mô tả đồ vật có mặt ở đâu. Nhìn quanh phòng và luyện với đồ dùng thật.",
+    "grammar": [
+      [
+        "이 / 그 / 저 + N",
+        "Đặt cách trước danh từ. 이 chỉ vật gần người nói. 그 có thể chỉ vật gần người nghe hoặc vật vừa được nhắc đến. 저 chỉ vật xa cả hai. 이 책 nghĩa là cuốn sách này."
+      ],
+      [
+        "N에 있어요 / 없어요",
+        "Dùng 에 sau nơi chốn hoặc cụm chỉ vị trí. 있어요 diễn tả có mặt ở đó, 없어요 diễn tả vắng mặt. Viết 책상 위에 với khoảng trắng giữa 책상 và 위에."
+      ]
+    ],
+    "id": "s1a-3",
+    "chapter": 1,
+    "reference": "sejong",
+    "confidence": "high",
+    "cards": [
+      [
+        "가방",
+        "gabang",
+        "cặp, túi"
+      ],
+      [
+        "책상",
+        "chaeksang",
+        "bàn học, bàn làm việc"
+      ],
+      [
+        "의자",
+        "uija",
+        "ghế"
+      ],
+      [
+        "책",
+        "chaek",
+        "sách"
+      ],
+      [
+        "연필",
+        "yeonpil",
+        "bút chì"
+      ],
+      [
+        "앞",
+        "ap",
+        "phía trước"
+      ],
+      [
+        "뒤",
+        "dwi",
+        "phía sau"
+      ],
+      [
+        "옆",
+        "yeop",
+        "bên cạnh"
+      ],
+      [
+        "위",
+        "wi",
+        "phía trên"
+      ],
+      [
+        "아래",
+        "arae",
+        "phía dưới"
+      ],
+      [
+        "여기",
+        "yeogi",
+        "ở đây"
+      ],
+      [
+        "어디",
+        "eodi",
+        "ở đâu"
+      ]
+    ],
+    "examples": [
+      [
+        "이 책은 의자 위에 있어요.",
+        "i chaegeun uija wie isseoyo.",
+        "Cuốn sách này ở trên ghế."
+      ],
+      [
+        "가방은 책상 아래에 있어요.",
+        "gabangeun chaeksang araee isseoyo.",
+        "Cái cặp ở dưới bàn."
+      ],
+      [
+        "연필은 여기에 없어요.",
+        "yeonpireun yeogie eopseoyo.",
+        "Bút chì không có ở đây."
+      ]
+    ],
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": "가방은 책상 아래___ 있어요.",
+        "answer": "에",
+        "options": [
+          "가",
+          "는",
+          "예요"
+        ],
+        "explanation": "에 gắn sau 아래 để chỉ vị trí."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chỉ cuốn sách ngay trước mặt người nói, dùng cụm nào?",
+        "answer": "이 책",
+        "options": [
+          "저 책",
+          "책 아래",
+          "책 옆"
+        ],
+        "explanation": "이 đứng trước danh từ để chỉ vật gần người nói."
+      },
+      {
+        "type": "choice",
+        "prompt": "Chỉ chiếc ghế ở xa cả hai người, dùng cụm nào?",
+        "answer": "저 의자",
+        "options": [
+          "이 의자",
+          "의자 아래",
+          "의자 옆"
+        ],
+        "explanation": "저 dùng khi vật ở xa cả người nói và người nghe."
+      },
+      {
+        "type": "fill",
+        "prompt": "Muốn nói bút chì vắng mặt ở đây, điền « 연필은 여기에 ___ ».",
+        "answer": "없어요",
+        "options": [
+          "있어요",
+          "이에요",
+          "뭐예요"
+        ],
+        "explanation": "없어요 diễn tả sự vắng mặt."
+      },
+      {
+        "type": "listen",
+        "prompt": "Nghe và chọn vị trí của cái cặp.",
+        "answer": "dưới bàn",
+        "options": [
+          "trên bàn",
+          "cạnh ghế",
+          "trước cửa"
+        ],
+        "explanation": "책상 아래에 nghĩa là ở dưới bàn.",
+        "script": "가방은 책상 아래에 있어요."
+      },
+      {
+        "type": "order",
+        "prompt": "Xếp câu « Cuốn sách này ở trên ghế »",
+        "answer": "이 책은 의자 위에 있어요.",
+        "options": [
+          "위에 있어요.",
+          "이 책은",
+          "의자"
+        ],
+        "explanation": "의자 위에 là cụm chỉ vị trí trên ghế."
+      },
+      {
+        "type": "choice",
+        "prompt": "옆 nghĩa là gì?",
+        "answer": "bên cạnh",
+        "options": [
+          "phía trên",
+          "phía dưới",
+          "ở đâu"
+        ],
+        "explanation": "옆 là vị trí kế bên."
+      },
+      {
+        "type": "choice",
+        "prompt": "Câu nào hỏi cặp ở đâu?",
+        "answer": "가방이 어디에 있어요?",
+        "options": [
+          "가방이 여기에 있어요.",
+          "가방이 여기에 없어요.",
+          "이 가방이에요."
+        ],
+        "explanation": "어디에 hỏi ở vị trí nào."
+      }
+    ]
+  }
+]
