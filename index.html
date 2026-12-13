@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f6ef">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Song Ngữ">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./app.css">
+  <script type="module" src="./app.js"></script>
+  <title>Song Ngữ · Học tiếng Hàn</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="brand" href="#home"><img src="./icon-192.png" width="36" height="36" alt="">Song Ngữ</a>
+      <span class="language" lang="ko">한국어</span>
+    </div>
+  </header>
+  <main class="frame" id="main">
+    <noscript>Bật JavaScript trong Safari để mở Song Ngữ.</noscript>
+    <section id="home" data-page>
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">TIẾNG HÀN TỪ CON SỐ 0</p>
+          <h1 id="home-title" tabindex="-1">Học tiếng Hàn</h1>
+          <p>Một lộ trình từ bảng chữ cái Hangul đến luyện thi TOPIK 6.</p>
+          <a class="button light" href="#roadmap">Xem lộ trình <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hangul" lang="ko" aria-hidden="true">한<br>글</div>
+      </div>
+      <div class="overview">
+        <article class="card">
+          <h2>Học ngoại tuyến</h2>
+          <p id="offline-status" class="muted" role="status">Đang kiểm tra bộ nhớ ngoại tuyến…</p>
+          <button id="offline-button" class="secondary" type="button">Kiểm tra tải ngoại tuyến</button>
+        </article>
+        <article class="card">
+          <h2>Dữ liệu trên iPhone</h2>
+          <p id="backup-summary" class="muted">Đang kiểm tra bản sao lưu…</p>
+          <a href="#settings" class="text-link">Quản lý dữ liệu →</a>
+        </article>
+      </div>
+      <article class="card install-card" id="install-card" hidden>
+        <h2>Cài lên iPhone</h2>
+        <p>Trong Safari, chạm <strong>Chia sẻ</strong>, chọn <strong>Thêm vào màn hình chính</strong>, rồi chạm <strong>Thêm</strong>. Nếu thấy <strong>Mở dưới dạng ứng dụng web</strong>, hãy bật mục này.</p>
+      </article>
+    </section>
+    <section id="roadmap" data-page hidden>
+      <h1 tabindex="-1">Lộ trình</h1>
+      <p class="intro">Các chặng học dự kiến. Cấp 0 sẽ có bài học và bài kiểm tra ở lượt 2.</p>
+      <div class="stack" id="levels"></div>
+      <article class="card sources">
+        <h2>Tài liệu chính thống</h2>
+        <p class="muted">Các liên kết này cần Internet.</p>
+        <ul>
+          <li><a href="https://www.sejonghakdang.org/" target="_blank" rel="noopener noreferrer">Nuri–Sejong Hakdang ↗</a></li>
+          <li><a href="https://www.sejonghakdang.org/korean/mobilelectureinfo/info.html" target="_blank" rel="noopener noreferrer">Ứng dụng học của Viện Sejong ↗</a></li>
+          <li><a href="https://opendict.korean.go.kr/" target="_blank" rel="noopener noreferrer">Từ điển 우리말샘 ↗</a></li>
+        </ul>
+      </article>
+    </section>
+    <section id="settings" data-page hidden>
+      <h1 tabindex="-1">Cài đặt</h1>
+      <div class="stack">
+        <article class="card">
+          <h2>Giao diện</h2>
+          <label for="theme">Chế độ hiển thị</label>
+          <select id="theme" disabled>
+            <option value="system">Theo thiết bị</option>
+            <option value="light">Sáng</option>
+            <option value="dark">Tối</option>
+          </select>
+        </article>
+        <article class="card">
+          <h2>Sao lưu tiến độ</h2>
+          <p class="muted">Safari có thể dọn dữ liệu web khi máy thiếu dung lượng. Hãy lưu một bản sao mỗi tuần vào Tệp hoặc iCloud Drive.</p>
+          <div class="actions">
+            <button id="export" type="button" disabled>Sao lưu JSON</button>
+            <button id="import" class="secondary" type="button" disabled>Khôi phục JSON</button>
+            <input id="backup-file" type="file" accept=".json,application/json" hidden>
+          </div>
+          <div id="confirm-import" class="confirm" hidden>
+            <p id="import-summary"></p>
+            <div class="actions">
+              <button id="apply-import" type="button">Thay dữ liệu hiện tại</button>
+              <button id="cancel-import" class="secondary" type="button">Hủy</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2>Lưu trữ trên iPhone</h2>
+          <p id="storage-status" class="muted" role="status">Đang kiểm tra quyền lưu trữ…</p>
+          <button id="persist" class="secondary" type="button" disabled>Xin lưu trữ bền vững</button>
+        </article>
+        <article class="card">
+          <h2>Kiểm tra phiên bản</h2>
+          <p class="muted" id="version">Khung ứng dụng · 1.0.0</p>
+          <button id="update" class="secondary" type="button">Kiểm tra cập nhật</button>
+        </article>
+        <article class="card">
+          <h2>Giọng đọc tiếng Hàn</h2>
+          <p class="muted">Thử nghe <span lang="ko">안녕하세요</span> (Xin chào) bằng giọng máy. Giọng đọc tùy thiết bị.</p>
+          <button id="speech-test" class="secondary" type="button">Nghe thử</button>
+          <p id="speech-status" class="muted" role="status"></p>
+        </article>
+      </div>
+    </section>
+    <p id="notice" class="notice" role="status" aria-live="polite" hidden></p>
+  </main>
+  <nav aria-label="Điều hướng chính" class="tabs">
+    <div class="frame tab-list">
+      <a href="#home" aria-current="page"><span aria-hidden="true">⌂</span>Trang chủ</a>
+      <a href="#roadmap"><span aria-hidden="true">▤</span>Lộ trình</a>
+      <a href="#settings"><span aria-hidden="true">⚙</span>Cài đặt</a>
+    </div>
+  </nav>
+</body>
+</html>

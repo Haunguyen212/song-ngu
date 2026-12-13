@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "id": "hangul",
+      "label": "0",
+      "title": "Cấp 0 · Hangul",
+      "description": "Chữ cái, ghép âm tiết, phụ âm cuối và các quy tắc phát âm cơ bản."
+    },
+    {
+      "id": "beginner",
+      "label": "1–2",
+      "title": "Sơ cấp · TOPIK 1–2",
+      "description": "Từ vựng và mẫu câu dùng trong các tình huống quen thuộc."
+    },
+    {
+      "id": "intermediate",
+      "label": "3–4",
+      "title": "Trung cấp · TOPIK 3–4",
+      "description": "Đọc, nghe và diễn đạt ý kiến về các chủ đề đời sống."
+    },
+    {
+      "id": "advanced",
+      "label": "5–6",
+      "title": "Cao cấp · TOPIK 5–6",
+      "description": "Hiểu văn bản phức tạp và diễn đạt sắc thái chính xác hơn."
+    }
+  ]
+}
