@@ -38,20 +38,22 @@ export function saveSettings(db, settings) {
 export function makeBackup(settings) {
   return {
     format: "song-ngu-backup",
-    schemaVersion: 2,
+    schemaVersion: 3,
     exportedAt: new Date().toISOString(),
     data: { settings: {
       theme: settings.theme,
       passMark: settings.passMark ?? 70,
       unlocked: settings.unlocked ?? [],
-      attempts: settings.attempts ?? {}
+      attempts: settings.attempts ?? {},
+      notes: settings.notes ?? {},
+      schedule: settings.schedule ?? {}
     } }
   };
 }
 
 export function parseBackup(text) {
   const backup = JSON.parse(text);
-  if (backup?.format !== "song-ngu-backup" || ![1, 2].includes(backup.schemaVersion)) {
+  if (backup?.format !== "song-ngu-backup" || ![1, 2, 3].includes(backup.schemaVersion)) {
     throw new Error("Định dạng hoặc phiên bản bản sao lưu chưa được hỗ trợ.");
   }
 
@@ -81,5 +83,21 @@ export function parseBackup(text) {
       )
     );
   if (!valid) throw new Error("Bản sao có dữ liệu học không hợp lệ.");
-  return { theme, exportedAt, passMark, unlocked, attempts };
+  const progress = { theme, exportedAt, passMark, unlocked, attempts };
+  if (backup.schemaVersion === 2) return progress;
+  const { notes, schedule } = backup.data.settings;
+  const noteId = /^n-[0-9a-f-]{36}$/;
+  const cardId = /^h(?:[1-9]|1[0-2])-(?:[0-9]|10)$/;
+  const isRecord = value => value && typeof value === "object" && !Array.isArray(value);
+  const validNotes = isRecord(notes) && Object.keys(notes).length <= 300
+    && Object.entries(notes).every(([id, note]) => noteId.test(id) && isRecord(note)
+      && typeof note.front === "string" && note.front.trim() && note.front.length <= 80
+      && typeof note.back === "string" && note.back.trim() && note.back.length <= 500);
+  const validSchedule = isRecord(schedule) && Object.keys(schedule).length <= 432
+    && Object.entries(schedule).every(([id, item]) =>
+      (cardId.test(id) || (noteId.test(id) && Object.hasOwn(notes, id)))
+      && isRecord(item) && Number.isInteger(item.days) && item.days >= 0 && item.days <= 180
+      && Number.isSafeInteger(item.due) && item.due >= 0);
+  if (!validNotes || !validSchedule) throw new Error("Bản sao có ghi chú hoặc lịch ôn không hợp lệ.");
+  return { ...progress, notes, schedule };
 }

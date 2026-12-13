@@ -1,9 +1,9 @@
 const CACHE_PREFIX = "song-ngu:" + self.registration.scope + ":";
-const CACHE_NAME = CACHE_PREFIX + "1.1.0";
+const CACHE_NAME = CACHE_PREFIX + "1.2.0";
 const FILES = [
   "./index.html", "./app.css", "./app.js", "./storage.js", "./offline.js", "./speech.js",
   "./manifest.json", "./roadmap.json", "./icon-192.png", "./icon-512.png",
-  "./hangul.js", "./hangul.json"
+  "./hangul.js", "./hangul.json", "./review.js"
 ];
 const URLS = new Set(FILES.map(path => new URL(path, self.registration.scope).href));
 

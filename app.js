@@ -2,6 +2,7 @@ import { openDatabase, readSettings, saveSettings, makeBackup, parseBackup } fro
 import { hasOfflineSupport, startOffline, checkCache, hasUpdate, activateUpdate, checkForUpdate } from "./offline.js";
 import { playKorean } from "./speech.js";
 import { mountHangul } from "./hangul.js";
+import { mountReview } from "./review.js";
 
 const get = id => document.getElementById(id);
 const pages = [...document.querySelectorAll("[data-page]")];
@@ -10,6 +11,7 @@ const dateFormat = new Intl.DateTimeFormat("vi-VN", { dateStyle: "medium", timeS
 let db;
 let settings;
 let refreshHangul;
+let refreshReview;
 let pendingSave = Promise.resolve();
 let pendingImport;
 let fileRead = 0;
@@ -18,6 +20,7 @@ let checkingOffline = 0;
 function showPage(moveFocus = false) {
   const id = location.hash.slice(1);
   const current = pages.find(page => page.id === id) ?? pages[0];
+  if (current.id === "review") refreshReview?.();
   for (const page of pages) page.hidden = page !== current;
   for (const tab of tabs) {
     if (tab.hash === "#" + current.id) tab.setAttribute("aria-current", "page");
@@ -80,11 +83,12 @@ function renderSettings() {
 
 function updateSettings(changes) {
   const save = pendingSave.then(async () => {
-    const next = { ...settings, ...changes };
+    const next = { ...settings, ...(typeof changes === "function" ? changes(settings) : changes) };
     await saveSettings(db, next);
     settings = next;
     renderSettings();
     refreshHangul?.();
+    if (location.hash !== "#review") refreshReview?.();
   });
   pendingSave = save.catch(() => {});
   return save;
@@ -232,7 +236,7 @@ get("backup-file").onchange = async event => {
   if (!file) return;
   clearImport();
   try {
-    if (file.size > 1024 * 1024) throw new Error("File vượt giới hạn 1 MB của bản khung.");
+    if (file.size > 4 * 1024 * 1024) throw new Error("File vượt giới hạn 4 MB.");
     const backup = parseBackup(await file.text());
     if (requestId !== fileRead) return;
     pendingImport = backup;
@@ -279,6 +283,15 @@ async function initializeStorage() {
       refreshHangul = await mountHangul(get("hangul"), () => settings, updateSettings);
     } catch {
       get("hangul").textContent = "Chưa mở được bài Hangul. Hãy kết nối mạng và mở lại ứng dụng.";
+    }
+    try {
+      refreshReview = await mountReview(get("review"), () => settings, updateSettings);
+      get("note-save").disabled = false;
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden && location.hash === "#review") refreshReview();
+      });
+    } catch {
+      get("review-empty").textContent = "Chưa mở được bộ thẻ. Hãy kết nối mạng và mở lại ứng dụng.";
     }
   } catch {
     get("backup-summary").textContent = "Chưa mở được bộ nhớ trên thiết bị. Hãy đóng rồi mở lại Song Ngữ.";

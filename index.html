@@ -64,6 +64,40 @@
         </ul>
       </article>
     </section>
+    <section id="review" data-page hidden>
+      <h1 tabindex="-1">Ôn hôm nay</h1>
+      <p id="review-total" class="muted"></p>
+      <p id="review-status" role="status" class="muted"></p>
+      <p id="review-empty">Đang mở bộ thẻ…</p>
+      <article id="review-card" class="card sources" hidden>
+        <h2 id="review-front" class="hangul-letter"></h2>
+        <p id="review-back" hidden></p>
+        <button id="review-audio" class="secondary" type="button">Nghe</button>
+        <button id="review-reveal" type="button">Lật thẻ</button>
+        <div id="review-ratings" class="actions" hidden>
+          <button id="review-again" class="secondary" type="button">Quên</button>
+          <button id="review-hard" class="secondary" type="button">Khó</button>
+          <button id="review-good" class="secondary" type="button">Khá</button>
+          <button id="review-easy" class="secondary" type="button">Dễ</button>
+        </div>
+      </article>
+      <article class="card sources">
+        <h2>Ghi chú cá nhân</h2>
+        <form id="note-form">
+          <input id="note-id" type="hidden">
+          <label for="note-front">Mặt trước · Từ hoặc cụm từ</label>
+          <input id="note-front" maxlength="80" required>
+          <label for="note-back">Mặt sau · Nghĩa hoặc ghi chú</label>
+          <textarea id="note-back" maxlength="500" rows="3" required></textarea>
+          <div class="actions">
+            <button id="note-save" type="submit" disabled>Lưu ghi chú</button>
+            <button id="note-clear" class="secondary" type="button" hidden>Ghi chú mới</button>
+            <button id="note-delete" class="secondary" type="button" hidden>Xóa ghi chú</button>
+          </div>
+        </form>
+        <ul id="review-notes"></ul>
+      </article>
+    </section>
     <section id="settings" data-page hidden>
       <h1 tabindex="-1">Cài đặt</h1>
       <div class="stack">
@@ -108,7 +142,7 @@
         </article>
         <article class="card">
           <h2>Kiểm tra phiên bản</h2>
-          <p class="muted" id="version">Cấp 0 Hangul · 1.1.0</p>
+          <p class="muted" id="version">Ôn tập và ghi chú · 1.2.0</p>
           <button id="update" class="secondary" type="button">Kiểm tra cập nhật</button>
         </article>
         <article class="card">
@@ -125,6 +159,7 @@
     <div class="frame tab-list">
       <a href="#home" aria-current="page"><span aria-hidden="true">⌂</span>Trang chủ</a>
       <a href="#roadmap"><span aria-hidden="true">▤</span>Lộ trình</a>
+      <a href="#review"><span aria-hidden="true">◈</span>Ôn tập</a>
       <a href="#settings"><span aria-hidden="true">⚙</span>Cài đặt</a>
     </div>
   </nav>
